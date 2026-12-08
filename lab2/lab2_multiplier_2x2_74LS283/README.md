@@ -87,6 +87,9 @@ PDS 启动页 Recent 里点本工程，或 File → Open Project 选 `.pds`，
 
 #### 74LS283 —— 4 位超前进位全加器（16 脚）
 
+![74LS283 引脚图](../../docs/chips/74LS283.png)
+
+
 ```
    A1..A4 ─┤A            S├─ S1..S4
    B1..B4 ─┤B       74LS283│

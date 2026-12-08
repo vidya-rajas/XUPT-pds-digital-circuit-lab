@@ -63,6 +63,9 @@ PDS 启动页 Recent 里点本工程，或 File → Open Project 选 `.pds`，
 
 #### 74LS00 —— 四 2 输入与非门（14 脚）
 
+![74LS00 引脚图](../../docs/chips/74LS00.png)
+
+
 ```
         ┌──────────────┐
   A1 ───┤1A   1Y  ├─── Y1        Y = ¬(A·B)
