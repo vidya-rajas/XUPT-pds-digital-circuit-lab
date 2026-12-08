@@ -51,7 +51,7 @@
 <h2>2　全减器</h2>
 <p class="sub">lab2_subtractor_74LS138　｜　74LS138 + 74LS20</p>
 <table>
- <thead><tr><th>B</th><th>A</th><th>C0</th><th>B−A−C0</th><th>S（差）</th><th>C1（借位）</th></tr></thead>
+ <thead><tr><th>A</th><th>B</th><th>C0</th><th>A−B−C0</th><th>S（差）</th><th>C1（借位）</th></tr></thead>
  <tbody>
   <tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
   <tr><td>0</td><td>0</td><td>1</td><td>-1</td><td>1</td><td>1</td></tr>
@@ -63,7 +63,7 @@
   <tr><td>1</td><td>1</td><td>1</td><td>-1</td><td>1</td><td>1</td></tr>
  </tbody>
 </table>
-<p class="note">译码器接的是 {C,B,A}={B,A,C0}，所以按端口顺序 B 是被减数位、A 是减数位，运算为 B − A − C0；S=K18、C1=N15。若把 B 当减数，把两列对调即可。</p>
+<p class="note">译码器接的是 {C,B,A}={A,B,C0}，即 <b>A 接最高位</b>，所以运算是 A − B − C0（A 为被减数）。S = Σm(1,2,4,7)、C1 = Σm(1,2,3,7)，与 iverilog 仿真结果完全一致。S=K18、C1=N15。</p>
 </section>
 <section>
 <h2>3　8421BCD 非法码检测</h2>
