@@ -104,7 +104,7 @@ PDS 启动页 Recent 里点本工程，或 File → Open Project 选 `.pds`，
 
 ![lab2_multiplier_2x2_74LS283 连线图](../../docs/wiring/lab2_multiplier_2x2_74LS283.png)
 
-> 自动分层布线生成，用于快速看清连接关系；正式原理图建议按上面的引脚图重绘。
+> 自动分层布线生成：74LS00/02/04/20 画成标准逻辑符号，其余芯片画成矩形；未使用的门已隐藏。
 
 ### 接线表
 
