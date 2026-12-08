@@ -130,6 +130,7 @@ LED （左→右）  F14  F13  F16  G16  H16  J16  K18  N15
 |---|---|
 | **[PROJECT.md](PROJECT.md)** | **主文档**：38 个工程明细、讲义任务对照、板子引脚、工程规范、已知问题、新增工程步骤 |
 | [OPERATION.md](OPERATION.md) | 上板操作：每个工程拨哪个开关、看哪颗灯、应该出现什么现象 |
+| [CHIPS.md](CHIPS.md) | **芯片级接线**：用了哪些芯片、每片怎么画/引脚、芯片之间怎么连、哪个脚是输入输出 |
 | [truth_tables.html](truth_tables.html) | 真值表 / 状态表（可打印） |
 | `manifest.json` | 机器可读索引（路径 / 端口 / 引脚） |
 
