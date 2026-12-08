@@ -47,7 +47,7 @@
 <!-- CHIPS-AUTO-START -->
 ## 芯片与引脚（本工程直接可查）
 
-本工程是**行为级实现**，没有实例化 74LS 芯片，因此没有芯片引脚图。
+本工程是**行为级实现**，没有实例化 74LS 芯片。
 
 **顶层端口**：输入 `clk` `k1` `k2` `k3` `k4` `k5` `k6` `ack`；输出 `led1` `led2` `led3` `led4` `led5` `led6` `alarm` `seg_a` `seg_b` `seg_c` `seg_d` `seg_e` `seg_f` `seg_g` `seg_dp` `dig1` `dig2` `dig3` `dig4`
 

@@ -139,20 +139,6 @@ lab4_ring_counter_mod8_74LS194/
 
 ![74LS00 引脚图](../../docs/chips/74LS00.png)
 
-
-```
-        ┌──────────────┐
-  A1 ───┤1A   1Y  ├─── Y1        Y = ¬(A·B)
-  B1 ───┤1B       │
-  A2 ───┤2A   2Y  ├─── Y2
-  B2 ───┤2B       │
-  A3 ───┤3A   3Y  ├─── Y3
-  B3 ───┤3B       │
-  A4 ───┤4A   4Y  ├─── Y4
-  B4 ───┤4B       │
-        └──────────────┘
-```
-
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
 |:--:|---|---|:--:|---|---|
 | 1 | 1A | 入 | 14 | VCC | 电源 |
@@ -166,7 +152,6 @@ lab4_ring_counter_mod8_74LS194/
 #### 74LS194 —— 4 位双向移位寄存器（16 脚）
 
 ![74LS194 引脚图](../../docs/chips/74LS194.png)
-
 
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
 |:--:|---|---|:--:|---|---|
@@ -185,7 +170,6 @@ S1S0 = `11` 并行置数、`01` 右移、`10` 左移、`00` 保持。
 
 ![74LS20 引脚图](../../docs/chips/74LS20.png)
 
-
 Y = ¬(A·B·C·D)，两个门互相独立。
 
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
@@ -198,26 +182,20 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 | 6 | 1Y | 出 | 9 | 2A | 入 |
 | 7 | GND | 地 | 8 | 2Y | 出 |
 
-### 本工程的连接
+### 接线表
 
-| 网络 | 驱动端 | 负载端 | 类型 |
+| 网络 | 驱动（输出脚） | 负载（输入脚） | 类型 |
 |---|---|---|---|
-| `qa` | `U_SR.QA` | `U_INV.A1`、`U_INV.B1` | **顶层输出** |
-| `na` | `U_INV.Y1` | `U_DEC.A1` |  |
-| `qc` | `U_SR.QC` | `U_INV.A2`、`U_INV.B2` | **顶层输出** |
-| `nc` | `U_INV.Y2` | `U_DEC.C1` |  |
-| `qd` | `U_SR.QD` | `U_INV.A3`、`U_INV.B3` | **顶层输出** |
-| `nd` | `U_INV.Y3` | `U_DEC.D1`、`U_SR.Right` |  |
-| `illegal_n` | `U_DEC.Y1` | `U_INV.A4`、`U_INV.B4`、`U_SR.S0` |  |
-| `s1` | `U_INV.Y4` | `U_SR.S1`、`U_SR.A` |  |
-| `qb` | `U_SR.QB` | `U_DEC.B1` | **顶层输出** |
-| `clr_n` | — | `U_SR.Clear` | **顶层输入** |
-| `cp` | — | `U_SR.CLK` |  |
-
-**每片芯片的引脚连接**
-
-- `74LS00 U_INV`：`A1`=qa　`B1`=qa　`Y1`=na　`A2`=qc　`B2`=qc　`Y2`=nc　`A3`=qd　`B3`=qd　`Y3`=nd　`A4`=illegal_n　`B4`=illegal_n　`Y4`=s1
-- `74LS20 U_DEC`：`A1`=na　`B1`=qb　`C1`=nc　`D1`=nd　`Y1`=illegal_n
-- `74LS194 U_SR`：`Clear`=clr_n　`S1`=s1　`S0`=illegal_n　`Right`=nd　`A`=s1　`CLK`=cp　`QA`=qa　`QB`=qb　`QC`=qc　`QD`=qd
+| `clr_n` | — | 74LS194 U_SR.Clear | **顶层输入** |
+| `cp` | — | 74LS194 U_SR.CLK |  |
+| `illegal_n` | 74LS20 U_DEC.Y1 | 74LS00 U_INV.A4、74LS00 U_INV.B4、74LS194 U_SR.S0 |  |
+| `na` | 74LS00 U_INV.Y1 | 74LS20 U_DEC.A1 |  |
+| `nc` | 74LS00 U_INV.Y2 | 74LS20 U_DEC.C1 |  |
+| `nd` | 74LS00 U_INV.Y3 | 74LS20 U_DEC.D1、74LS194 U_SR.Right |  |
+| `qa` | 74LS194 U_SR.QA | 74LS00 U_INV.A1、74LS00 U_INV.B1 | **顶层输出** |
+| `qb` | 74LS194 U_SR.QB | 74LS20 U_DEC.B1 | **顶层输出** |
+| `qc` | 74LS194 U_SR.QC | 74LS00 U_INV.A2、74LS00 U_INV.B2 | **顶层输出** |
+| `qd` | 74LS194 U_SR.QD | 74LS00 U_INV.A3、74LS00 U_INV.B3 | **顶层输出** |
+| `s1` | 74LS00 U_INV.Y4 | 74LS194 U_SR.S1、74LS194 U_SR.A |  |
 
 <!-- CHIPS-AUTO-END -->

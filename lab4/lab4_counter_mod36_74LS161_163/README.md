@@ -152,20 +152,6 @@ lab4_counter_mod36_74LS161_163/
 
 ![74LS00 引脚图](../../docs/chips/74LS00.png)
 
-
-```
-        ┌──────────────┐
-  A1 ───┤1A   1Y  ├─── Y1        Y = ¬(A·B)
-  B1 ───┤1B       │
-  A2 ───┤2A   2Y  ├─── Y2
-  B2 ───┤2B       │
-  A3 ───┤3A   3Y  ├─── Y3
-  B3 ───┤3B       │
-  A4 ───┤4A   4Y  ├─── Y4
-  B4 ───┤4B       │
-        └──────────────┘
-```
-
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
 |:--:|---|---|:--:|---|---|
 | 1 | 1A | 入 | 14 | VCC | 电源 |
@@ -179,7 +165,6 @@ lab4_counter_mod36_74LS161_163/
 #### 74LS161 —— 4 位同步计数器（16 脚）
 
 ![74LS161 引脚图](../../docs/chips/74LS161.png)
-
 
 两片引脚完全相同，区别只在清零方式：**161 异步清零、163 同步清零**。
 
@@ -198,7 +183,6 @@ lab4_counter_mod36_74LS161_163/
 
 ![74LS163 引脚图](../../docs/chips/74LS163.png)
 
-
 两片引脚完全相同，区别只在清零方式：**161 异步清零、163 同步清零**。
 
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
@@ -216,7 +200,6 @@ lab4_counter_mod36_74LS161_163/
 
 ![74LS20 引脚图](../../docs/chips/74LS20.png)
 
-
 Y = ¬(A·B·C·D)，两个门互相独立。
 
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
@@ -229,35 +212,27 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 | 6 | 1Y | 出 | 9 | 2A | 入 |
 | 7 | GND | 地 | 8 | 2Y | 出 |
 
-### 本工程的连接
+### 接线表
 
-| 网络 | 驱动端 | 负载端 | 类型 |
+| 网络 | 驱动（输出脚） | 负载（输入脚） | 类型 |
 |---|---|---|---|
-| `u2` | `U_UNIT.QC` | `U_INV.A1`、`U_INV.B1`、`U_NAND.C2` | **顶层输出** |
-| `nu2` | `U_INV.Y1` | `U_NAND.B1` |  |
-| `u1` | `U_UNIT.QB` | `U_INV.A2`、`U_INV.B2` | **顶层输出** |
-| `nu1` | `U_INV.Y2` | `U_NAND.C1` |  |
-| `clear_u_n` | `U_NAND.Y1` | `U_INV.A3`、`U_INV.B3`、`U_AND.A1` |  |
-| `carry` | `U_INV.Y3` | `U_TENS.ENP`、`U_TENS.ENT` |  |
-| `rst` | — | `U_INV.A4`、`U_INV.B4` | **顶层输入** |
-| `rst_n` | `U_INV.Y4` | `U_AND.B1`、`U_TENS.Clear` |  |
-| `and_n` | `U_AND.Y1` | `U_AND.A2`、`U_AND.B2` |  |
-| `clear_u` | `U_AND.Y2` | `U_UNIT.Clear` |  |
-| `u3` | `U_UNIT.QD` | `U_NAND.A1` | **顶层输出** |
-| `u0` | `U_UNIT.QA` | `U_NAND.D1`、`U_NAND.D2` | **顶层输出** |
-| `t1` | `U_TENS.QB` | `U_NAND.A2` | **顶层输出** |
-| `t0` | `U_TENS.QA` | `U_NAND.B2` | **顶层输出** |
-| `load_n` | `U_NAND.Y2` | `U_UNIT.Load`、`U_TENS.Load` |  |
-| `cp` | — | `U_UNIT.CLK`、`U_TENS.CLK` |  |
-| `co_u` | `U_UNIT.CO` | — |  |
-| `co_t` | `U_TENS.CO` | — |  |
-
-**每片芯片的引脚连接**
-
-- `74LS00 U_INV`：`A1`=u2　`B1`=u2　`Y1`=nu2　`A2`=u1　`B2`=u1　`Y2`=nu1　`A3`=clear_u_n　`B3`=clear_u_n　`Y3`=carry　`A4`=rst　`B4`=rst　`Y4`=rst_n
-- `74LS00 U_AND`：`A1`=clear_u_n　`B1`=rst_n　`Y1`=and_n　`A2`=and_n　`B2`=and_n　`Y2`=clear_u
-- `74LS20 U_NAND`：`A1`=u3　`B1`=nu2　`C1`=nu1　`D1`=u0　`Y1`=clear_u_n　`A2`=t1　`B2`=t0　`C2`=u2　`D2`=u0　`Y2`=load_n
-- `74LS163 U_UNIT`：`Clear`=clear_u　`Load`=load_n　`CLK`=cp　`CO`=co_u　`QD`=u3　`QC`=u2　`QB`=u1　`QA`=u0
-- `74LS161 U_TENS`：`Clear`=rst_n　`Load`=load_n　`ENP`=carry　`ENT`=carry　`CLK`=cp　`CO`=co_t　`QB`=t1　`QA`=t0
+| `and_n` | 74LS00 U_AND.Y1 | 74LS00 U_AND.A2、74LS00 U_AND.B2 |  |
+| `carry` | 74LS00 U_INV.Y3 | 74LS161 U_TENS.ENP、74LS161 U_TENS.ENT |  |
+| `clear_u` | 74LS00 U_AND.Y2 | 74LS163 U_UNIT.Clear |  |
+| `clear_u_n` | 74LS20 U_NAND.Y1 | 74LS00 U_INV.A3、74LS00 U_INV.B3、74LS00 U_AND.A1 |  |
+| `co_t` | 74LS161 U_TENS.CO | — |  |
+| `co_u` | 74LS163 U_UNIT.CO | — |  |
+| `cp` | — | 74LS163 U_UNIT.CLK、74LS161 U_TENS.CLK |  |
+| `load_n` | 74LS20 U_NAND.Y2 | 74LS163 U_UNIT.Load、74LS161 U_TENS.Load |  |
+| `nu1` | 74LS00 U_INV.Y2 | 74LS20 U_NAND.C1 |  |
+| `nu2` | 74LS00 U_INV.Y1 | 74LS20 U_NAND.B1 |  |
+| `rst` | — | 74LS00 U_INV.A4、74LS00 U_INV.B4 | **顶层输入** |
+| `rst_n` | 74LS00 U_INV.Y4 | 74LS00 U_AND.B1、74LS161 U_TENS.Clear |  |
+| `t0` | 74LS161 U_TENS.QA | 74LS20 U_NAND.B2 | **顶层输出** |
+| `t1` | 74LS161 U_TENS.QB | 74LS20 U_NAND.A2 | **顶层输出** |
+| `u0` | 74LS163 U_UNIT.QA | 74LS20 U_NAND.D1、74LS20 U_NAND.D2 | **顶层输出** |
+| `u1` | 74LS163 U_UNIT.QB | 74LS00 U_INV.A2、74LS00 U_INV.B2 | **顶层输出** |
+| `u2` | 74LS163 U_UNIT.QC | 74LS00 U_INV.A1、74LS00 U_INV.B1、74LS20 U_NAND.C2 | **顶层输出** |
+| `u3` | 74LS163 U_UNIT.QD | 74LS20 U_NAND.A1 | **顶层输出** |
 
 <!-- CHIPS-AUTO-END -->

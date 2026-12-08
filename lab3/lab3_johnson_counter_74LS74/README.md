@@ -115,7 +115,6 @@ lab3_johnson_counter_74LS74/
 
 ![74LS02 引脚图](../../docs/chips/74LS02.png)
 
-
 Y = ¬(A+B)。引脚顺序和 74LS00 不同，**输出在左、输入在右**：
 
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
@@ -132,16 +131,6 @@ Y = ¬(A+B)。引脚顺序和 74LS00 不同，**输出在左、输入在右**：
 
 ![74LS74 引脚图](../../docs/chips/74LS74.png)
 
-
-```
-        ┌──────────────┐
-  CLR ──┤1CLR      1Q  ├── Q
-  D   ──┤1D        1Q̄ ├── Q̄
-  CLK ──┤1CLK         │
-  PRE ──┤1PRE         │
-        └──────────────┘     上升沿触发，CLR/PRE 低有效
-```
-
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
 |:--:|---|---|:--:|---|---|
 | 1 | 1CLR | 入 | 14 | VCC | 电源 |
@@ -152,27 +141,21 @@ Y = ¬(A+B)。引脚顺序和 74LS00 不同，**输出在左、输入在右**：
 | 6 | 1Q̄ | 出 | 9 | 2Q | 出 |
 | 7 | GND | 地 | 8 | 2Q̄ | 出 |
 
-### 本工程的连接
+### 接线表
 
-| 网络 | 驱动端 | 负载端 | 类型 |
+| 网络 | 驱动（输出脚） | 负载（输入脚） | 类型 |
 |---|---|---|---|
-| `q3` | `U_FF2.Q2` | `U_NOR.A1`、`U_NOR.B1` | **顶层输出** |
-| `nq3` | `U_NOR.Y1` | `U_FF1.D1` |  |
-| `rst` | — | `U_NOR.A2`、`U_NOR.B2` | **顶层输入** |
-| `nrst` | `U_NOR.Y2` | `U_FF1.CLR1`、`U_FF1.CLR2`、`U_FF2.CLR1`、`U_FF2.CLR2` |  |
-| `clk` | — | `U_FF1.CLK1`、`U_FF1.CLK2`、`U_FF2.CLK1`、`U_FF2.CLK2` |  |
-| `q0` | `U_FF1.Q1` | `U_FF1.D2` | **顶层输出** |
-| `q0_n` | `U_FF1.Q1n` | — |  |
-| `q1` | `U_FF1.Q2` | `U_FF2.D1` | **顶层输出** |
-| `q1_n` | `U_FF1.Q2n` | — |  |
-| `q2` | `U_FF2.Q1` | `U_FF2.D2` | **顶层输出** |
-| `q2_n` | `U_FF2.Q1n` | — |  |
-| `q3_n` | `U_FF2.Q2n` | — |  |
-
-**每片芯片的引脚连接**
-
-- `74LS02 U_NOR`：`A1`=q3　`B1`=q3　`Y1`=nq3　`A2`=rst　`B2`=rst　`Y2`=nrst
-- `74LS74 U_FF1`：`CLR1`=nrst　`CLK1`=clk　`D1`=nq3　`Q1`=q0　`Q1n`=q0_n　`CLR2`=nrst　`CLK2`=clk　`D2`=q0　`Q2`=q1　`Q2n`=q1_n
-- `74LS74 U_FF2`：`CLR1`=nrst　`CLK1`=clk　`D1`=q1　`Q1`=q2　`Q1n`=q2_n　`CLR2`=nrst　`CLK2`=clk　`D2`=q2　`Q2`=q3　`Q2n`=q3_n
+| `clk` | — | 74LS74 U_FF1.CLK1、74LS74 U_FF1.CLK2、74LS74 U_FF2.CLK1、74LS74 U_FF2.CLK2 |  |
+| `nq3` | 74LS02 U_NOR.Y1 | 74LS74 U_FF1.D1 |  |
+| `nrst` | 74LS02 U_NOR.Y2 | 74LS74 U_FF1.CLR1、74LS74 U_FF1.CLR2、74LS74 U_FF2.CLR1、74LS74 U_FF2.CLR2 |  |
+| `q0` | 74LS74 U_FF1.Q1 | 74LS74 U_FF1.D2 | **顶层输出** |
+| `q0_n` | 74LS74 U_FF1.Q1n | — |  |
+| `q1` | 74LS74 U_FF1.Q2 | 74LS74 U_FF2.D1 | **顶层输出** |
+| `q1_n` | 74LS74 U_FF1.Q2n | — |  |
+| `q2` | 74LS74 U_FF2.Q1 | 74LS74 U_FF2.D2 | **顶层输出** |
+| `q2_n` | 74LS74 U_FF2.Q1n | — |  |
+| `q3` | 74LS74 U_FF2.Q2 | 74LS02 U_NOR.A1、74LS02 U_NOR.B1 | **顶层输出** |
+| `q3_n` | 74LS74 U_FF2.Q2n | — |  |
+| `rst` | — | 74LS02 U_NOR.A2、74LS02 U_NOR.B2 | **顶层输入** |
 
 <!-- CHIPS-AUTO-END -->

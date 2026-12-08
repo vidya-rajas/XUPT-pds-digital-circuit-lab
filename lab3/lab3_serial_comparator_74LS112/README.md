@@ -121,7 +121,6 @@ lab3_serial_comparator_74LS112/
 
 ![74LS02 引脚图](../../docs/chips/74LS02.png)
 
-
 Y = ¬(A+B)。引脚顺序和 74LS00 不同，**输出在左、输入在右**：
 
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
@@ -138,7 +137,6 @@ Y = ¬(A+B)。引脚顺序和 74LS00 不同，**输出在左、输入在右**：
 
 ![74LS112 引脚图](../../docs/chips/74LS112.png)
 
-
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
 |:--:|---|---|:--:|---|---|
 | 1 | 1CLK | 入 | 16 | VCC | 电源 |
@@ -154,7 +152,6 @@ Y = ¬(A+B)。引脚顺序和 74LS00 不同，**输出在左、输入在右**：
 
 ![74LS20 引脚图](../../docs/chips/74LS20.png)
 
-
 Y = ¬(A·B·C·D)，两个门互相独立。
 
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
@@ -167,34 +164,27 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 | 6 | 1Y | 出 | 9 | 2A | 入 |
 | 7 | GND | 地 | 8 | 2Y | 出 |
 
-### 本工程的连接
+### 接线表
 
-| 网络 | 驱动端 | 负载端 | 类型 |
+| 网络 | 驱动（输出脚） | 负载（输入脚） | 类型 |
 |---|---|---|---|
-| `a` | — | `U_NOR1.A1`、`U_NOR1.B1`、`U_NAND.A1` | **顶层输入** |
-| `na` | `U_NOR1.Y1` | `U_NAND.A2` |  |
-| `b` | — | `U_NOR1.A2`、`U_NOR1.B2`、`U_NAND.B2` | **顶层输入** |
-| `nb` | `U_NOR1.Y2` | `U_NAND.B1` |  |
-| `g` | `U_FF.Q1` | `U_NOR1.A3`、`U_NOR1.B3`、`U_NOR2.A3` | **顶层输出** |
-| `ng` | `U_NOR1.Y3` | `U_NAND.C2` |  |
-| `l` | `U_FF.Q2` | `U_NOR1.A4`、`U_NOR1.B4`、`U_NOR2.B3` | **顶层输出** |
-| `nl` | `U_NOR1.Y4` | `U_NAND.C1` |  |
-| `njg` | `U_NAND.Y1` | `U_NOR2.A1`、`U_NOR2.B1` |  |
-| `njl` | `U_NAND.Y2` | `U_NOR2.A2`、`U_NOR2.B2` |  |
-| `jg` | `U_NOR2.Y1` | `U_FF.J1` |  |
-| `jl` | `U_NOR2.Y2` | `U_FF.J2` |  |
-| `e` | `U_NOR2.Y3` | — | **顶层输出** |
-| `rst` | — | `U_NOR2.A4`、`U_NOR2.B4` | **顶层输入** |
-| `nrst` | `U_NOR2.Y4` | `U_FF.CLR1`、`U_FF.CLR2` |  |
-| `cp` | — | `U_FF.CLK1`、`U_FF.CLK2` | **顶层输入** |
-| `qg_n` | `U_FF.Q1n` | — |  |
-| `ql_n` | `U_FF.Q2n` | — |  |
-
-**每片芯片的引脚连接**
-
-- `74LS02 U_NOR1`：`A1`=a　`B1`=a　`Y1`=na　`A2`=b　`B2`=b　`Y2`=nb　`A3`=g　`B3`=g　`Y3`=ng　`A4`=l　`B4`=l　`Y4`=nl
-- `74LS20 U_NAND`：`A1`=a　`B1`=nb　`C1`=nl　`Y1`=njg　`A2`=na　`B2`=b　`C2`=ng　`Y2`=njl
-- `74LS02 U_NOR2`：`A1`=njg　`B1`=njg　`Y1`=jg　`A2`=njl　`B2`=njl　`Y2`=jl　`A3`=g　`B3`=l　`Y3`=e　`A4`=rst　`B4`=rst　`Y4`=nrst
-- `74LS112 U_FF`：`CLR1`=nrst　`CLK1`=cp　`J1`=jg　`Q1`=g　`Q1n`=qg_n　`CLR2`=nrst　`CLK2`=cp　`J2`=jl　`Q2`=l　`Q2n`=ql_n
+| `a` | — | 74LS02 U_NOR1.A1、74LS02 U_NOR1.B1、74LS20 U_NAND.A1 | **顶层输入** |
+| `b` | — | 74LS02 U_NOR1.A2、74LS02 U_NOR1.B2、74LS20 U_NAND.B2 | **顶层输入** |
+| `cp` | — | 74LS112 U_FF.CLK1、74LS112 U_FF.CLK2 | **顶层输入** |
+| `e` | 74LS02 U_NOR2.Y3 | — | **顶层输出** |
+| `g` | 74LS112 U_FF.Q1 | 74LS02 U_NOR1.A3、74LS02 U_NOR1.B3、74LS02 U_NOR2.A3 | **顶层输出** |
+| `jg` | 74LS02 U_NOR2.Y1 | 74LS112 U_FF.J1 |  |
+| `jl` | 74LS02 U_NOR2.Y2 | 74LS112 U_FF.J2 |  |
+| `l` | 74LS112 U_FF.Q2 | 74LS02 U_NOR1.A4、74LS02 U_NOR1.B4、74LS02 U_NOR2.B3 | **顶层输出** |
+| `na` | 74LS02 U_NOR1.Y1 | 74LS20 U_NAND.A2 |  |
+| `nb` | 74LS02 U_NOR1.Y2 | 74LS20 U_NAND.B1 |  |
+| `ng` | 74LS02 U_NOR1.Y3 | 74LS20 U_NAND.C2 |  |
+| `njg` | 74LS20 U_NAND.Y1 | 74LS02 U_NOR2.A1、74LS02 U_NOR2.B1 |  |
+| `njl` | 74LS20 U_NAND.Y2 | 74LS02 U_NOR2.A2、74LS02 U_NOR2.B2 |  |
+| `nl` | 74LS02 U_NOR1.Y4 | 74LS20 U_NAND.C1 |  |
+| `nrst` | 74LS02 U_NOR2.Y4 | 74LS112 U_FF.CLR1、74LS112 U_FF.CLR2 |  |
+| `qg_n` | 74LS112 U_FF.Q1n | — |  |
+| `ql_n` | 74LS112 U_FF.Q2n | — |  |
+| `rst` | — | 74LS02 U_NOR2.A4、74LS02 U_NOR2.B4 | **顶层输入** |
 
 <!-- CHIPS-AUTO-END -->
