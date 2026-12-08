@@ -103,3 +103,12 @@ lab5_5.12.3_cyclic_light/
   constr/lab5_5.12.3_cyclic_light.fdc
   README.md / USAGE.md
 ```
+
+<!-- CHIPS-AUTO-START -->
+## 芯片与引脚（本工程直接可查）
+
+本工程是**行为级实现**，没有实例化 74LS 芯片，因此没有芯片引脚图。
+
+**顶层端口**：输入 `clk`；输出 `led0` `led1` `led2` `led3` `led4` `led5` `led6` `led7`
+
+<!-- CHIPS-AUTO-END -->

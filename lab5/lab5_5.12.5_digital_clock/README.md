@@ -42,3 +42,12 @@ lab5_5.12.5_digital_clock/
   rtl/clock_24h.v
   constr/lab5_5.12.5_digital_clock.fdc
 ```
+
+<!-- CHIPS-AUTO-START -->
+## 芯片与引脚（本工程直接可查）
+
+本工程是**行为级实现**，没有实例化 74LS 芯片，因此没有芯片引脚图。
+
+**顶层端口**：输入 `clk` `run` `sel` `set_h` `set_m`；输出 `seg_a` `seg_b` `seg_c` `seg_d` `seg_e` `seg_f` `seg_g` `seg_dp` `dig1` `dig2` `dig3` `dig4` `chime`
+
+<!-- CHIPS-AUTO-END -->

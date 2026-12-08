@@ -134,3 +134,12 @@ lab5_5.12.2_tug_of_war/
   constr/lab5_5.12.2_tug_of_war.fdc
   README.md / USAGE.md
 ```
+
+<!-- CHIPS-AUTO-START -->
+## 芯片与引脚（本工程直接可查）
+
+本工程是**行为级实现**，没有实例化 74LS 芯片，因此没有芯片引脚图。
+
+**顶层端口**：输入 `clk` `btn_a` `btn_b` `btn_rst`；输出 `led0` `led1` `led2` `led3` `led4` `led5` `led6` `seg_a` `seg_b` `seg_c` `seg_d` `seg_e` `seg_f` `seg_g` `seg_dp` `dig1` `dig2` `dig3` `dig4`
+
+<!-- CHIPS-AUTO-END -->
