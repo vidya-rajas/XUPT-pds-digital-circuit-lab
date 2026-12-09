@@ -1,0 +1,199 @@
+//
+// Generated (version 2022.2-SP1-Lite<build 132640>) at Wed Dec  9 19:17:07 2026
+//
+
+module gate74LS283
+(
+    input nt_a0,
+    input nt_a1,
+    input nt_b0,
+    input nt_b1,
+    output S1,
+    output S2
+);
+
+    GTP_LUT4 /* N4_1_ab0 */ #(
+            .INIT(16'b1000000000000000))
+        N4_1_ab0 (
+            .Z (S2),
+            .I0 (nt_a0),
+            .I1 (nt_a1),
+            .I2 (nt_b0),
+            .I3 (nt_b1));
+	// LUT = I0&I1&I2&I3 ;
+
+    GTP_LUT4 /* N4_1_sum0 */ #(
+            .INIT(16'b0110101011000000))
+        N4_1_sum0 (
+            .Z (S1),
+            .I0 (nt_a0),
+            .I1 (nt_a1),
+            .I2 (nt_b0),
+            .I3 (nt_b1));
+	// LUT = (I1&I2&~I3)|(I0&~I2&I3)|(I0&~I1&I3)|(~I0&I1&I2) ;
+
+
+endmodule
+
+
+module gate74LS283_unq4
+(
+    input nt_a0,
+    input nt_a1,
+    input nt_b0,
+    input nt_b1,
+    output S1
+);
+
+    GTP_LUT4 /* N4_1_sum0 */ #(
+            .INIT(16'b0100110000000000))
+        N4_1_sum0 (
+            .Z (S1),
+            .I0 (nt_a0),
+            .I1 (nt_a1),
+            .I2 (nt_b0),
+            .I3 (nt_b1));
+	// LUT = (I1&~I2&I3)|(~I0&I1&I3) ;
+
+
+endmodule
+
+
+module gate74LS00
+(
+    input A1,
+    input B1,
+    output N0
+);
+
+    GTP_LUT2 /* N0 */ #(
+            .INIT(4'b1000))
+        N0_vname (
+            .Z (N0),
+            .I0 (A1),
+            .I1 (B1));
+    // defparam N0_vname.orig_name = N0;
+	// LUT = I0&I1 ;
+	// ../rtl/gate74LS00.v:10
+
+
+endmodule
+
+
+module multiplier_2x2
+(
+    input a0,
+    input a1,
+    input b0,
+    input b1,
+    output p0,
+    output p1,
+    output p2,
+    output p3
+);
+    wire \U_AND1/N0_rnmt ;
+    wire c1;
+    wire nt_a0;
+    wire nt_a1;
+    wire nt_b0;
+    wire nt_b1;
+    wire nt_p1;
+    wire nt_p2;
+
+    GTP_GRS GRS_INST (
+            .GRS_N (1'b1));
+
+    gate74LS283 U1 (
+            .S1 (nt_p1),
+            .S2 (c1),
+            .nt_a0 (nt_a0),
+            .nt_a1 (nt_a1),
+            .nt_b0 (nt_b0),
+            .nt_b1 (nt_b1));
+	// ../rtl/multiplier_2x2.v:31
+
+    gate74LS283_unq4 U2 (
+            .S1 (nt_p2),
+            .nt_a0 (nt_a0),
+            .nt_a1 (nt_a1),
+            .nt_b0 (nt_b0),
+            .nt_b1 (nt_b1));
+	// ../rtl/multiplier_2x2.v:39
+
+    gate74LS00 U_AND1 (
+            .N0 (\U_AND1/N0_rnmt ),
+            .A1 (nt_a0),
+            .B1 (nt_b0));
+	// ../rtl/multiplier_2x2.v:16
+
+(* PAP_IO_DIRECTION="INPUT", PAP_IO_LOC="H14", PAP_IO_VCCIO="3.3", PAP_IO_STANDARD="LVCMOS33", PAP_IO_NONE="TRUE" *)    GTP_INBUF /* a0_ibuf */ #(
+            .IOSTANDARD("DEFAULT"), 
+            .TERM_DDR("ON"))
+        a0_ibuf (
+            .O (nt_a0),
+            .I (a0));
+	// ../rtl/multiplier_2x2.v:7
+
+(* PAP_IO_DIRECTION="INPUT", PAP_IO_LOC="G13", PAP_IO_VCCIO="3.3", PAP_IO_STANDARD="LVCMOS33", PAP_IO_NONE="TRUE" *)    GTP_INBUF /* a1_ibuf */ #(
+            .IOSTANDARD("DEFAULT"), 
+            .TERM_DDR("ON"))
+        a1_ibuf (
+            .O (nt_a1),
+            .I (a1));
+	// ../rtl/multiplier_2x2.v:7
+
+(* PAP_IO_DIRECTION="INPUT", PAP_IO_LOC="J15", PAP_IO_VCCIO="3.3", PAP_IO_STANDARD="LVCMOS33", PAP_IO_NONE="TRUE" *)    GTP_INBUF /* b0_ibuf */ #(
+            .IOSTANDARD("DEFAULT"), 
+            .TERM_DDR("ON"))
+        b0_ibuf (
+            .O (nt_b0),
+            .I (b0));
+	// ../rtl/multiplier_2x2.v:7
+
+(* PAP_IO_DIRECTION="INPUT", PAP_IO_LOC="H13", PAP_IO_VCCIO="3.3", PAP_IO_STANDARD="LVCMOS33", PAP_IO_NONE="TRUE" *)    GTP_INBUF /* b1_ibuf */ #(
+            .IOSTANDARD("DEFAULT"), 
+            .TERM_DDR("ON"))
+        b1_ibuf (
+            .O (nt_b1),
+            .I (b1));
+	// ../rtl/multiplier_2x2.v:7
+
+(* PAP_IO_DIRECTION="OUTPUT", PAP_IO_LOC="N15", PAP_IO_VCCIO="3.3", PAP_IO_STANDARD="LVCMOS33", PAP_IO_DRIVE="4", PAP_IO_NONE="TRUE", PAP_IO_SLEW="SLOW" *)    GTP_OUTBUF /* p0_obuf */ #(
+            .IOSTANDARD("DEFAULT"), 
+            .SLEW_RATE("SLOW"), 
+            .DRIVE_STRENGTH("8"))
+        p0_obuf (
+            .O (p0),
+            .I (\U_AND1/N0_rnmt ));
+	// ../rtl/multiplier_2x2.v:8
+
+(* PAP_IO_DIRECTION="OUTPUT", PAP_IO_LOC="K18", PAP_IO_VCCIO="3.3", PAP_IO_STANDARD="LVCMOS33", PAP_IO_DRIVE="4", PAP_IO_NONE="TRUE", PAP_IO_SLEW="SLOW" *)    GTP_OUTBUF /* p1_obuf */ #(
+            .IOSTANDARD("DEFAULT"), 
+            .SLEW_RATE("SLOW"), 
+            .DRIVE_STRENGTH("8"))
+        p1_obuf (
+            .O (p1),
+            .I (nt_p1));
+	// ../rtl/multiplier_2x2.v:8
+
+(* PAP_IO_DIRECTION="OUTPUT", PAP_IO_LOC="J16", PAP_IO_VCCIO="3.3", PAP_IO_STANDARD="LVCMOS33", PAP_IO_DRIVE="4", PAP_IO_NONE="TRUE", PAP_IO_SLEW="SLOW" *)    GTP_OUTBUF /* p2_obuf */ #(
+            .IOSTANDARD("DEFAULT"), 
+            .SLEW_RATE("SLOW"), 
+            .DRIVE_STRENGTH("8"))
+        p2_obuf (
+            .O (p2),
+            .I (nt_p2));
+	// ../rtl/multiplier_2x2.v:8
+
+(* PAP_IO_DIRECTION="OUTPUT", PAP_IO_LOC="H16", PAP_IO_VCCIO="3.3", PAP_IO_STANDARD="LVCMOS33", PAP_IO_DRIVE="4", PAP_IO_NONE="TRUE", PAP_IO_SLEW="SLOW" *)    GTP_OUTBUF /* p3_obuf */ #(
+            .IOSTANDARD("DEFAULT"), 
+            .SLEW_RATE("SLOW"), 
+            .DRIVE_STRENGTH("8"))
+        p3_obuf (
+            .O (p3),
+            .I (c1));
+	// ../rtl/multiplier_2x2.v:8
+
+
+endmodule
+

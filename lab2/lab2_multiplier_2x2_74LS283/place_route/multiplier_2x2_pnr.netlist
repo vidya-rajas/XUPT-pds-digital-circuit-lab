@@ -29,7 +29,7 @@ L3;1
 L4;1
 
 Inst
-U2/N4_1_sum0/gateop_perm;gopLUT5
+U1/N4_1_sum1/gateop_perm;gopLUT5
 Pin
 Z;2
 L0;1
@@ -216,7 +216,6 @@ b0;
 b0_ibuf/ntD;
 b1;
 b1_ibuf/ntD;
-c1;
 nt_a0;
 nt_a1;
 nt_b0;
@@ -231,6 +230,7 @@ nt_hard_wire_6;
 nt_hard_wire_7;
 nt_p1;
 nt_p2;
+nt_p3;
 p0;
 p0_obuf/ntO;
 p1;

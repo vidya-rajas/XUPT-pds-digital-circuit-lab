@@ -72,42 +72,7 @@
             <data>0</data>
             <row>
                 <data>U1</data>
-                <data>2</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-                <data>0</data>
-            </row>
-            <row>
-                <data>U2</data>
-                <data>1</data>
+                <data>3</data>
                 <data>0</data>
                 <data>0</data>
                 <data>0</data>
@@ -447,7 +412,7 @@ Total I/O ports = 8 of 240 (3.33%)
         <row>
             <data>0h:0m:8s</data>
             <data>0h:0m:8s</data>
-            <data>0h:0m:9s</data>
+            <data>0h:0m:7s</data>
             <data>278</data>
             <data>WINDOWS 10 x86_64</data>
             <data>Unknown</data>
@@ -478,22 +443,22 @@ Total I/O ports = 8 of 240 (3.33%)
             <data message="4">Constant propagation done on U1/N4_1_sum1 (bmsREDXOR).</data>
         </row>
         <row>
-            <data message="4">Constant propagation done on U2/N4_1_sum0 (bmsREDXOR).</data>
+            <data message="4">Constant propagation done on U1/N4_1_ab1 (bmsREDAND).</data>
         </row>
         <row>
-            <data message="4">Constant propagation done on U2/N4_1_bc0 (bmsREDAND).</data>
+            <data message="4">Constant propagation done on U1/N4_1_bc1 (bmsREDAND).</data>
         </row>
         <row>
-            <data message="4">Constant propagation done on U2/N4_1_ac0 (bmsREDAND).</data>
-        </row>
-        <row>
-            <data message="4">Constant propagation done on U2/N4_1_sum1 (bmsREDXOR).</data>
+            <data message="4">Constant propagation done on U1/N4_1_sum2 (bmsREDXOR).</data>
         </row>
         <row>
             <data message="4">Constant propagation done on U1/N4_1_maj0 (bmsREDXOR).</data>
         </row>
         <row>
-            <data message="4">Constant propagation done on U2/N4_1_maj0 (bmsREDXOR).</data>
+            <data message="4">Constant propagation done on U1/N4_1_maj1 (bmsREDXOR).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on U1/N4_1_ac1 (bmsREDAND).</data>
         </row>
         <row>
             <data message="5">prevent name conflict by renaming net U_AND1/N0 to U_AND1/N0_rnmt</data>

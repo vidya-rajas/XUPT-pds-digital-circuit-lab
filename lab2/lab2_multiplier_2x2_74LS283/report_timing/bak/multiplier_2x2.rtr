@@ -1,0 +1,491 @@
+
+----------------------------------------------------------------------------------------------------
+| Tool Version : Fabric Compiler (version 2022.2-SP1-Lite <build 132640>)
+| Date         : Wed Dec  9 19:17:56 2026
+| Design       : multiplier_2x2
+| Device       : PGL22G
+| Speed Grade  : -6
+| Package      : MBG324
+----------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------
+| Timing Models: Production
+| Tcl Command  : report_timing 
+----------------------------------------------------------------------------------------------------
+
+Timing analysis mode : multi corner
+
+ Clock Summary:                                                                                       
+******************************************************************************************************
+                                                                           Clock   Non-clock          
+ Clock                    Period       Waveform       Type                 Loads       Loads  Sources 
+------------------------------------------------------------------------------------------------------
+======================================================================================================
+
+ Clock Groups:                                                                                      
+****************************************************************************************************
+ Clock Group                   Group Type                 Clocks                                    
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+
+ Performance Summary:                                                                               
+****************************************************************************************************
+                              Requested       Estimated      Requested      Estimated               
+ Clock                        Frequency       Frequency      Period         Period             Slack
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+
+Design Summary : All Constraints Met.
+
+Setup Summary(Slow Corner):
+****************************************************************************************************
+                                                                          TNS Failing      TNS Total
+ Launch Clock           Capture Clock              WNS(ns)     TNS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+
+Hold Summary(Slow Corner):
+****************************************************************************************************
+                                                                          THS Failing      THS Total
+ Launch Clock           Capture Clock              WHS(ns)     THS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+
+Recovery Summary(Slow Corner):
+****************************************************************************************************
+                                                                          TNS Failing      TNS Total
+ Launch Clock           Capture Clock              WNS(ns)     TNS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+
+Removal Summary(Slow Corner):
+****************************************************************************************************
+                                                                          THS Failing      THS Total
+ Launch Clock           Capture Clock              WHS(ns)     THS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+
+Minimum Pulse Width Summary(Slow Corner):
+****************************************************************************************************
+                                                                         WPWS Failing     WPWS Total
+ Clock                                            WPWS(ns)    TPWS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+
+Setup Summary(Fast Corner):
+****************************************************************************************************
+                                                                          TNS Failing      TNS Total
+ Launch Clock           Capture Clock              WNS(ns)     TNS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+
+Hold Summary(Fast Corner):
+****************************************************************************************************
+                                                                          THS Failing      THS Total
+ Launch Clock           Capture Clock              WHS(ns)     THS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+
+Recovery Summary(Fast Corner):
+****************************************************************************************************
+                                                                          TNS Failing      TNS Total
+ Launch Clock           Capture Clock              WNS(ns)     TNS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+
+Removal Summary(Fast Corner):
+****************************************************************************************************
+                                                                          THS Failing      THS Total
+ Launch Clock           Capture Clock              WHS(ns)     THS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+
+Minimum Pulse Width Summary(Fast Corner):
+****************************************************************************************************
+                                                                         WPWS Failing     WPWS Total
+ Clock                                            WPWS(ns)    TPWS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+
+Slow Corner
+****************************************************************************************************
+====================================================================================================
+
+Startpoint  : b0 (port)
+Endpoint    : p0 (port)
+Path Group  : **default**
+Path Type   : max (slow corner)
+Path Class  : combinational timing path
+
+ Location                          Delay Type             Incr        Path         Logical Resource 
+----------------------------------------------------------------------------------------------------
+
+
+ J15                                                     0.000       0.000 r       b0 (port)        
+                                   net (fanout=1)        0.026       0.026         b0               
+ IOBD_152_210/DIN                  td                    1.100       1.126 r       b0_ibuf/opit_0/O 
+                                   net (fanout=1)        0.000       1.126         b0_ibuf/ntD      
+ IOL_151_210/RX_DATA_DD            td                    0.111       1.237 r       b0_ibuf/opit_1/OUT
+                                   net (fanout=4)        0.716       1.953         nt_b0            
+ CLMA_146_213/Y0                   td                    0.281       2.234 f       U_AND1/N0/gateop_perm/Z
+                                   net (fanout=1)        1.254       3.488         U_AND1/N0_rnmt   
+ IOL_151_134/DO                    td                    0.122       3.610 f       p0_obuf/opit_1/O 
+                                   net (fanout=1)        0.000       3.610         p0_obuf/ntO      
+ IOBD_152_134/PAD                  td                    2.788       6.398 f       p0_obuf/opit_0/O 
+                                   net (fanout=1)        0.071       6.469         p0               
+ N15                                                                       f       p0 (port)        
+
+ Data arrival time                                                   6.469         Logic Levels: 5  
+                                                                                   Logic: 4.402ns(68.048%), Route: 2.067ns(31.952%)
+====================================================================================================
+
+====================================================================================================
+
+Startpoint  : a1 (port)
+Endpoint    : p1 (port)
+Path Group  : **default**
+Path Type   : max (slow corner)
+Path Class  : combinational timing path
+
+ Location                          Delay Type             Incr        Path         Logical Resource 
+----------------------------------------------------------------------------------------------------
+
+
+ G13                                                     0.000       0.000 r       a1 (port)        
+                                   net (fanout=1)        0.043       0.043         a1               
+ IOBS_152_233/DIN                  td                    1.100       1.143 r       a1_ibuf/opit_0/O 
+                                   net (fanout=1)        0.000       1.143         a1_ibuf/ntD      
+ IOL_151_233/RX_DATA_DD            td                    0.111       1.254 r       a1_ibuf/opit_1/OUT
+                                   net (fanout=3)        0.596       1.850         nt_a1            
+ CLMA_146_213/Y2                   td                    0.283       2.133 f       U1/N4_1_sum0/gateop_perm/Z
+                                   net (fanout=1)        0.959       3.092         nt_p1            
+ IOL_151_170/DO                    td                    0.122       3.214 f       p1_obuf/opit_1/O 
+                                   net (fanout=1)        0.000       3.214         p1_obuf/ntO      
+ IOBD_152_170/PAD                  td                    2.788       6.002 f       p1_obuf/opit_0/O 
+                                   net (fanout=1)        0.065       6.067         p1               
+ K18                                                                       f       p1 (port)        
+
+ Data arrival time                                                   6.067         Logic Levels: 5  
+                                                                                   Logic: 4.404ns(72.589%), Route: 1.663ns(27.411%)
+====================================================================================================
+
+====================================================================================================
+
+Startpoint  : a0 (port)
+Endpoint    : p2 (port)
+Path Group  : **default**
+Path Type   : max (slow corner)
+Path Class  : combinational timing path
+
+ Location                          Delay Type             Incr        Path         Logical Resource 
+----------------------------------------------------------------------------------------------------
+
+
+ H14                                                     0.000       0.000 r       a0 (port)        
+                                   net (fanout=1)        0.033       0.033         a0               
+ IOBD_152_226/DIN                  td                    1.100       1.133 r       a0_ibuf/opit_0/O 
+                                   net (fanout=1)        0.000       1.133         a0_ibuf/ntD      
+ IOL_151_226/RX_DATA_DD            td                    0.111       1.244 r       a0_ibuf/opit_1/OUT
+                                   net (fanout=4)        0.584       1.828         nt_a0            
+ CLMA_146_213/Y1                   td                    0.271       2.099 f       U2/N4_1_sum0/gateop_perm/Z
+                                   net (fanout=1)        0.422       2.521         nt_p2            
+ IOL_151_205/DO                    td                    0.122       2.643 f       p2_obuf/opit_1/O 
+                                   net (fanout=1)        0.000       2.643         p2_obuf/ntO      
+ IOBS_152_205/PAD                  td                    2.788       5.431 f       p2_obuf/opit_0/O 
+                                   net (fanout=1)        0.051       5.482         p2               
+ J16                                                                       f       p2 (port)        
+
+ Data arrival time                                                   5.482         Logic Levels: 5  
+                                                                                   Logic: 4.392ns(80.117%), Route: 1.090ns(19.883%)
+====================================================================================================
+
+====================================================================================================
+
+Startpoint  : b1 (port)
+Endpoint    : p3 (port)
+Path Group  : **default**
+Path Type   : min (slow corner)
+Path Class  : combinational timing path
+
+ Location                          Delay Type             Incr        Path         Logical Resource 
+----------------------------------------------------------------------------------------------------
+
+
+ H13                                                     0.000       0.000 r       b1 (port)        
+                                   net (fanout=1)        0.046       0.046         b1               
+ IOBS_152_225/DIN                  td                    0.916       0.962 r       b1_ibuf/opit_0/O 
+                                   net (fanout=1)        0.000       0.962         b1_ibuf/ntD      
+ IOL_151_225/RX_DATA_DD            td                    0.092       1.054 r       b1_ibuf/opit_1/OUT
+                                   net (fanout=3)        0.335       1.389         nt_b1            
+ CLMA_146_208/Y0                   td                    0.163       1.552 r       U1/N4_1_ab0/gateop_perm/Z
+                                   net (fanout=1)        0.295       1.847         c1               
+ IOL_151_206/DO                    td                    0.105       1.952 r       p3_obuf/opit_1/O 
+                                   net (fanout=1)        0.000       1.952         p3_obuf/ntO      
+ IOBD_152_206/PAD                  td                    1.871       3.823 r       p3_obuf/opit_0/O 
+                                   net (fanout=1)        0.051       3.874         p3               
+ H16                                                                       r       p3 (port)        
+
+ Data arrival time                                                   3.874         Logic Levels: 5  
+                                                                                   Logic: 3.147ns(81.234%), Route: 0.727ns(18.766%)
+====================================================================================================
+
+====================================================================================================
+
+Startpoint  : a1 (port)
+Endpoint    : p2 (port)
+Path Group  : **default**
+Path Type   : min (slow corner)
+Path Class  : combinational timing path
+
+ Location                          Delay Type             Incr        Path         Logical Resource 
+----------------------------------------------------------------------------------------------------
+
+
+ G13                                                     0.000       0.000 r       a1 (port)        
+                                   net (fanout=1)        0.043       0.043         a1               
+ IOBS_152_233/DIN                  td                    0.916       0.959 r       a1_ibuf/opit_0/O 
+                                   net (fanout=1)        0.000       0.959         a1_ibuf/ntD      
+ IOL_151_233/RX_DATA_DD            td                    0.092       1.051 r       a1_ibuf/opit_1/OUT
+                                   net (fanout=3)        0.430       1.481         nt_a1            
+ CLMA_146_213/Y1                   td                    0.140       1.621 r       U2/N4_1_sum0/gateop_perm/Z
+                                   net (fanout=1)        0.400       2.021         nt_p2            
+ IOL_151_205/DO                    td                    0.105       2.126 r       p2_obuf/opit_1/O 
+                                   net (fanout=1)        0.000       2.126         p2_obuf/ntO      
+ IOBS_152_205/PAD                  td                    1.871       3.997 r       p2_obuf/opit_0/O 
+                                   net (fanout=1)        0.051       4.048         p2               
+ J16                                                                       r       p2 (port)        
+
+ Data arrival time                                                   4.048         Logic Levels: 5  
+                                                                                   Logic: 3.124ns(77.174%), Route: 0.924ns(22.826%)
+====================================================================================================
+
+====================================================================================================
+
+Startpoint  : a0 (port)
+Endpoint    : p1 (port)
+Path Group  : **default**
+Path Type   : min (slow corner)
+Path Class  : combinational timing path
+
+ Location                          Delay Type             Incr        Path         Logical Resource 
+----------------------------------------------------------------------------------------------------
+
+
+ H14                                                     0.000       0.000 f       a0 (port)        
+                                   net (fanout=1)        0.033       0.033         a0               
+ IOBD_152_226/DIN                  td                    0.999       1.032 f       a0_ibuf/opit_0/O 
+                                   net (fanout=1)        0.000       1.032         a0_ibuf/ntD      
+ IOL_151_226/RX_DATA_DD            td                    0.093       1.125 f       a0_ibuf/opit_1/OUT
+                                   net (fanout=4)        0.314       1.439         nt_a0            
+ CLMA_146_213/Y2                   td                    0.137       1.576 r       U1/N4_1_sum0/gateop_perm/Z
+                                   net (fanout=1)        0.783       2.359         nt_p1            
+ IOL_151_170/DO                    td                    0.105       2.464 r       p1_obuf/opit_1/O 
+                                   net (fanout=1)        0.000       2.464         p1_obuf/ntO      
+ IOBD_152_170/PAD                  td                    1.871       4.335 r       p1_obuf/opit_0/O 
+                                   net (fanout=1)        0.065       4.400         p1               
+ K18                                                                       r       p1 (port)        
+
+ Data arrival time                                                   4.400         Logic Levels: 5  
+                                                                                   Logic: 3.205ns(72.841%), Route: 1.195ns(27.159%)
+====================================================================================================
+
+====================================================================================================
+Fast Corner
+****************************************************************************************************
+====================================================================================================
+
+Startpoint  : b0 (port)
+Endpoint    : p0 (port)
+Path Group  : **default**
+Path Type   : max (fast corner)
+Path Class  : combinational timing path
+
+ Location                          Delay Type             Incr        Path         Logical Resource 
+----------------------------------------------------------------------------------------------------
+
+
+ J15                                                     0.000       0.000 r       b0 (port)        
+                                   net (fanout=1)        0.026       0.026         b0               
+ IOBD_152_210/DIN                  td                    0.859       0.885 r       b0_ibuf/opit_0/O 
+                                   net (fanout=1)        0.000       0.885         b0_ibuf/ntD      
+ IOL_151_210/RX_DATA_DD            td                    0.078       0.963 r       b0_ibuf/opit_1/OUT
+                                   net (fanout=4)        0.550       1.513         nt_b0            
+ CLMA_146_213/Y0                   td                    0.215       1.728 f       U_AND1/N0/gateop_perm/Z
+                                   net (fanout=1)        1.104       2.832         U_AND1/N0_rnmt   
+ IOL_151_134/DO                    td                    0.078       2.910 f       p0_obuf/opit_1/O 
+                                   net (fanout=1)        0.000       2.910         p0_obuf/ntO      
+ IOBD_152_134/PAD                  td                    1.960       4.870 f       p0_obuf/opit_0/O 
+                                   net (fanout=1)        0.071       4.941         p0               
+ N15                                                                       f       p0 (port)        
+
+ Data arrival time                                                   4.941         Logic Levels: 5  
+                                                                                   Logic: 3.190ns(64.562%), Route: 1.751ns(35.438%)
+====================================================================================================
+
+====================================================================================================
+
+Startpoint  : a1 (port)
+Endpoint    : p1 (port)
+Path Group  : **default**
+Path Type   : max (fast corner)
+Path Class  : combinational timing path
+
+ Location                          Delay Type             Incr        Path         Logical Resource 
+----------------------------------------------------------------------------------------------------
+
+
+ G13                                                     0.000       0.000 f       a1 (port)        
+                                   net (fanout=1)        0.043       0.043         a1               
+ IOBS_152_233/DIN                  td                    0.917       0.960 f       a1_ibuf/opit_0/O 
+                                   net (fanout=1)        0.000       0.960         a1_ibuf/ntD      
+ IOL_151_233/RX_DATA_DD            td                    0.078       1.038 f       a1_ibuf/opit_1/OUT
+                                   net (fanout=3)        0.415       1.453         nt_a1            
+ CLMA_146_213/Y2                   td                    0.217       1.670 f       U1/N4_1_sum0/gateop_perm/Z
+                                   net (fanout=1)        0.844       2.514         nt_p1            
+ IOL_151_170/DO                    td                    0.078       2.592 f       p1_obuf/opit_1/O 
+                                   net (fanout=1)        0.000       2.592         p1_obuf/ntO      
+ IOBD_152_170/PAD                  td                    1.960       4.552 f       p1_obuf/opit_0/O 
+                                   net (fanout=1)        0.065       4.617         p1               
+ K18                                                                       f       p1 (port)        
+
+ Data arrival time                                                   4.617         Logic Levels: 5  
+                                                                                   Logic: 3.250ns(70.392%), Route: 1.367ns(29.608%)
+====================================================================================================
+
+====================================================================================================
+
+Startpoint  : a0 (port)
+Endpoint    : p2 (port)
+Path Group  : **default**
+Path Type   : max (fast corner)
+Path Class  : combinational timing path
+
+ Location                          Delay Type             Incr        Path         Logical Resource 
+----------------------------------------------------------------------------------------------------
+
+
+ H14                                                     0.000       0.000 r       a0 (port)        
+                                   net (fanout=1)        0.033       0.033         a0               
+ IOBD_152_226/DIN                  td                    0.859       0.892 r       a0_ibuf/opit_0/O 
+                                   net (fanout=1)        0.000       0.892         a0_ibuf/ntD      
+ IOL_151_226/RX_DATA_DD            td                    0.078       0.970 r       a0_ibuf/opit_1/OUT
+                                   net (fanout=4)        0.460       1.430         nt_a0            
+ CLMA_146_213/Y1                   td                    0.207       1.637 f       U2/N4_1_sum0/gateop_perm/Z
+                                   net (fanout=1)        0.370       2.007         nt_p2            
+ IOL_151_205/DO                    td                    0.078       2.085 f       p2_obuf/opit_1/O 
+                                   net (fanout=1)        0.000       2.085         p2_obuf/ntO      
+ IOBS_152_205/PAD                  td                    1.960       4.045 f       p2_obuf/opit_0/O 
+                                   net (fanout=1)        0.051       4.096         p2               
+ J16                                                                       f       p2 (port)        
+
+ Data arrival time                                                   4.096         Logic Levels: 5  
+                                                                                   Logic: 3.182ns(77.686%), Route: 0.914ns(22.314%)
+====================================================================================================
+
+====================================================================================================
+
+Startpoint  : b1 (port)
+Endpoint    : p3 (port)
+Path Group  : **default**
+Path Type   : min (fast corner)
+Path Class  : combinational timing path
+
+ Location                          Delay Type             Incr        Path         Logical Resource 
+----------------------------------------------------------------------------------------------------
+
+
+ H13                                                     0.000       0.000 r       b1 (port)        
+                                   net (fanout=1)        0.046       0.046         b1               
+ IOBS_152_225/DIN                  td                    0.734       0.780 r       b1_ibuf/opit_0/O 
+                                   net (fanout=1)        0.000       0.780         b1_ibuf/ntD      
+ IOL_151_225/RX_DATA_DD            td                    0.066       0.846 r       b1_ibuf/opit_1/OUT
+                                   net (fanout=3)        0.270       1.116         nt_b1            
+ CLMA_146_208/Y0                   td                    0.139       1.255 r       U1/N4_1_ab0/gateop_perm/Z
+                                   net (fanout=1)        0.252       1.507         c1               
+ IOL_151_206/DO                    td                    0.070       1.577 r       p3_obuf/opit_1/O 
+                                   net (fanout=1)        0.000       1.577         p3_obuf/ntO      
+ IOBD_152_206/PAD                  td                    1.582       3.159 r       p3_obuf/opit_0/O 
+                                   net (fanout=1)        0.051       3.210         p3               
+ H16                                                                       r       p3 (port)        
+
+ Data arrival time                                                   3.210         Logic Levels: 5  
+                                                                                   Logic: 2.591ns(80.717%), Route: 0.619ns(19.283%)
+====================================================================================================
+
+====================================================================================================
+
+Startpoint  : a1 (port)
+Endpoint    : p2 (port)
+Path Group  : **default**
+Path Type   : min (fast corner)
+Path Class  : combinational timing path
+
+ Location                          Delay Type             Incr        Path         Logical Resource 
+----------------------------------------------------------------------------------------------------
+
+
+ G13                                                     0.000       0.000 r       a1 (port)        
+                                   net (fanout=1)        0.043       0.043         a1               
+ IOBS_152_233/DIN                  td                    0.734       0.777 r       a1_ibuf/opit_0/O 
+                                   net (fanout=1)        0.000       0.777         a1_ibuf/ntD      
+ IOL_151_233/RX_DATA_DD            td                    0.066       0.843 r       a1_ibuf/opit_1/OUT
+                                   net (fanout=3)        0.356       1.199         nt_a1            
+ CLMA_146_213/Y1                   td                    0.118       1.317 r       U2/N4_1_sum0/gateop_perm/Z
+                                   net (fanout=1)        0.333       1.650         nt_p2            
+ IOL_151_205/DO                    td                    0.070       1.720 r       p2_obuf/opit_1/O 
+                                   net (fanout=1)        0.000       1.720         p2_obuf/ntO      
+ IOBS_152_205/PAD                  td                    1.582       3.302 r       p2_obuf/opit_0/O 
+                                   net (fanout=1)        0.051       3.353         p2               
+ J16                                                                       r       p2 (port)        
+
+ Data arrival time                                                   3.353         Logic Levels: 5  
+                                                                                   Logic: 2.570ns(76.648%), Route: 0.783ns(23.352%)
+====================================================================================================
+
+====================================================================================================
+
+Startpoint  : a0 (port)
+Endpoint    : p1 (port)
+Path Group  : **default**
+Path Type   : min (fast corner)
+Path Class  : combinational timing path
+
+ Location                          Delay Type             Incr        Path         Logical Resource 
+----------------------------------------------------------------------------------------------------
+
+
+ H14                                                     0.000       0.000 f       a0 (port)        
+                                   net (fanout=1)        0.033       0.033         a0               
+ IOBD_152_226/DIN                  td                    0.784       0.817 f       a0_ibuf/opit_0/O 
+                                   net (fanout=1)        0.000       0.817         a0_ibuf/ntD      
+ IOL_151_226/RX_DATA_DD            td                    0.066       0.883 f       a0_ibuf/opit_1/OUT
+                                   net (fanout=4)        0.287       1.170         nt_a0            
+ CLMA_146_213/Y2                   td                    0.116       1.286 r       U1/N4_1_sum0/gateop_perm/Z
+                                   net (fanout=1)        0.621       1.907         nt_p1            
+ IOL_151_170/DO                    td                    0.070       1.977 r       p1_obuf/opit_1/O 
+                                   net (fanout=1)        0.000       1.977         p1_obuf/ntO      
+ IOBD_152_170/PAD                  td                    1.582       3.559 r       p1_obuf/opit_0/O 
+                                   net (fanout=1)        0.065       3.624         p1               
+ K18                                                                       r       p1 (port)        
+
+ Data arrival time                                                   3.624         Logic Levels: 5  
+                                                                                   Logic: 2.618ns(72.241%), Route: 1.006ns(27.759%)
+====================================================================================================
+
+====================================================================================================
+
+Inputs and Outputs :
++----------------------------------------------------------------------------------------------------------------------------+
+| Type       | File Name                                                                                                    
++----------------------------------------------------------------------------------------------------------------------------+
+| Input      | C:/Users/Plutodls/Desktop/pds_work/lab2/lab2_multiplier_2x2_74LS283/place_route/multiplier_2x2_pnr.adf       
+| Output     | C:/Users/Plutodls/Desktop/pds_work/lab2/lab2_multiplier_2x2_74LS283/report_timing/multiplier_2x2_rtp.adf     
+|            | C:/Users/Plutodls/Desktop/pds_work/lab2/lab2_multiplier_2x2_74LS283/report_timing/multiplier_2x2.rtr         
+|            | C:/Users/Plutodls/Desktop/pds_work/lab2/lab2_multiplier_2x2_74LS283/report_timing/rtr.db                     
++----------------------------------------------------------------------------------------------------------------------------+
+
+
+Flow Command: report_timing 
+Peak memory: 860 MB
+Total CPU time to report_timing completion : 0h:0m:12s
+Process Total CPU time to report_timing completion : 0h:0m:12s
+Total real time to report_timing completion : 0h:0m:12s

@@ -3,7 +3,7 @@ project name,lab2_multiplier_2x2_74LS283.pds
 
 Single Seed:
 Seed,State,Convergence,Setup(Slow),Setup(Fast),Hold(Slow),Hold(Fast),Recovery(Slow),Recovery(Fast),Removal(Slow),Removal(Fast),PBM-GP,PBM-PreGP,PBM-PostGP,LP,Total Placement Cpu Time,Detailed routing,Total Routing Cpu Time,Wire Length After Post-GP,Wire Length After LP,Wire Length After DP,Routing Arc Length,Worst Slack After GP Timing,Worst Slack After LP Timing,Worst Slack Before RP,Worst Slack Before DP,Worst Slack After DP,Worst Slack After Placement,Worst Slack After TA By Preroute,TNS After DP,TNS Before Route,Setup(Slow) Total Failing TNS,Setup(Slow) Total Failing Endpoints,Hold(Slow) Total Failing THS,Hold(Slow) Total Failing Endpoints
-single,OK,OK,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0.02,1.42,0.03,1.08,88,86,86,65,NA,NA,2147483647,NA,NA,2147483647,NA,NA,0,NA,NA,NA,NA
+single,OK,OK,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0.02,1.38,0.02,1.08,88,86,86,65,NA,NA,2147483647,NA,NA,2147483647,NA,NA,0,NA,NA,NA,NA
 Pass Rate/Convergence Rate,100.00%,100.00%
 
 Synthesize:

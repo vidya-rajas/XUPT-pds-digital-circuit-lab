@@ -9,3 +9,12 @@ report_timing
 report_power 
 gen_netlist 
 gen_bit_stream 
+set_arch -family Logos -device PGL22G -speedgrade -6 -package MBG324
+compile -top_module multiplier_2x2
+synthesize -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+report_power 
+gen_netlist 
+gen_bit_stream 

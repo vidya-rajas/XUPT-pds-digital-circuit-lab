@@ -2397,19 +2397,14 @@
             <data>4</data>
         </row>
         <row>
-            <data>nt_b1</data>
-            <data>b1_ibuf</data>
-            <data>3</data>
-        </row>
-        <row>
             <data>nt_a1</data>
             <data>a1_ibuf</data>
             <data>3</data>
         </row>
         <row>
-            <data>c1</data>
-            <data>U1/N4_1_ab0</data>
-            <data>1</data>
+            <data>nt_b1</data>
+            <data>b1_ibuf</data>
+            <data>3</data>
         </row>
         <row>
             <data>nt_p1</data>
@@ -2418,7 +2413,12 @@
         </row>
         <row>
             <data>nt_p2</data>
-            <data>U2/N4_1_sum0</data>
+            <data>U1/N4_1_sum1</data>
+            <data>1</data>
+        </row>
+        <row>
+            <data>nt_p3</data>
+            <data>U1/N4_1_ab0</data>
             <data>1</data>
         </row>
         <row>
@@ -2618,7 +2618,7 @@
         <row>
             <data>0h:0m:11s</data>
             <data>0h:0m:11s</data>
-            <data>0h:0m:15s</data>
+            <data>0h:0m:12s</data>
             <data>285</data>
             <data>WINDOWS 10 x86_64</data>
             <data>Unknown</data>

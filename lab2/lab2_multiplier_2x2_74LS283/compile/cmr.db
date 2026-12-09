@@ -31,7 +31,7 @@
         <row>
             <data>0h:0m:5s</data>
             <data>0h:0m:5s</data>
-            <data>0h:0m:15s</data>
+            <data>0h:0m:14s</data>
             <data>191</data>
             <data>WINDOWS 10 x86_64</data>
             <data>Unknown</data>
@@ -80,13 +80,7 @@
             <data message="4">Verilog-0003: [C:/Users/Plutodls/Desktop/pds_work/lab2/lab2_multiplier_2x2_74LS283/rtl/gate74LS00.v(line number: 6)] Elaborating module gate74LS00</data>
         </row>
         <row>
-            <data message="4">Verilog-0004: [C:/Users/Plutodls/Desktop/pds_work/lab2/lab2_multiplier_2x2_74LS283/rtl/multiplier_2x2.v(line number: 31)] Elaborating instance U1</data>
-        </row>
-        <row>
-            <data message="4">Verilog-0003: [C:/Users/Plutodls/Desktop/pds_work/lab2/lab2_multiplier_2x2_74LS283/rtl/gate74LS283.v(line number: 6)] Elaborating module gate74LS283</data>
-        </row>
-        <row>
-            <data message="4">Verilog-0004: [C:/Users/Plutodls/Desktop/pds_work/lab2/lab2_multiplier_2x2_74LS283/rtl/multiplier_2x2.v(line number: 39)] Elaborating instance U2</data>
+            <data message="4">Verilog-0004: [C:/Users/Plutodls/Desktop/pds_work/lab2/lab2_multiplier_2x2_74LS283/rtl/multiplier_2x2.v(line number: 35)] Elaborating instance U1</data>
         </row>
         <row>
             <data message="4">Verilog-0003: [C:/Users/Plutodls/Desktop/pds_work/lab2/lab2_multiplier_2x2_74LS283/rtl/gate74LS283.v(line number: 6)] Elaborating module gate74LS283</data>

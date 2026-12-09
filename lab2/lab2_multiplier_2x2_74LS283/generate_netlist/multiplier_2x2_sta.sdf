@@ -6,7 +6,7 @@
 ( DELAYFILE
     (SDFVERSION   "3.0")
     (DESIGN       "multiplier_2x2")
-    (DATE         "Wed Dec  9 19:18:23 2026")
+    (DATE         "Wed Dec  9 19:23:52 2026")
     (VENDOR       "SHENZHEN PANGO MICROSYSTEMS, INC.")
     (PROGRAM      "Fabric Compiler")
     (VERSION      "2022.2-SP1-Lite<build 132640>")

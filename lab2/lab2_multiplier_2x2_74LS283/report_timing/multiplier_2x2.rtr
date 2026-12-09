@@ -1,7 +1,7 @@
 
 ----------------------------------------------------------------------------------------------------
 | Tool Version : Fabric Compiler (version 2022.2-SP1-Lite <build 132640>)
-| Date         : Wed Dec  9 19:17:56 2026
+| Date         : Wed Dec  9 19:23:24 2026
 | Design       : multiplier_2x2
 | Device       : PGL22G
 | Speed Grade  : -6
@@ -186,7 +186,7 @@ Path Class  : combinational timing path
                                    net (fanout=1)        0.000       1.133         a0_ibuf/ntD      
  IOL_151_226/RX_DATA_DD            td                    0.111       1.244 r       a0_ibuf/opit_1/OUT
                                    net (fanout=4)        0.584       1.828         nt_a0            
- CLMA_146_213/Y1                   td                    0.271       2.099 f       U2/N4_1_sum0/gateop_perm/Z
+ CLMA_146_213/Y1                   td                    0.271       2.099 f       U1/N4_1_sum1/gateop_perm/Z
                                    net (fanout=1)        0.422       2.521         nt_p2            
  IOL_151_205/DO                    td                    0.122       2.643 f       p2_obuf/opit_1/O 
                                    net (fanout=1)        0.000       2.643         p2_obuf/ntO      
@@ -217,7 +217,7 @@ Path Class  : combinational timing path
  IOL_151_225/RX_DATA_DD            td                    0.092       1.054 r       b1_ibuf/opit_1/OUT
                                    net (fanout=3)        0.335       1.389         nt_b1            
  CLMA_146_208/Y0                   td                    0.163       1.552 r       U1/N4_1_ab0/gateop_perm/Z
-                                   net (fanout=1)        0.295       1.847         c1               
+                                   net (fanout=1)        0.295       1.847         nt_p3            
  IOL_151_206/DO                    td                    0.105       1.952 r       p3_obuf/opit_1/O 
                                    net (fanout=1)        0.000       1.952         p3_obuf/ntO      
  IOBD_152_206/PAD                  td                    1.871       3.823 r       p3_obuf/opit_0/O 
@@ -246,7 +246,7 @@ Path Class  : combinational timing path
                                    net (fanout=1)        0.000       0.959         a1_ibuf/ntD      
  IOL_151_233/RX_DATA_DD            td                    0.092       1.051 r       a1_ibuf/opit_1/OUT
                                    net (fanout=3)        0.430       1.481         nt_a1            
- CLMA_146_213/Y1                   td                    0.140       1.621 r       U2/N4_1_sum0/gateop_perm/Z
+ CLMA_146_213/Y1                   td                    0.140       1.621 r       U1/N4_1_sum1/gateop_perm/Z
                                    net (fanout=1)        0.400       2.021         nt_p2            
  IOL_151_205/DO                    td                    0.105       2.126 r       p2_obuf/opit_1/O 
                                    net (fanout=1)        0.000       2.126         p2_obuf/ntO      
@@ -369,7 +369,7 @@ Path Class  : combinational timing path
                                    net (fanout=1)        0.000       0.892         a0_ibuf/ntD      
  IOL_151_226/RX_DATA_DD            td                    0.078       0.970 r       a0_ibuf/opit_1/OUT
                                    net (fanout=4)        0.460       1.430         nt_a0            
- CLMA_146_213/Y1                   td                    0.207       1.637 f       U2/N4_1_sum0/gateop_perm/Z
+ CLMA_146_213/Y1                   td                    0.207       1.637 f       U1/N4_1_sum1/gateop_perm/Z
                                    net (fanout=1)        0.370       2.007         nt_p2            
  IOL_151_205/DO                    td                    0.078       2.085 f       p2_obuf/opit_1/O 
                                    net (fanout=1)        0.000       2.085         p2_obuf/ntO      
@@ -400,7 +400,7 @@ Path Class  : combinational timing path
  IOL_151_225/RX_DATA_DD            td                    0.066       0.846 r       b1_ibuf/opit_1/OUT
                                    net (fanout=3)        0.270       1.116         nt_b1            
  CLMA_146_208/Y0                   td                    0.139       1.255 r       U1/N4_1_ab0/gateop_perm/Z
-                                   net (fanout=1)        0.252       1.507         c1               
+                                   net (fanout=1)        0.252       1.507         nt_p3            
  IOL_151_206/DO                    td                    0.070       1.577 r       p3_obuf/opit_1/O 
                                    net (fanout=1)        0.000       1.577         p3_obuf/ntO      
  IOBD_152_206/PAD                  td                    1.582       3.159 r       p3_obuf/opit_0/O 
@@ -429,7 +429,7 @@ Path Class  : combinational timing path
                                    net (fanout=1)        0.000       0.777         a1_ibuf/ntD      
  IOL_151_233/RX_DATA_DD            td                    0.066       0.843 r       a1_ibuf/opit_1/OUT
                                    net (fanout=3)        0.356       1.199         nt_a1            
- CLMA_146_213/Y1                   td                    0.118       1.317 r       U2/N4_1_sum0/gateop_perm/Z
+ CLMA_146_213/Y1                   td                    0.118       1.317 r       U1/N4_1_sum1/gateop_perm/Z
                                    net (fanout=1)        0.333       1.650         nt_p2            
  IOL_151_205/DO                    td                    0.070       1.720 r       p2_obuf/opit_1/O 
                                    net (fanout=1)        0.000       1.720         p2_obuf/ntO      
@@ -485,7 +485,7 @@ Inputs and Outputs :
 
 
 Flow Command: report_timing 
-Peak memory: 860 MB
+Peak memory: 859 MB
 Total CPU time to report_timing completion : 0h:0m:12s
 Process Total CPU time to report_timing completion : 0h:0m:12s
 Total real time to report_timing completion : 0h:0m:12s

@@ -1,5 +1,5 @@
 //
-// Generated (version 2022.2-SP1-Lite<build 132640>) at Wed Dec  9 19:17:07 2026
+// Generated (version 2022.2-SP1-Lite<build 132640>) at Wed Dec  9 19:22:38 2026
 //
 
 module gate74LS283
@@ -9,13 +9,14 @@ module gate74LS283
     input nt_b0,
     input nt_b1,
     output S1,
-    output S2
+    output S2,
+    output S3
 );
 
     GTP_LUT4 /* N4_1_ab0 */ #(
             .INIT(16'b1000000000000000))
         N4_1_ab0 (
-            .Z (S2),
+            .Z (S3),
             .I0 (nt_a0),
             .I1 (nt_a1),
             .I2 (nt_b0),
@@ -32,23 +33,10 @@ module gate74LS283
             .I3 (nt_b1));
 	// LUT = (I1&I2&~I3)|(I0&~I2&I3)|(I0&~I1&I3)|(~I0&I1&I2) ;
 
-
-endmodule
-
-
-module gate74LS283_unq4
-(
-    input nt_a0,
-    input nt_a1,
-    input nt_b0,
-    input nt_b1,
-    output S1
-);
-
-    GTP_LUT4 /* N4_1_sum0 */ #(
+    GTP_LUT4 /* N4_1_sum1 */ #(
             .INIT(16'b0100110000000000))
-        N4_1_sum0 (
-            .Z (S1),
+        N4_1_sum1 (
+            .Z (S2),
             .I0 (nt_a0),
             .I1 (nt_a1),
             .I2 (nt_b0),
@@ -92,33 +80,26 @@ module multiplier_2x2
     output p3
 );
     wire \U_AND1/N0_rnmt ;
-    wire c1;
     wire nt_a0;
     wire nt_a1;
     wire nt_b0;
     wire nt_b1;
     wire nt_p1;
     wire nt_p2;
+    wire nt_p3;
 
     GTP_GRS GRS_INST (
             .GRS_N (1'b1));
 
     gate74LS283 U1 (
             .S1 (nt_p1),
-            .S2 (c1),
+            .S2 (nt_p2),
+            .S3 (nt_p3),
             .nt_a0 (nt_a0),
             .nt_a1 (nt_a1),
             .nt_b0 (nt_b0),
             .nt_b1 (nt_b1));
-	// ../rtl/multiplier_2x2.v:31
-
-    gate74LS283_unq4 U2 (
-            .S1 (nt_p2),
-            .nt_a0 (nt_a0),
-            .nt_a1 (nt_a1),
-            .nt_b0 (nt_b0),
-            .nt_b1 (nt_b1));
-	// ../rtl/multiplier_2x2.v:39
+	// ../rtl/multiplier_2x2.v:35
 
     gate74LS00 U_AND1 (
             .N0 (\U_AND1/N0_rnmt ),
@@ -191,7 +172,7 @@ module multiplier_2x2
             .DRIVE_STRENGTH("8"))
         p3_obuf (
             .O (p3),
-            .I (c1));
+            .I (nt_p3));
 	// ../rtl/multiplier_2x2.v:8
 
 
