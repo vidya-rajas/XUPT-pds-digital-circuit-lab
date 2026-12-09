@@ -103,6 +103,8 @@ lab3_serial_comparator_74LS112/
 ```
 
 <!-- CHIPS-AUTO-START -->
+> **比较过程详细分析**（状态转移表、逐拍示例、为什么 JK 只置位不复位）见 [`ANALYSIS.md`](ANALYSIS.md)。
+
 ## 芯片与引脚（本工程直接可查）
 
 ### 用到的芯片
