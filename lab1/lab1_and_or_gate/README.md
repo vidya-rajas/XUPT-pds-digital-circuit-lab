@@ -80,6 +80,8 @@ PDS 启动页 Recent 里点本工程，或 File → Open Project 选 `.pds`，
 
 ![74LS00 引脚图](../../docs/chips/74LS00.png)
 
+![74LS00 引脚图](docs/chips/74LS00.png)
+
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
 |:--:|---|---|:--:|---|---|
 | 1 | 1A | 入 | 14 | VCC | 电源 |
@@ -89,12 +91,6 @@ PDS 启动页 Recent 里点本工程，或 File → Open Project 选 `.pds`，
 | 5 | 2B | 入 | 10 | 3B | 入 |
 | 6 | 2Y | 出 | 9 | 3A | 入 |
 | 7 | GND | 地 | 8 | 3Y | 出 |
-
-### 连线图
-
-![lab1_and_or_gate 连线图](../../docs/wiring/lab1_and_or_gate.png)
-
-> 自动分层布线生成：74LS00/02/04/20 画成标准逻辑符号，其余芯片画成矩形；未使用的门已隐藏。
 
 ### 接线表
 

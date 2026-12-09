@@ -1,0 +1,48 @@
+##### Written on 2026/12/09 19:17:06 ###############################
+
+
+##### INFO ##################################################
+
+Current device : 
+	PGL22G-6MBG324
+
+Top Module : 
+	multiplier_2x2
+
+Constraint File(s) : 
+	C:/Users/Plutodls/Desktop/pds_work/lab2/lab2_multiplier_2x2_74LS283/constr/lab2_multiplier_2x2_74LS283.fdc
+
+##### SUMMARY ######################################################
+
+Found 0 error(s), 3 critical warning(s), 0 warning(s), out of 48 constraint(s)
+
+
+Inapplicable constraints(except overwritten constraints):
+********************************************
+
+define_attribute {p:a1} {PAP_IO_LOC} {G13}
+	C: ConstraintEditor-2002: [C:/Users/Plutodls/Desktop/pds_work/lab2/lab2_multiplier_2x2_74LS283/constr/lab2_multiplier_2x2_74LS283.fdc(line number: 2)] | Port a1 has been placed at location G13, whose type is share pin.
+
+define_attribute {p:a0} {PAP_IO_LOC} {H14}
+	C: ConstraintEditor-2002: [C:/Users/Plutodls/Desktop/pds_work/lab2/lab2_multiplier_2x2_74LS283/constr/lab2_multiplier_2x2_74LS283.fdc(line number: 7)] | Port a0 has been placed at location H14, whose type is share pin.
+
+define_attribute {p:b1} {PAP_IO_LOC} {H13}
+	C: ConstraintEditor-2002: [C:/Users/Plutodls/Desktop/pds_work/lab2/lab2_multiplier_2x2_74LS283/constr/lab2_multiplier_2x2_74LS283.fdc(line number: 12)] | Port b1 has been placed at location H13, whose type is share pin.
+
+
+Constraints with issues:
+********************************************
+
+
+Issues without commands:
+********************************************
+
+
+Unconstrained ports:
+********************************************
+
+
+Constraints with matching wildcard expressions:
+********************************************
+
+

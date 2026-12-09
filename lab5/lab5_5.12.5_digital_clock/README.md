@@ -48,6 +48,6 @@ lab5_5.12.5_digital_clock/
 
 本工程是**行为级实现**，没有实例化 74LS 芯片。
 
-**顶层端口**：输入 `clk` `run` `sel` `set_h` `set_m`；输出 `seg_a` `seg_b` `seg_c` `seg_d` `seg_e` `seg_f` `seg_g` `seg_dp` `dig1` `dig2` `dig3` `dig4` `chime`
+**顶层端口**：输入 `clk` `run` `sel` `set_h` `set_m`；输出 `chime` `seg_a` `seg_b` `seg_c` `seg_d` `seg_e` `seg_f` `seg_g` `seg_dp` `dig1` `dig2` `dig3` `dig4`
 
 <!-- CHIPS-AUTO-END -->
