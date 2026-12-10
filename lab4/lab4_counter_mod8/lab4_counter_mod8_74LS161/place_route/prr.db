@@ -2340,7 +2340,7 @@
         </row>
         <row>
             <data>Use of CLMA</data>
-            <data>13</data>
+            <data>12</data>
             <data>3274</data>
             <data>1</data>
             <row>
@@ -2688,9 +2688,9 @@
             <data>RAM(GB)</data>
         </column_headers>
         <row>
-            <data>0h:0m:14s</data>
-            <data>0h:0m:14s</data>
-            <data>0h:0m:13s</data>
+            <data>0h:0m:15s</data>
+            <data>0h:0m:15s</data>
+            <data>0h:0m:15s</data>
             <data>864</data>
             <data>WINDOWS 10 x86_64</data>
             <data>Unknown</data>
@@ -2704,12 +2704,6 @@
         </row>
         <row>
             <data message="4">Process macros using &quot;Greedy&quot;.</data>
-        </row>
-        <row>
-            <data message="4">Design net cp is routed by general path.</data>
-        </row>
-        <row>
-            <data message="6">Route-2036: The clock path from cp/opit_0_L5Q:Q to U_CNT/Q[1]/opit_0_L5Q:CLK is routed by SRB.</data>
         </row>
     </table>
     <general_container id="pnr_settings">

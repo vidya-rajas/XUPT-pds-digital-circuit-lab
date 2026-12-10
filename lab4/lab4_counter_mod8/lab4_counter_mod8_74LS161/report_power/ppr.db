@@ -78,8 +78,8 @@
         </row>
         <row>
             <data>Net</data>
-            <data>8.33653e-05</data>
-            <data>0.159337%</data>
+            <data>8.33301e-05</data>
+            <data>0.15927%</data>
         </row>
     </table>
     <table id="report_power_power_rail_summary" title="Power Rail Summary" column_number="5">
@@ -93,7 +93,7 @@
         <row>
             <data>vcc</data>
             <data>1.1</data>
-            <data>0.0201853</data>
+            <data>0.0201852</data>
             <data>0</data>
             <data>0.0222038</data>
         </row>
@@ -154,7 +154,7 @@
             <data>0h:0m:10s</data>
             <data>0h:0m:10s</data>
             <data>0h:0m:10s</data>
-            <data>297</data>
+            <data>298</data>
             <data>WINDOWS 10 x86_64</data>
             <data>Unknown</data>
             <data>39</data>

@@ -2365,8 +2365,8 @@
             <data>Fanout</data>
         </column_headers>
         <row>
-            <data>N28</data>
-            <data>N28_25</data>
+            <data>N26</data>
+            <data>N26_25</data>
             <data>25</data>
         </row>
     </table>
@@ -2382,13 +2382,23 @@
             <data>26</data>
         </row>
         <row>
-            <data>N28</data>
-            <data>N28_25</data>
+            <data>N26</data>
+            <data>N26_25</data>
             <data>26</data>
+        </row>
+        <row>
+            <data>nt_q2</data>
+            <data>U_CNT/Q[2]</data>
+            <data>5</data>
         </row>
         <row>
             <data>nt_q0</data>
             <data>U_CNT/Q[0]</data>
+            <data>5</data>
+        </row>
+        <row>
+            <data>nt_q3</data>
+            <data>U_CNT/Q[3]</data>
             <data>5</data>
         </row>
         <row>
@@ -2412,19 +2422,9 @@
             <data>4</data>
         </row>
         <row>
-            <data>nt_q2</data>
-            <data>U_CNT/Q[2]</data>
-            <data>3</data>
-        </row>
-        <row>
             <data>cnt[1]</data>
             <data>cnt[1]</data>
             <data>3</data>
-        </row>
-        <row>
-            <data>cnt[23]</data>
-            <data>cnt[23]</data>
-            <data>2</data>
         </row>
         <row>
             <data>cnt[22]</data>
@@ -2472,8 +2472,8 @@
             <data>2</data>
         </row>
         <row>
-            <data>cnt[24]</data>
-            <data>cnt[24]</data>
+            <data>cnt[13]</data>
+            <data>cnt[13]</data>
             <data>2</data>
         </row>
         <row>
@@ -2532,13 +2532,13 @@
             <data>2</data>
         </row>
         <row>
-            <data>cnt[13]</data>
-            <data>cnt[13]</data>
+            <data>cnt[24]</data>
+            <data>cnt[24]</data>
             <data>2</data>
         </row>
         <row>
-            <data>nt_q3</data>
-            <data>U_CNT/Q[3]</data>
+            <data>cnt[23]</data>
+            <data>cnt[23]</data>
             <data>2</data>
         </row>
         <row>
@@ -2597,8 +2597,8 @@
             <data>1</data>
         </row>
         <row>
-            <data>N6[5]</data>
-            <data>N6_0_5</data>
+            <data>_N19</data>
+            <data>N6_0_7</data>
             <data>1</data>
         </row>
         <row>
@@ -2607,8 +2607,8 @@
             <data>1</data>
         </row>
         <row>
-            <data>_N19</data>
-            <data>N6_0_7</data>
+            <data>_N33</data>
+            <data>N6_0_21</data>
             <data>1</data>
         </row>
         <row>
@@ -2622,33 +2622,33 @@
             <data>1</data>
         </row>
         <row>
-            <data>_N65</data>
-            <data>N28_5</data>
+            <data>_N63</data>
+            <data>N26_5</data>
             <data>1</data>
         </row>
         <row>
-            <data>_N69</data>
-            <data>N28_9</data>
+            <data>_N67</data>
+            <data>N26_9</data>
             <data>1</data>
         </row>
         <row>
-            <data>_N73</data>
-            <data>N28_13</data>
+            <data>_N71</data>
+            <data>N26_13</data>
             <data>1</data>
         </row>
         <row>
-            <data>_N77</data>
-            <data>N28_17</data>
+            <data>_N75</data>
+            <data>N26_17</data>
             <data>1</data>
         </row>
         <row>
-            <data>_N81</data>
-            <data>N28_21</data>
+            <data>_N79</data>
+            <data>N26_21</data>
             <data>1</data>
         </row>
         <row>
-            <data>N6[4]</data>
-            <data>N6_0_4</data>
+            <data>N6[6]</data>
+            <data>N6_0_6</data>
             <data>1</data>
         </row>
         <row>
@@ -2687,8 +2687,8 @@
             <data>1</data>
         </row>
         <row>
-            <data>N6[6]</data>
-            <data>N6_0_6</data>
+            <data>N6[8]</data>
+            <data>N6_0_8</data>
             <data>1</data>
         </row>
         <row>
@@ -2767,23 +2767,33 @@
             <data>1</data>
         </row>
         <row>
+            <data>N6[7]</data>
+            <data>N6_0_7</data>
+            <data>1</data>
+        </row>
+        <row>
             <data>N6[9]</data>
             <data>N6_0_9</data>
             <data>1</data>
         </row>
         <row>
-            <data>N6[8]</data>
-            <data>N6_0_8</data>
-            <data>1</data>
-        </row>
-        <row>
-            <data>N6[3]</data>
-            <data>N6_0_3</data>
+            <data>N6[5]</data>
+            <data>N6_0_5</data>
             <data>1</data>
         </row>
         <row>
             <data>nt_clk</data>
             <data>clk_ibuf</data>
+            <data>1</data>
+        </row>
+        <row>
+            <data>N6[4]</data>
+            <data>N6_0_4</data>
+            <data>1</data>
+        </row>
+        <row>
+            <data>N6[3]</data>
+            <data>N6_0_3</data>
             <data>1</data>
         </row>
         <row>
@@ -2794,16 +2804,6 @@
         <row>
             <data>N6[1]</data>
             <data>N6_0_1</data>
-            <data>1</data>
-        </row>
-        <row>
-            <data>_N33</data>
-            <data>N6_0_21</data>
-            <data>1</data>
-        </row>
-        <row>
-            <data>N6[7]</data>
-            <data>N6_0_7</data>
             <data>1</data>
         </row>
         <row>
@@ -3026,9 +3026,9 @@
             <data>RAM(GB)</data>
         </column_headers>
         <row>
-            <data>0h:0m:10s</data>
-            <data>0h:0m:10s</data>
-            <data>0h:0m:10s</data>
+            <data>0h:0m:11s</data>
+            <data>0h:0m:11s</data>
+            <data>0h:0m:14s</data>
             <data>286</data>
             <data>WINDOWS 10 x86_64</data>
             <data>Unknown</data>
@@ -3047,7 +3047,7 @@
             <data message="4">Infer CARRY group, base inst: N6_0_1/gateop, insts:24.</data>
         </row>
         <row>
-            <data message="5">Public-4010: Pcf file C:/Users/Plutodls/Desktop/pds_work/lab4_counter_mod8_74LS161/device_map/counter_mod8.pcf has been covered.</data>
+            <data message="5">Public-4010: Pcf file C:/Users/Plutodls/Desktop/pds_work/lab4/lab4_counter_mod8/lab4_counter_mod8_74LS161/device_map/counter_mod8.pcf has been covered.</data>
         </row>
     </table>
     <general_container id="device_map_settings">

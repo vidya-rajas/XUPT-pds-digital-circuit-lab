@@ -1,7 +1,7 @@
 
 ----------------------------------------------------------------------------------------------------
 | Tool Version : Fabric Compiler (version 2022.2-SP1-Lite <build 132640>)
-| Date         : Tue Nov 24 17:25:37 2026
+| Date         : Tue Nov 24 17:44:49 2026
 | Design       : counter_mod8
 | Device       : PGL22G
 | Speed Grade  : -6
@@ -915,7 +915,7 @@ Inputs and Outputs :
 
 
 Flow Command: report_timing 
-Peak memory: 861 MB
-Total CPU time to report_timing completion : 0h:0m:11s
-Process Total CPU time to report_timing completion : 0h:0m:11s
+Peak memory: 859 MB
+Total CPU time to report_timing completion : 0h:0m:12s
+Process Total CPU time to report_timing completion : 0h:0m:12s
 Total real time to report_timing completion : 0h:0m:11s

@@ -4399,10 +4399,10 @@
             <data>RAM(GB)</data>
         </column_headers>
         <row>
+            <data>0h:0m:12s</data>
+            <data>0h:0m:12s</data>
             <data>0h:0m:11s</data>
-            <data>0h:0m:11s</data>
-            <data>0h:0m:11s</data>
-            <data>861</data>
+            <data>859</data>
             <data>WINDOWS 10 x86_64</data>
             <data>Unknown</data>
             <data>39</data>
