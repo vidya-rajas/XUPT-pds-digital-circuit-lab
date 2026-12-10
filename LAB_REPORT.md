@@ -9,8 +9,7 @@
 
 ---
 
-# `lab1_and_gate`
-
+lab1_and_gate
 **功能**：与门 f = a·b（74LS00 两级）
 
 **芯片**：74LS00 × 1
@@ -72,8 +71,7 @@
 
 ---
 
-# `lab1_and_or_gate`
-
+lab1_and_or_gate
 **功能**：与或门 f = ab+cd
 
 **芯片**：74LS00 × 1
@@ -152,8 +150,7 @@
 
 ---
 
-# `lab1_nand_74LS00`
-
+lab1_nand_74LS00
 **功能**：74LS00 三路与非门功能验证
 
 **芯片**：74LS00 × 1
@@ -286,8 +283,7 @@
 
 ---
 
-# `lab1_or_gate`
-
+lab1_or_gate
 **功能**：或门 f = a+b（德摩根）
 
 **芯片**：74LS00 × 1
@@ -350,8 +346,7 @@
 
 ---
 
-# `lab1_xor_gate`
-
+lab1_xor_gate
 **功能**：异或门 f = a⊕b
 
 **芯片**：74LS00 × 1
@@ -415,8 +410,7 @@
 
 ---
 
-# `lab2_bcd_detector_74LS151`
-
+lab2_bcd_detector_74LS151
 **功能**：8421BCD 非法码检测
 
 **芯片**：74LS151 × 1
@@ -493,8 +487,7 @@
 
 ---
 
-# `lab2_multiplier_2x2_74LS283`
-
+lab2_multiplier_2x2_74LS283
 **功能**：2 位二进制乘法器
 
 **芯片**：74LS00 × 2、74LS283 × 1
@@ -601,8 +594,7 @@
 
 ---
 
-# `lab2_parity_74LS139`
-
+lab2_parity_74LS139
 **功能**：三输入奇偶校验
 
 **芯片**：74LS04 × 1、74LS139 × 1、74LS20 × 1
@@ -718,8 +710,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab2_subtractor_74LS138`
-
+lab2_subtractor_74LS138
 **功能**：一位全减器（A − B − C0）
 
 **芯片**：74LS138 × 1、74LS20 × 1
@@ -815,8 +806,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab3_johnson_counter_74LS74`
-
+lab3_johnson_counter_74LS74
 **功能**：4 位扭环计数器
 
 **芯片**：74LS02 × 1、74LS74 × 2
@@ -911,8 +901,7 @@ Y = ¬(A+B)。引脚顺序和 74LS00 不同，**输出在左、输入在右**：
 
 ---
 
-# `lab3_serial_comparator_74LS112`
-
+lab3_serial_comparator_74LS112
 **功能**：串行数值比较器
 
 **芯片**：74LS02 × 2、74LS112 × 1、74LS20 × 1
@@ -1027,8 +1016,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab4_counter_mod36_74LS161_163`
-
+lab4_counter_mod36_74LS161_163
 **功能**：十进制模 36 加法计数器
 
 **芯片**：74LS00 × 2、74LS161 × 1、74LS163 × 1、74LS20 × 1
@@ -1160,6 +1148,28 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 | 35 | 1 1 | 0 1 0 1 | ●●○●○● |
 | 00 | 0 0 | 0 0 0 0 | ○○○○○○ |
 
+## 逻辑框图（Mermaid）
+
+```mermaid
+graph LR
+    CLK(["clk 50MHz"]) --> DIV["分频 3Hz"]
+    DIV -->|cp| U["74LS163 个位"]
+    DIV -->|cp| T["74LS161 十位"]
+    RST(["rst"]) --> I1["反相 74LS00"]
+    I1 -->|rst_n| N2["与非 74LS20·2"]
+    U -->|q0| I0["反相 74LS00"]
+    I0 -->|nq0| N1["与非 74LS20·1"]
+    U -->|CO 进位| T
+    U -->|QD..QA| N3["与非 74LS20·3"]
+    T -->|QD..QA| N3
+    N3 -->|det| N2
+    N2 -->|and_n| I2["反相 74LS00"]
+    I2 -->|load_n| U
+    I2 -->|load_n| T
+    U -->|个位| SEG(["数码管 个位"])
+    T -->|十位| SEG
+```
+
 ## 引脚表
 
 | 端口 | 方向 | 引脚 | 板载 |
@@ -1176,8 +1186,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab4_counter_mod8_74LS161`
-
+lab4_counter_mod8_74LS161
 **功能**：反馈置数法模 8 计数器（起始 5）
 
 **芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
@@ -1281,6 +1290,29 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 | 7 | 1 1 0 0 | 12 | ●●○○ |
 | 8 | 0 1 0 1 | 5 | ○●○● |
 
+## 逻辑框图（Mermaid）
+
+```mermaid
+graph LR
+    CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
+    DIV -->|cp| CNT["74LS161"]
+    RST(["rst"]) --> I3["反相 74LS00·3"]
+    I3 -->|rst_n| N2["与非 74LS20·2"]
+    CNT -->|q3| N1["与非 74LS20·1"]
+    CNT -->|q2| N1
+    CNT -->|q1| I1["反相 74LS00·1"]
+    CNT -->|q0| I2["反相 74LS00·2"]
+    I1 -->|nq1| N1
+    I2 -->|nq0| N1
+    N1 -->|det| N2
+    N2 -->|and_n| I4["反相 74LS00·4"]
+    I4 -->|load_n| CNT
+    CNT -->|q3| O3(["q3"])
+    CNT -->|q2| O2(["q2"])
+    CNT -->|q1| O1(["q1"])
+    CNT -->|q0| O0(["q0"])
+```
+
 ## 引脚表
 
 | 端口 | 方向 | 引脚 | 板载 |
@@ -1295,8 +1327,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab4_counter_mod8_74LS161_start0`
-
+lab4_counter_mod8_74LS161_start0
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
@@ -1390,6 +1421,29 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 > 见 `lab4_counter_mod8_74LS161` 状态表；本变体只是 74LS161 初值不同。
 
+## 逻辑框图（Mermaid）
+
+```mermaid
+graph LR
+    CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
+    DIV -->|cp| CNT["74LS161"]
+    RST(["rst"]) --> I3["反相 74LS00·3"]
+    I3 -->|rst_n| N2["与非 74LS20·2"]
+    CNT -->|q3| N1["与非 74LS20·1"]
+    CNT -->|q2| N1
+    CNT -->|q1| I1["反相 74LS00·1"]
+    CNT -->|q0| I2["反相 74LS00·2"]
+    I1 -->|nq1| N1
+    I2 -->|nq0| N1
+    N1 -->|det| N2
+    N2 -->|and_n| I4["反相 74LS00·4"]
+    I4 -->|load_n| CNT
+    CNT -->|q3| O3(["q3"])
+    CNT -->|q2| O2(["q2"])
+    CNT -->|q1| O1(["q1"])
+    CNT -->|q0| O0(["q0"])
+```
+
 ## 引脚表
 
 | 端口 | 方向 | 引脚 | 板载 |
@@ -1404,8 +1458,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab4_counter_mod8_74LS161_start1`
-
+lab4_counter_mod8_74LS161_start1
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 2、74LS161 × 1、74LS20 × 1
@@ -1503,6 +1556,29 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 > 见 `lab4_counter_mod8_74LS161` 状态表；本变体只是 74LS161 初值不同。
 
+## 逻辑框图（Mermaid）
+
+```mermaid
+graph LR
+    CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
+    DIV -->|cp| CNT["74LS161"]
+    RST(["rst"]) --> I3["反相 74LS00·3"]
+    I3 -->|rst_n| N2["与非 74LS20·2"]
+    CNT -->|q3| N1["与非 74LS20·1"]
+    CNT -->|q2| N1
+    CNT -->|q1| I1["反相 74LS00·1"]
+    CNT -->|q0| I2["反相 74LS00·2"]
+    I1 -->|nq1| N1
+    I2 -->|nq0| N1
+    N1 -->|det| N2
+    N2 -->|and_n| I4["反相 74LS00·4"]
+    I4 -->|load_n| CNT
+    CNT -->|q3| O3(["q3"])
+    CNT -->|q2| O2(["q2"])
+    CNT -->|q1| O1(["q1"])
+    CNT -->|q0| O0(["q0"])
+```
+
 ## 引脚表
 
 | 端口 | 方向 | 引脚 | 板载 |
@@ -1517,8 +1593,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab4_counter_mod8_74LS161_start10`
-
+lab4_counter_mod8_74LS161_start10
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 2、74LS161 × 1、74LS20 × 1
@@ -1616,6 +1691,29 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 > 见 `lab4_counter_mod8_74LS161` 状态表；本变体只是 74LS161 初值不同。
 
+## 逻辑框图（Mermaid）
+
+```mermaid
+graph LR
+    CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
+    DIV -->|cp| CNT["74LS161"]
+    RST(["rst"]) --> I3["反相 74LS00·3"]
+    I3 -->|rst_n| N2["与非 74LS20·2"]
+    CNT -->|q3| N1["与非 74LS20·1"]
+    CNT -->|q2| N1
+    CNT -->|q1| I1["反相 74LS00·1"]
+    CNT -->|q0| I2["反相 74LS00·2"]
+    I1 -->|nq1| N1
+    I2 -->|nq0| N1
+    N1 -->|det| N2
+    N2 -->|and_n| I4["反相 74LS00·4"]
+    I4 -->|load_n| CNT
+    CNT -->|q3| O3(["q3"])
+    CNT -->|q2| O2(["q2"])
+    CNT -->|q1| O1(["q1"])
+    CNT -->|q0| O0(["q0"])
+```
+
 ## 引脚表
 
 | 端口 | 方向 | 引脚 | 板载 |
@@ -1630,8 +1728,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab4_counter_mod8_74LS161_start11`
-
+lab4_counter_mod8_74LS161_start11
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 2、74LS161 × 1、74LS20 × 1
@@ -1729,6 +1826,29 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 > 见 `lab4_counter_mod8_74LS161` 状态表；本变体只是 74LS161 初值不同。
 
+## 逻辑框图（Mermaid）
+
+```mermaid
+graph LR
+    CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
+    DIV -->|cp| CNT["74LS161"]
+    RST(["rst"]) --> I3["反相 74LS00·3"]
+    I3 -->|rst_n| N2["与非 74LS20·2"]
+    CNT -->|q3| N1["与非 74LS20·1"]
+    CNT -->|q2| N1
+    CNT -->|q1| I1["反相 74LS00·1"]
+    CNT -->|q0| I2["反相 74LS00·2"]
+    I1 -->|nq1| N1
+    I2 -->|nq0| N1
+    N1 -->|det| N2
+    N2 -->|and_n| I4["反相 74LS00·4"]
+    I4 -->|load_n| CNT
+    CNT -->|q3| O3(["q3"])
+    CNT -->|q2| O2(["q2"])
+    CNT -->|q1| O1(["q1"])
+    CNT -->|q0| O0(["q0"])
+```
+
 ## 引脚表
 
 | 端口 | 方向 | 引脚 | 板载 |
@@ -1743,8 +1863,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab4_counter_mod8_74LS161_start12`
-
+lab4_counter_mod8_74LS161_start12
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
@@ -1838,6 +1957,29 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 > 见 `lab4_counter_mod8_74LS161` 状态表；本变体只是 74LS161 初值不同。
 
+## 逻辑框图（Mermaid）
+
+```mermaid
+graph LR
+    CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
+    DIV -->|cp| CNT["74LS161"]
+    RST(["rst"]) --> I3["反相 74LS00·3"]
+    I3 -->|rst_n| N2["与非 74LS20·2"]
+    CNT -->|q3| N1["与非 74LS20·1"]
+    CNT -->|q2| N1
+    CNT -->|q1| I1["反相 74LS00·1"]
+    CNT -->|q0| I2["反相 74LS00·2"]
+    I1 -->|nq1| N1
+    I2 -->|nq0| N1
+    N1 -->|det| N2
+    N2 -->|and_n| I4["反相 74LS00·4"]
+    I4 -->|load_n| CNT
+    CNT -->|q3| O3(["q3"])
+    CNT -->|q2| O2(["q2"])
+    CNT -->|q1| O1(["q1"])
+    CNT -->|q0| O0(["q0"])
+```
+
 ## 引脚表
 
 | 端口 | 方向 | 引脚 | 板载 |
@@ -1852,8 +1994,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab4_counter_mod8_74LS161_start13`
-
+lab4_counter_mod8_74LS161_start13
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 2、74LS161 × 1、74LS20 × 1
@@ -1951,6 +2092,29 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 > 见 `lab4_counter_mod8_74LS161` 状态表；本变体只是 74LS161 初值不同。
 
+## 逻辑框图（Mermaid）
+
+```mermaid
+graph LR
+    CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
+    DIV -->|cp| CNT["74LS161"]
+    RST(["rst"]) --> I3["反相 74LS00·3"]
+    I3 -->|rst_n| N2["与非 74LS20·2"]
+    CNT -->|q3| N1["与非 74LS20·1"]
+    CNT -->|q2| N1
+    CNT -->|q1| I1["反相 74LS00·1"]
+    CNT -->|q0| I2["反相 74LS00·2"]
+    I1 -->|nq1| N1
+    I2 -->|nq0| N1
+    N1 -->|det| N2
+    N2 -->|and_n| I4["反相 74LS00·4"]
+    I4 -->|load_n| CNT
+    CNT -->|q3| O3(["q3"])
+    CNT -->|q2| O2(["q2"])
+    CNT -->|q1| O1(["q1"])
+    CNT -->|q0| O0(["q0"])
+```
+
 ## 引脚表
 
 | 端口 | 方向 | 引脚 | 板载 |
@@ -1965,8 +2129,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab4_counter_mod8_74LS161_start14`
-
+lab4_counter_mod8_74LS161_start14
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
@@ -2060,6 +2223,29 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 > 见 `lab4_counter_mod8_74LS161` 状态表；本变体只是 74LS161 初值不同。
 
+## 逻辑框图（Mermaid）
+
+```mermaid
+graph LR
+    CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
+    DIV -->|cp| CNT["74LS161"]
+    RST(["rst"]) --> I3["反相 74LS00·3"]
+    I3 -->|rst_n| N2["与非 74LS20·2"]
+    CNT -->|q3| N1["与非 74LS20·1"]
+    CNT -->|q2| N1
+    CNT -->|q1| I1["反相 74LS00·1"]
+    CNT -->|q0| I2["反相 74LS00·2"]
+    I1 -->|nq1| N1
+    I2 -->|nq0| N1
+    N1 -->|det| N2
+    N2 -->|and_n| I4["反相 74LS00·4"]
+    I4 -->|load_n| CNT
+    CNT -->|q3| O3(["q3"])
+    CNT -->|q2| O2(["q2"])
+    CNT -->|q1| O1(["q1"])
+    CNT -->|q0| O0(["q0"])
+```
+
 ## 引脚表
 
 | 端口 | 方向 | 引脚 | 板载 |
@@ -2074,8 +2260,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab4_counter_mod8_74LS161_start15`
-
+lab4_counter_mod8_74LS161_start15
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
@@ -2179,6 +2364,29 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 | 7 | 0 1 1 0 | 6 |
 | 8 | 1 1 1 1 | 15 |
 
+## 逻辑框图（Mermaid）
+
+```mermaid
+graph LR
+    CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
+    DIV -->|cp| CNT["74LS161"]
+    RST(["rst"]) --> I3["反相 74LS00·3"]
+    I3 -->|rst_n| N2["与非 74LS20·2"]
+    CNT -->|q3| N1["与非 74LS20·1"]
+    CNT -->|q2| N1
+    CNT -->|q1| I1["反相 74LS00·1"]
+    CNT -->|q0| I2["反相 74LS00·2"]
+    I1 -->|nq1| N1
+    I2 -->|nq0| N1
+    N1 -->|det| N2
+    N2 -->|and_n| I4["反相 74LS00·4"]
+    I4 -->|load_n| CNT
+    CNT -->|q3| O3(["q3"])
+    CNT -->|q2| O2(["q2"])
+    CNT -->|q1| O1(["q1"])
+    CNT -->|q0| O0(["q0"])
+```
+
 ## 引脚表
 
 | 端口 | 方向 | 引脚 | 板载 |
@@ -2193,8 +2401,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab4_counter_mod8_74LS161_start2`
-
+lab4_counter_mod8_74LS161_start2
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
@@ -2288,6 +2495,29 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 > 见 `lab4_counter_mod8_74LS161` 状态表；本变体只是 74LS161 初值不同。
 
+## 逻辑框图（Mermaid）
+
+```mermaid
+graph LR
+    CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
+    DIV -->|cp| CNT["74LS161"]
+    RST(["rst"]) --> I3["反相 74LS00·3"]
+    I3 -->|rst_n| N2["与非 74LS20·2"]
+    CNT -->|q3| N1["与非 74LS20·1"]
+    CNT -->|q2| N1
+    CNT -->|q1| I1["反相 74LS00·1"]
+    CNT -->|q0| I2["反相 74LS00·2"]
+    I1 -->|nq1| N1
+    I2 -->|nq0| N1
+    N1 -->|det| N2
+    N2 -->|and_n| I4["反相 74LS00·4"]
+    I4 -->|load_n| CNT
+    CNT -->|q3| O3(["q3"])
+    CNT -->|q2| O2(["q2"])
+    CNT -->|q1| O1(["q1"])
+    CNT -->|q0| O0(["q0"])
+```
+
 ## 引脚表
 
 | 端口 | 方向 | 引脚 | 板载 |
@@ -2302,8 +2532,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab4_counter_mod8_74LS161_start3`
-
+lab4_counter_mod8_74LS161_start3
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
@@ -2397,6 +2626,29 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 > 见 `lab4_counter_mod8_74LS161` 状态表；本变体只是 74LS161 初值不同。
 
+## 逻辑框图（Mermaid）
+
+```mermaid
+graph LR
+    CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
+    DIV -->|cp| CNT["74LS161"]
+    RST(["rst"]) --> I3["反相 74LS00·3"]
+    I3 -->|rst_n| N2["与非 74LS20·2"]
+    CNT -->|q3| N1["与非 74LS20·1"]
+    CNT -->|q2| N1
+    CNT -->|q1| I1["反相 74LS00·1"]
+    CNT -->|q0| I2["反相 74LS00·2"]
+    I1 -->|nq1| N1
+    I2 -->|nq0| N1
+    N1 -->|det| N2
+    N2 -->|and_n| I4["反相 74LS00·4"]
+    I4 -->|load_n| CNT
+    CNT -->|q3| O3(["q3"])
+    CNT -->|q2| O2(["q2"])
+    CNT -->|q1| O1(["q1"])
+    CNT -->|q0| O0(["q0"])
+```
+
 ## 引脚表
 
 | 端口 | 方向 | 引脚 | 板载 |
@@ -2411,8 +2663,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab4_counter_mod8_74LS161_start4`
-
+lab4_counter_mod8_74LS161_start4
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
@@ -2506,6 +2757,29 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 > 见 `lab4_counter_mod8_74LS161` 状态表；本变体只是 74LS161 初值不同。
 
+## 逻辑框图（Mermaid）
+
+```mermaid
+graph LR
+    CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
+    DIV -->|cp| CNT["74LS161"]
+    RST(["rst"]) --> I3["反相 74LS00·3"]
+    I3 -->|rst_n| N2["与非 74LS20·2"]
+    CNT -->|q3| N1["与非 74LS20·1"]
+    CNT -->|q2| N1
+    CNT -->|q1| I1["反相 74LS00·1"]
+    CNT -->|q0| I2["反相 74LS00·2"]
+    I1 -->|nq1| N1
+    I2 -->|nq0| N1
+    N1 -->|det| N2
+    N2 -->|and_n| I4["反相 74LS00·4"]
+    I4 -->|load_n| CNT
+    CNT -->|q3| O3(["q3"])
+    CNT -->|q2| O2(["q2"])
+    CNT -->|q1| O1(["q1"])
+    CNT -->|q0| O0(["q0"])
+```
+
 ## 引脚表
 
 | 端口 | 方向 | 引脚 | 板载 |
@@ -2520,8 +2794,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab4_counter_mod8_74LS161_start5`
-
+lab4_counter_mod8_74LS161_start5
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
@@ -2625,6 +2898,29 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 | 7 | 1 1 0 0 | 12 |
 | 8 | 0 1 0 1 | 5 |
 
+## 逻辑框图（Mermaid）
+
+```mermaid
+graph LR
+    CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
+    DIV -->|cp| CNT["74LS161"]
+    RST(["rst"]) --> I3["反相 74LS00·3"]
+    I3 -->|rst_n| N2["与非 74LS20·2"]
+    CNT -->|q3| N1["与非 74LS20·1"]
+    CNT -->|q2| N1
+    CNT -->|q1| I1["反相 74LS00·1"]
+    CNT -->|q0| I2["反相 74LS00·2"]
+    I1 -->|nq1| N1
+    I2 -->|nq0| N1
+    N1 -->|det| N2
+    N2 -->|and_n| I4["反相 74LS00·4"]
+    I4 -->|load_n| CNT
+    CNT -->|q3| O3(["q3"])
+    CNT -->|q2| O2(["q2"])
+    CNT -->|q1| O1(["q1"])
+    CNT -->|q0| O0(["q0"])
+```
+
 ## 引脚表
 
 | 端口 | 方向 | 引脚 | 板载 |
@@ -2639,8 +2935,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab4_counter_mod8_74LS161_start6`
-
+lab4_counter_mod8_74LS161_start6
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
@@ -2734,6 +3029,29 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 > 见 `lab4_counter_mod8_74LS161` 状态表；本变体只是 74LS161 初值不同。
 
+## 逻辑框图（Mermaid）
+
+```mermaid
+graph LR
+    CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
+    DIV -->|cp| CNT["74LS161"]
+    RST(["rst"]) --> I3["反相 74LS00·3"]
+    I3 -->|rst_n| N2["与非 74LS20·2"]
+    CNT -->|q3| N1["与非 74LS20·1"]
+    CNT -->|q2| N1
+    CNT -->|q1| I1["反相 74LS00·1"]
+    CNT -->|q0| I2["反相 74LS00·2"]
+    I1 -->|nq1| N1
+    I2 -->|nq0| N1
+    N1 -->|det| N2
+    N2 -->|and_n| I4["反相 74LS00·4"]
+    I4 -->|load_n| CNT
+    CNT -->|q3| O3(["q3"])
+    CNT -->|q2| O2(["q2"])
+    CNT -->|q1| O1(["q1"])
+    CNT -->|q0| O0(["q0"])
+```
+
 ## 引脚表
 
 | 端口 | 方向 | 引脚 | 板载 |
@@ -2748,8 +3066,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab4_counter_mod8_74LS161_start7`
-
+lab4_counter_mod8_74LS161_start7
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
@@ -2843,6 +3160,29 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 > 见 `lab4_counter_mod8_74LS161` 状态表；本变体只是 74LS161 初值不同。
 
+## 逻辑框图（Mermaid）
+
+```mermaid
+graph LR
+    CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
+    DIV -->|cp| CNT["74LS161"]
+    RST(["rst"]) --> I3["反相 74LS00·3"]
+    I3 -->|rst_n| N2["与非 74LS20·2"]
+    CNT -->|q3| N1["与非 74LS20·1"]
+    CNT -->|q2| N1
+    CNT -->|q1| I1["反相 74LS00·1"]
+    CNT -->|q0| I2["反相 74LS00·2"]
+    I1 -->|nq1| N1
+    I2 -->|nq0| N1
+    N1 -->|det| N2
+    N2 -->|and_n| I4["反相 74LS00·4"]
+    I4 -->|load_n| CNT
+    CNT -->|q3| O3(["q3"])
+    CNT -->|q2| O2(["q2"])
+    CNT -->|q1| O1(["q1"])
+    CNT -->|q0| O0(["q0"])
+```
+
 ## 引脚表
 
 | 端口 | 方向 | 引脚 | 板载 |
@@ -2857,8 +3197,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab4_counter_mod8_74LS161_start8`
-
+lab4_counter_mod8_74LS161_start8
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
@@ -2952,6 +3291,29 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 > 见 `lab4_counter_mod8_74LS161` 状态表；本变体只是 74LS161 初值不同。
 
+## 逻辑框图（Mermaid）
+
+```mermaid
+graph LR
+    CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
+    DIV -->|cp| CNT["74LS161"]
+    RST(["rst"]) --> I3["反相 74LS00·3"]
+    I3 -->|rst_n| N2["与非 74LS20·2"]
+    CNT -->|q3| N1["与非 74LS20·1"]
+    CNT -->|q2| N1
+    CNT -->|q1| I1["反相 74LS00·1"]
+    CNT -->|q0| I2["反相 74LS00·2"]
+    I1 -->|nq1| N1
+    I2 -->|nq0| N1
+    N1 -->|det| N2
+    N2 -->|and_n| I4["反相 74LS00·4"]
+    I4 -->|load_n| CNT
+    CNT -->|q3| O3(["q3"])
+    CNT -->|q2| O2(["q2"])
+    CNT -->|q1| O1(["q1"])
+    CNT -->|q0| O0(["q0"])
+```
+
 ## 引脚表
 
 | 端口 | 方向 | 引脚 | 板载 |
@@ -2966,8 +3328,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab4_counter_mod8_74LS161_start9`
-
+lab4_counter_mod8_74LS161_start9
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 2、74LS161 × 1、74LS20 × 1
@@ -3065,6 +3426,29 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 > 见 `lab4_counter_mod8_74LS161` 状态表；本变体只是 74LS161 初值不同。
 
+## 逻辑框图（Mermaid）
+
+```mermaid
+graph LR
+    CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
+    DIV -->|cp| CNT["74LS161"]
+    RST(["rst"]) --> I3["反相 74LS00·3"]
+    I3 -->|rst_n| N2["与非 74LS20·2"]
+    CNT -->|q3| N1["与非 74LS20·1"]
+    CNT -->|q2| N1
+    CNT -->|q1| I1["反相 74LS00·1"]
+    CNT -->|q0| I2["反相 74LS00·2"]
+    I1 -->|nq1| N1
+    I2 -->|nq0| N1
+    N1 -->|det| N2
+    N2 -->|and_n| I4["反相 74LS00·4"]
+    I4 -->|load_n| CNT
+    CNT -->|q3| O3(["q3"])
+    CNT -->|q2| O2(["q2"])
+    CNT -->|q1| O1(["q1"])
+    CNT -->|q0| O0(["q0"])
+```
+
 ## 引脚表
 
 | 端口 | 方向 | 引脚 | 板载 |
@@ -3079,8 +3463,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab4_ring_counter_mod8_74LS194`
-
+lab4_ring_counter_mod8_74LS194
 **功能**：自启动扭环模 8 计数器
 
 **芯片**：74LS00 × 1、74LS194 × 1、74LS20 × 1
@@ -3178,6 +3561,27 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 | 7 | 0 0 0 1 | ○○○● |
 | 8 | 0 0 0 0 | ○○○○ |
 
+## 逻辑框图（Mermaid）
+
+```mermaid
+graph LR
+    CLK(["clk 50MHz"]) --> DIV["分频 1Hz"]
+    DIV -->|cp| SR["74LS194 移位寄存器"]
+    RST(["rst"]) --> I0["反相 74LS00·4"]
+    I0 -->|rst_n| N1["与非 74LS20·2"]
+    SR -->|q0| N2["与非 74LS20·1"]
+    SR -->|q1| N2
+    SR -->|~q2| N2
+    SR -->|~q3| N2
+    N2 -->|illegal_n| N1
+    N1 -->|and_n| I1["反相 74LS00·3"]
+    SR -->|QD| I2["反相 74LS00·1"]
+    I2 -->|nQD| SR
+    I1 -->|s1| SR
+    N2 -->|s0| SR
+    SR -->|q3 q2 q1 q0| LED(["LED5~LED8"])
+```
+
 ## 引脚表
 
 | 端口 | 方向 | 引脚 | 板载 |
@@ -3192,8 +3596,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab5_5.12.1_multifunc_alu`
-
+lab5_5.12.1_multifunc_alu
 **功能**：多功能运算电路（A/B 选加/减/乘）
 
 **芯片**：74LS283 × 5
@@ -3363,8 +3766,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab5_5.12.2_tug_of_war`
-
+lab5_5.12.2_tug_of_war
 **功能**：拔河游戏机
 
 **芯片**：无（行为级实现）
@@ -3430,8 +3832,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab5_5.12.3_cyclic_light`
-
+lab5_5.12.3_cyclic_light
 **功能**：8 路循环彩灯
 
 **芯片**：无（行为级实现）
@@ -3502,8 +3903,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab5_5.12.4_freq_meter`
-
+lab5_5.12.4_freq_meter
 **功能**：4 位数字频率计
 
 **芯片**：无（行为级实现）
@@ -3555,8 +3955,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab5_5.12.5_digital_clock`
-
+lab5_5.12.5_digital_clock
 **功能**：24 小时数字钟
 
 **芯片**：无（行为级实现）
@@ -3608,8 +4007,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab5_5.12.6_call_6way`
-
+lab5_5.12.6_call_6way
 **功能**：6 路呼叫器
 
 **芯片**：无（行为级实现）
@@ -3672,8 +4070,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab5_5.12.7_traffic_light`
-
+lab5_5.12.7_traffic_light
 **功能**：交通灯控制器
 
 **芯片**：无（行为级实现）
@@ -3730,8 +4127,7 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-# `lab5_5.12.8_quiz_buzzer`
-
+lab5_5.12.8_quiz_buzzer
 **功能**：6 路抢答器
 
 **芯片**：无（行为级实现）
