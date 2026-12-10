@@ -357,46 +357,46 @@
                                                 <row>
                                                     <data object_valid="true">ntclkbufg_0 (net)</data>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/opit_0_L5Q_perm/CLK (3.275, 3.933, 3.364, 4.017)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/opit_0_L5Q_perm/CLK (3.275, 3.933, 3.364, 4.017)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[2]/opit_0_A2Q21/CLK (3.291, 3.949, 3.380, 4.033)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[2]/opit_0_A2Q21/CLK (3.291, 3.949, 3.380, 4.033)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[4]/opit_0_A2Q21/CLK (3.291, 3.949, 3.380, 4.033)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[4]/opit_0_A2Q21/CLK (3.291, 3.949, 3.380, 4.033)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[6]/opit_0_A2Q21/CLK (3.286, 3.944, 3.375, 4.028)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[6]/opit_0_A2Q21/CLK (3.286, 3.944, 3.375, 4.028)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[8]/opit_0_A2Q21/CLK (3.286, 3.944, 3.375, 4.028)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[8]/opit_0_A2Q21/CLK (3.286, 3.944, 3.375, 4.028)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[10]/opit_0_A2Q21/CLK (3.281, 3.939, 3.370, 4.023)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[10]/opit_0_A2Q21/CLK (3.281, 3.939, 3.370, 4.023)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[12]/opit_0_A2Q21/CLK (3.281, 3.939, 3.370, 4.023)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[12]/opit_0_A2Q21/CLK (3.281, 3.939, 3.370, 4.023)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[14]/opit_0_A2Q21/CLK (3.276, 3.934, 3.365, 4.018)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[14]/opit_0_A2Q21/CLK (3.276, 3.934, 3.365, 4.018)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[16]/opit_0_A2Q21/CLK (3.276, 3.934, 3.365, 4.018)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[16]/opit_0_A2Q21/CLK (3.276, 3.934, 3.365, 4.018)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[18]/opit_0_A2Q21/CLK (3.271, 3.929, 3.360, 4.013)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[18]/opit_0_A2Q21/CLK (3.271, 3.929, 3.360, 4.013)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[20]/opit_0_A2Q21/CLK (3.271, 3.929, 3.360, 4.013)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[20]/opit_0_A2Q21/CLK (3.271, 3.929, 3.360, 4.013)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[22]/opit_0_A2Q21/CLK (3.266, 3.924, 3.355, 4.008)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[22]/opit_0_A2Q21/CLK (3.266, 3.924, 3.355, 4.008)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[24]/opit_0_A2Q21/CLK (3.266, 3.924, 3.355, 4.008)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[24]/opit_0_A2Q21/CLK (3.266, 3.924, 3.355, 4.008)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cp/opit_0_L5Q_perm/CLK (3.275, 3.933, 3.364, 4.017)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cp/opit_0_L5Q_perm/CLK (3.275, 3.933, 3.364, 4.017)</data>
                                                     </row>
                                                 </row>
                                             </row>
@@ -434,8 +434,8 @@
             <data>16.479</data>
             <data>7</data>
             <data>4</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[22]/opit_0_A2Q21/CLK</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[24]/opit_0_A2Q21/RS</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[22]/opit_0_A2Q21/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[24]/opit_0_A2Q21/RS</data>
             <data/>
             <data>clk</data>
             <data>clk</data>
@@ -538,7 +538,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[22]/opit_0_A2Q21/CLK</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[22]/opit_0_A2Q21/CLK</data>
                         </row>
                         <row>
                             <data>CLMA_130_181/Q1</data>
@@ -546,7 +546,7 @@
                             <data>0.261</data>
                             <data>4.185</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[22]/opit_0_A2Q21/Q1</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[22]/opit_0_A2Q21/Q1</data>
                         </row>
                         <row>
                             <data/>
@@ -594,7 +594,7 @@
                             <data>0.118</data>
                             <data>6.747</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[4]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[4]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -610,7 +610,7 @@
                             <data>0.089</data>
                             <data>6.836</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[8]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[8]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -626,7 +626,7 @@
                             <data>0.089</data>
                             <data>6.925</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[12]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[12]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -642,7 +642,7 @@
                             <data>0.089</data>
                             <data>7.014</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[16]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[16]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -658,7 +658,7 @@
                             <data>0.089</data>
                             <data>7.103</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[20]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[20]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -674,7 +674,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[24]/opit_0_A2Q21/RS</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[24]/opit_0_A2Q21/RS</data>
                         </row>
                     </table>
                 </table_container>
@@ -766,7 +766,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[24]/opit_0_A2Q21/CLK</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[24]/opit_0_A2Q21/CLK</data>
                         </row>
                         <row>
                             <data>clock pessimism</data>
@@ -800,8 +800,8 @@
             <data>16.480</data>
             <data>7</data>
             <data>4</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[22]/opit_0_A2Q21/CLK</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[22]/opit_0_A2Q21/RS</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[22]/opit_0_A2Q21/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[22]/opit_0_A2Q21/RS</data>
             <data/>
             <data>clk</data>
             <data>clk</data>
@@ -904,7 +904,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[22]/opit_0_A2Q21/CLK</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[22]/opit_0_A2Q21/CLK</data>
                         </row>
                         <row>
                             <data>CLMA_130_181/Q1</data>
@@ -912,7 +912,7 @@
                             <data>0.261</data>
                             <data>4.185</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[22]/opit_0_A2Q21/Q1</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[22]/opit_0_A2Q21/Q1</data>
                         </row>
                         <row>
                             <data/>
@@ -960,7 +960,7 @@
                             <data>0.118</data>
                             <data>6.747</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[4]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[4]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -976,7 +976,7 @@
                             <data>0.089</data>
                             <data>6.836</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[8]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[8]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -992,7 +992,7 @@
                             <data>0.089</data>
                             <data>6.925</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[12]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[12]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -1008,7 +1008,7 @@
                             <data>0.089</data>
                             <data>7.014</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[16]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[16]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -1024,7 +1024,7 @@
                             <data>0.089</data>
                             <data>7.103</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[20]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[20]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -1040,7 +1040,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[22]/opit_0_A2Q21/RS</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[22]/opit_0_A2Q21/RS</data>
                         </row>
                     </table>
                 </table_container>
@@ -1132,7 +1132,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[22]/opit_0_A2Q21/CLK</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[22]/opit_0_A2Q21/CLK</data>
                         </row>
                         <row>
                             <data>clock pessimism</data>
@@ -1166,8 +1166,8 @@
             <data>16.537</data>
             <data>6</data>
             <data>4</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[22]/opit_0_A2Q21/CLK</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[18]/opit_0_A2Q21/RS</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[22]/opit_0_A2Q21/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[18]/opit_0_A2Q21/RS</data>
             <data/>
             <data>clk</data>
             <data>clk</data>
@@ -1270,7 +1270,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[22]/opit_0_A2Q21/CLK</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[22]/opit_0_A2Q21/CLK</data>
                         </row>
                         <row>
                             <data>CLMA_130_181/Q1</data>
@@ -1278,7 +1278,7 @@
                             <data>0.261</data>
                             <data>4.185</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[22]/opit_0_A2Q21/Q1</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[22]/opit_0_A2Q21/Q1</data>
                         </row>
                         <row>
                             <data/>
@@ -1326,7 +1326,7 @@
                             <data>0.118</data>
                             <data>6.747</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[4]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[4]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -1342,7 +1342,7 @@
                             <data>0.089</data>
                             <data>6.836</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[8]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[8]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -1358,7 +1358,7 @@
                             <data>0.089</data>
                             <data>6.925</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[12]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[12]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -1374,7 +1374,7 @@
                             <data>0.089</data>
                             <data>7.014</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[16]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[16]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -1390,7 +1390,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[18]/opit_0_A2Q21/RS</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[18]/opit_0_A2Q21/RS</data>
                         </row>
                     </table>
                 </table_container>
@@ -1482,7 +1482,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[18]/opit_0_A2Q21/CLK</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[18]/opit_0_A2Q21/CLK</data>
                         </row>
                         <row>
                             <data>clock pessimism</data>
@@ -1537,8 +1537,8 @@
             <data>0.440</data>
             <data>0</data>
             <data>5</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cp/opit_0_L5Q_perm/CLK</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cp/opit_0_L5Q_perm/L4</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cp/opit_0_L5Q_perm/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cp/opit_0_L5Q_perm/L4</data>
             <data/>
             <data>clk</data>
             <data>clk</data>
@@ -1641,7 +1641,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cp/opit_0_L5Q_perm/CLK</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cp/opit_0_L5Q_perm/CLK</data>
                         </row>
                         <row>
                             <data>CLMS_142_189/Q0</data>
@@ -1649,7 +1649,7 @@
                             <data>0.218</data>
                             <data>3.493</data>
                             <data>f</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cp/opit_0_L5Q_perm/Q</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cp/opit_0_L5Q_perm/Q</data>
                         </row>
                         <row>
                             <data/>
@@ -1665,7 +1665,7 @@
                             <data/>
                             <data/>
                             <data>f</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cp/opit_0_L5Q_perm/L4</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cp/opit_0_L5Q_perm/L4</data>
                         </row>
                     </table>
                 </table_container>
@@ -1757,7 +1757,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cp/opit_0_L5Q_perm/CLK</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cp/opit_0_L5Q_perm/CLK</data>
                         </row>
                         <row>
                             <data>clock pessimism</data>
@@ -1791,8 +1791,8 @@
             <data>0.525</data>
             <data>0</data>
             <data>4</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/opit_0_L5Q_perm/CLK</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/opit_0_L5Q_perm/L1</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/opit_0_L5Q_perm/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/opit_0_L5Q_perm/L1</data>
             <data/>
             <data>clk</data>
             <data>clk</data>
@@ -1895,7 +1895,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/opit_0_L5Q_perm/CLK</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/opit_0_L5Q_perm/CLK</data>
                         </row>
                         <row>
                             <data>CLMA_142_188/Q0</data>
@@ -1903,7 +1903,7 @@
                             <data>0.218</data>
                             <data>3.493</data>
                             <data>f</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/opit_0_L5Q_perm/Q</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/opit_0_L5Q_perm/Q</data>
                         </row>
                         <row>
                             <data/>
@@ -1919,7 +1919,7 @@
                             <data/>
                             <data/>
                             <data>f</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/opit_0_L5Q_perm/L1</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/opit_0_L5Q_perm/L1</data>
                         </row>
                     </table>
                 </table_container>
@@ -2011,7 +2011,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/opit_0_L5Q_perm/CLK</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/opit_0_L5Q_perm/CLK</data>
                         </row>
                         <row>
                             <data>clock pessimism</data>
@@ -2045,8 +2045,8 @@
             <data>0.525</data>
             <data>0</data>
             <data>2</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[4]/opit_0_A2Q21/CLK</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[4]/opit_0_A2Q21/I01</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[4]/opit_0_A2Q21/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[4]/opit_0_A2Q21/I01</data>
             <data/>
             <data>clk</data>
             <data>clk</data>
@@ -2149,7 +2149,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[4]/opit_0_A2Q21/CLK</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[4]/opit_0_A2Q21/CLK</data>
                         </row>
                         <row>
                             <data>CLMA_130_161/Q2</data>
@@ -2157,7 +2157,7 @@
                             <data>0.218</data>
                             <data>3.509</data>
                             <data>f</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[4]/opit_0_A2Q21/Q0</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[4]/opit_0_A2Q21/Q0</data>
                         </row>
                         <row>
                             <data/>
@@ -2173,7 +2173,7 @@
                             <data/>
                             <data/>
                             <data>f</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[4]/opit_0_A2Q21/I01</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[4]/opit_0_A2Q21/I01</data>
                         </row>
                     </table>
                 </table_container>
@@ -2265,7 +2265,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[4]/opit_0_A2Q21/CLK</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[4]/opit_0_A2Q21/CLK</data>
                         </row>
                         <row>
                             <data>clock pessimism</data>
@@ -2313,7 +2313,7 @@
             <data>clk</data>
             <data>Low Pulse Width</data>
             <data>CLMS_142_189/CLK</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cp/opit_0_L5Q_perm/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cp/opit_0_L5Q_perm/CLK</data>
         </row>
         <row>
             <data>9.380</data>
@@ -2322,7 +2322,7 @@
             <data>clk</data>
             <data>High Pulse Width</data>
             <data>CLMS_142_189/CLK</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cp/opit_0_L5Q_perm/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cp/opit_0_L5Q_perm/CLK</data>
         </row>
         <row>
             <data>9.580</data>
@@ -2331,7 +2331,7 @@
             <data>clk</data>
             <data>Low Pulse Width</data>
             <data>CLMA_142_188/CLK</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/opit_0_L5Q_perm/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/opit_0_L5Q_perm/CLK</data>
         </row>
     </table>
     <table id="report_timing_fast_setup" title="Setup Summary" column_number="6">
@@ -2411,46 +2411,46 @@
                                                 <row>
                                                     <data object_valid="true">ntclkbufg_0 (net)</data>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/opit_0_L5Q_perm/CLK (2.606, 3.049, 2.646, 3.076)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/opit_0_L5Q_perm/CLK (2.606, 3.049, 2.646, 3.076)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[2]/opit_0_A2Q21/CLK (2.618, 3.061, 2.661, 3.091)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[2]/opit_0_A2Q21/CLK (2.618, 3.061, 2.661, 3.091)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[4]/opit_0_A2Q21/CLK (2.618, 3.061, 2.661, 3.091)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[4]/opit_0_A2Q21/CLK (2.618, 3.061, 2.661, 3.091)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[6]/opit_0_A2Q21/CLK (2.614, 3.057, 2.657, 3.087)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[6]/opit_0_A2Q21/CLK (2.614, 3.057, 2.657, 3.087)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[8]/opit_0_A2Q21/CLK (2.614, 3.057, 2.657, 3.087)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[8]/opit_0_A2Q21/CLK (2.614, 3.057, 2.657, 3.087)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[10]/opit_0_A2Q21/CLK (2.610, 3.053, 2.652, 3.082)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[10]/opit_0_A2Q21/CLK (2.610, 3.053, 2.652, 3.082)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[12]/opit_0_A2Q21/CLK (2.610, 3.053, 2.652, 3.082)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[12]/opit_0_A2Q21/CLK (2.610, 3.053, 2.652, 3.082)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[14]/opit_0_A2Q21/CLK (2.605, 3.048, 2.648, 3.078)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[14]/opit_0_A2Q21/CLK (2.605, 3.048, 2.648, 3.078)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[16]/opit_0_A2Q21/CLK (2.605, 3.048, 2.648, 3.078)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[16]/opit_0_A2Q21/CLK (2.605, 3.048, 2.648, 3.078)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[18]/opit_0_A2Q21/CLK (2.601, 3.044, 2.644, 3.074)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[18]/opit_0_A2Q21/CLK (2.601, 3.044, 2.644, 3.074)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[20]/opit_0_A2Q21/CLK (2.601, 3.044, 2.644, 3.074)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[20]/opit_0_A2Q21/CLK (2.601, 3.044, 2.644, 3.074)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[22]/opit_0_A2Q21/CLK (2.597, 3.039, 2.639, 3.069)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[22]/opit_0_A2Q21/CLK (2.597, 3.039, 2.639, 3.069)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[24]/opit_0_A2Q21/CLK (2.597, 3.039, 2.639, 3.069)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[24]/opit_0_A2Q21/CLK (2.597, 3.039, 2.639, 3.069)</data>
                                                     </row>
                                                     <row>
-                                                        <data file_id="../rtl/counter_mod8.v" line_number="19">cp/opit_0_L5Q_perm/CLK (2.606, 3.049, 2.646, 3.076)</data>
+                                                        <data file_id="../rtl/counter_mod8.v" line_number="14">cp/opit_0_L5Q_perm/CLK (2.606, 3.049, 2.646, 3.076)</data>
                                                     </row>
                                                 </row>
                                             </row>
@@ -2488,8 +2488,8 @@
             <data>17.217</data>
             <data>7</data>
             <data>4</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[20]/opit_0_A2Q21/CLK</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[22]/opit_0_A2Q21/RS</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[20]/opit_0_A2Q21/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[22]/opit_0_A2Q21/RS</data>
             <data/>
             <data>clk</data>
             <data>clk</data>
@@ -2592,7 +2592,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[20]/opit_0_A2Q21/CLK</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[20]/opit_0_A2Q21/CLK</data>
                         </row>
                         <row>
                             <data>CLMA_130_177/Q3</data>
@@ -2600,7 +2600,7 @@
                             <data>0.200</data>
                             <data>3.244</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[20]/opit_0_A2Q21/Q1</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[20]/opit_0_A2Q21/Q1</data>
                         </row>
                         <row>
                             <data/>
@@ -2648,7 +2648,7 @@
                             <data>0.090</data>
                             <data>5.225</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[4]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[4]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -2664,7 +2664,7 @@
                             <data>0.074</data>
                             <data>5.299</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[8]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[8]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -2680,7 +2680,7 @@
                             <data>0.074</data>
                             <data>5.373</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[12]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[12]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -2696,7 +2696,7 @@
                             <data>0.074</data>
                             <data>5.447</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[16]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[16]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -2712,7 +2712,7 @@
                             <data>0.074</data>
                             <data>5.521</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[20]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[20]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -2728,7 +2728,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[22]/opit_0_A2Q21/RS</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[22]/opit_0_A2Q21/RS</data>
                         </row>
                     </table>
                 </table_container>
@@ -2820,7 +2820,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[22]/opit_0_A2Q21/CLK</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[22]/opit_0_A2Q21/CLK</data>
                         </row>
                         <row>
                             <data>clock pessimism</data>
@@ -2854,8 +2854,8 @@
             <data>17.217</data>
             <data>7</data>
             <data>4</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[20]/opit_0_A2Q21/CLK</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[24]/opit_0_A2Q21/RS</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[20]/opit_0_A2Q21/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[24]/opit_0_A2Q21/RS</data>
             <data/>
             <data>clk</data>
             <data>clk</data>
@@ -2958,7 +2958,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[20]/opit_0_A2Q21/CLK</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[20]/opit_0_A2Q21/CLK</data>
                         </row>
                         <row>
                             <data>CLMA_130_177/Q3</data>
@@ -2966,7 +2966,7 @@
                             <data>0.200</data>
                             <data>3.244</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[20]/opit_0_A2Q21/Q1</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[20]/opit_0_A2Q21/Q1</data>
                         </row>
                         <row>
                             <data/>
@@ -3014,7 +3014,7 @@
                             <data>0.090</data>
                             <data>5.225</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[4]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[4]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -3030,7 +3030,7 @@
                             <data>0.074</data>
                             <data>5.299</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[8]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[8]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -3046,7 +3046,7 @@
                             <data>0.074</data>
                             <data>5.373</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[12]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[12]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -3062,7 +3062,7 @@
                             <data>0.074</data>
                             <data>5.447</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[16]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[16]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -3078,7 +3078,7 @@
                             <data>0.074</data>
                             <data>5.521</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[20]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[20]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -3094,7 +3094,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[24]/opit_0_A2Q21/RS</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[24]/opit_0_A2Q21/RS</data>
                         </row>
                     </table>
                 </table_container>
@@ -3186,7 +3186,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[24]/opit_0_A2Q21/CLK</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[24]/opit_0_A2Q21/CLK</data>
                         </row>
                         <row>
                             <data>clock pessimism</data>
@@ -3220,8 +3220,8 @@
             <data>17.322</data>
             <data>6</data>
             <data>4</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[20]/opit_0_A2Q21/CLK</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[18]/opit_0_A2Q21/RS</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[20]/opit_0_A2Q21/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[18]/opit_0_A2Q21/RS</data>
             <data/>
             <data>clk</data>
             <data>clk</data>
@@ -3324,7 +3324,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[20]/opit_0_A2Q21/CLK</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[20]/opit_0_A2Q21/CLK</data>
                         </row>
                         <row>
                             <data>CLMA_130_177/Q3</data>
@@ -3332,7 +3332,7 @@
                             <data>0.200</data>
                             <data>3.244</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[20]/opit_0_A2Q21/Q1</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[20]/opit_0_A2Q21/Q1</data>
                         </row>
                         <row>
                             <data/>
@@ -3380,7 +3380,7 @@
                             <data>0.090</data>
                             <data>5.225</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[4]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[4]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -3396,7 +3396,7 @@
                             <data>0.074</data>
                             <data>5.299</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[8]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[8]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -3412,7 +3412,7 @@
                             <data>0.074</data>
                             <data>5.373</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[12]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[12]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -3428,7 +3428,7 @@
                             <data>0.074</data>
                             <data>5.447</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[16]/opit_0_A2Q21/RSOUT</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[16]/opit_0_A2Q21/RSOUT</data>
                         </row>
                         <row>
                             <data/>
@@ -3444,7 +3444,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[18]/opit_0_A2Q21/RS</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[18]/opit_0_A2Q21/RS</data>
                         </row>
                     </table>
                 </table_container>
@@ -3536,7 +3536,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[18]/opit_0_A2Q21/CLK</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[18]/opit_0_A2Q21/CLK</data>
                         </row>
                         <row>
                             <data>clock pessimism</data>
@@ -3591,8 +3591,8 @@
             <data>0.357</data>
             <data>0</data>
             <data>5</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cp/opit_0_L5Q_perm/CLK</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cp/opit_0_L5Q_perm/L4</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cp/opit_0_L5Q_perm/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cp/opit_0_L5Q_perm/L4</data>
             <data/>
             <data>clk</data>
             <data>clk</data>
@@ -3695,7 +3695,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cp/opit_0_L5Q_perm/CLK</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cp/opit_0_L5Q_perm/CLK</data>
                         </row>
                         <row>
                             <data>CLMS_142_189/Q0</data>
@@ -3703,7 +3703,7 @@
                             <data>0.185</data>
                             <data>2.791</data>
                             <data>f</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cp/opit_0_L5Q_perm/Q</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cp/opit_0_L5Q_perm/Q</data>
                         </row>
                         <row>
                             <data/>
@@ -3719,7 +3719,7 @@
                             <data/>
                             <data/>
                             <data>f</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cp/opit_0_L5Q_perm/L4</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cp/opit_0_L5Q_perm/L4</data>
                         </row>
                     </table>
                 </table_container>
@@ -3811,7 +3811,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cp/opit_0_L5Q_perm/CLK</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cp/opit_0_L5Q_perm/CLK</data>
                         </row>
                         <row>
                             <data>clock pessimism</data>
@@ -3845,8 +3845,8 @@
             <data>0.403</data>
             <data>0</data>
             <data>2</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[4]/opit_0_A2Q21/CLK</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[4]/opit_0_A2Q21/I01</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[4]/opit_0_A2Q21/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[4]/opit_0_A2Q21/I01</data>
             <data/>
             <data>clk</data>
             <data>clk</data>
@@ -3949,7 +3949,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[4]/opit_0_A2Q21/CLK</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[4]/opit_0_A2Q21/CLK</data>
                         </row>
                         <row>
                             <data>CLMA_130_161/Q2</data>
@@ -3957,7 +3957,7 @@
                             <data>0.185</data>
                             <data>2.803</data>
                             <data>f</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[4]/opit_0_A2Q21/Q0</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[4]/opit_0_A2Q21/Q0</data>
                         </row>
                         <row>
                             <data/>
@@ -3973,7 +3973,7 @@
                             <data/>
                             <data/>
                             <data>f</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[4]/opit_0_A2Q21/I01</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[4]/opit_0_A2Q21/I01</data>
                         </row>
                     </table>
                 </table_container>
@@ -4065,7 +4065,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[4]/opit_0_A2Q21/CLK</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[4]/opit_0_A2Q21/CLK</data>
                         </row>
                         <row>
                             <data>clock pessimism</data>
@@ -4099,8 +4099,8 @@
             <data>0.403</data>
             <data>0</data>
             <data>2</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[8]/opit_0_A2Q21/CLK</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[8]/opit_0_A2Q21/I01</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[8]/opit_0_A2Q21/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[8]/opit_0_A2Q21/I01</data>
             <data/>
             <data>clk</data>
             <data>clk</data>
@@ -4203,7 +4203,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[8]/opit_0_A2Q21/CLK</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[8]/opit_0_A2Q21/CLK</data>
                         </row>
                         <row>
                             <data>CLMA_130_165/Q2</data>
@@ -4211,7 +4211,7 @@
                             <data>0.185</data>
                             <data>2.799</data>
                             <data>f</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[8]/opit_0_A2Q21/Q0</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[8]/opit_0_A2Q21/Q0</data>
                         </row>
                         <row>
                             <data/>
@@ -4227,7 +4227,7 @@
                             <data/>
                             <data/>
                             <data>f</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[8]/opit_0_A2Q21/I01</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[8]/opit_0_A2Q21/I01</data>
                         </row>
                     </table>
                 </table_container>
@@ -4319,7 +4319,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[8]/opit_0_A2Q21/CLK</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[8]/opit_0_A2Q21/CLK</data>
                         </row>
                         <row>
                             <data>clock pessimism</data>
@@ -4367,7 +4367,7 @@
             <data>clk</data>
             <data>High Pulse Width</data>
             <data>CLMA_142_188/CLK</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/opit_0_L5Q_perm/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/opit_0_L5Q_perm/CLK</data>
         </row>
         <row>
             <data>9.700</data>
@@ -4376,7 +4376,7 @@
             <data>clk</data>
             <data>Low Pulse Width</data>
             <data>CLMA_142_188/CLK</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/opit_0_L5Q_perm/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/opit_0_L5Q_perm/CLK</data>
         </row>
         <row>
             <data>9.700</data>
@@ -4385,7 +4385,7 @@
             <data>clk</data>
             <data>High Pulse Width</data>
             <data>CLMA_130_161/CLK</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[2]/opit_0_A2Q21/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[2]/opit_0_A2Q21/CLK</data>
         </row>
     </table>
     <table id="report_timing_runtime" title="Timing Runtime &amp; Memory" column_number="7">

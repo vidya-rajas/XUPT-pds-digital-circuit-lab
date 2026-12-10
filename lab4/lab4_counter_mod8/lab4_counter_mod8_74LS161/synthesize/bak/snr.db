@@ -392,90 +392,90 @@
         <row>
             <data>clk (50.00MHZ) (drive 26 loads) (min_rise, max_rise, min_fall, max_fall)</data>
             <row>
-                <data file_id="../rtl/counter_mod8.v" line_number="2">clk (0.000, 0.000, 0.000, 0.000)</data>
+                <data file_id="../rtl/counter_mod8.v" line_number="7">clk (0.000, 0.000, 0.000, 0.000)</data>
                 <row>
-                    <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/I (0.000, 0.000, 0.000, 0.000)</data>
+                    <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/I (0.000, 0.000, 0.000, 0.000)</data>
                     <row>
-                        <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/O (1.211, 1.211, 1.312, 1.312)</data>
+                        <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/O (1.211, 1.211, 1.312, 1.312)</data>
                         <row>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">nt_clk (net)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">nt_clk (net)</data>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[1]/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[1]/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[2]/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[2]/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[3]/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[3]/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[4]/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[4]/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[5]/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[5]/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[6]/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[6]/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[7]/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[7]/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[8]/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[8]/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[9]/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[9]/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[10]/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[10]/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[11]/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[11]/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[12]/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[12]/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[13]/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[13]/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[14]/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[14]/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[15]/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[15]/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[16]/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[16]/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[17]/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[17]/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[18]/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[18]/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[19]/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[19]/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[20]/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[20]/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[21]/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[21]/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[22]/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[22]/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[23]/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[23]/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[24]/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[24]/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                             <row>
-                                <data file_id="../rtl/counter_mod8.v" line_number="14">cp/CLK (4.022, 4.022, 4.123, 4.123)</data>
+                                <data file_id="../rtl/counter_mod8.v" line_number="19">cp/CLK (4.022, 4.022, 4.123, 4.123)</data>
                             </row>
                         </row>
                     </row>
@@ -559,8 +559,8 @@
             <data>17.194</data>
             <data>2</data>
             <data>26</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/CLK</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/R</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/R</data>
             <data/>
             <data>clk</data>
             <data>clk</data>
@@ -599,7 +599,7 @@
                             <data>0.000</data>
                             <data>0.000</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk (port)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk (port)</data>
                         </row>
                         <row>
                             <data/>
@@ -607,7 +607,7 @@
                             <data>0.000</data>
                             <data>0.000</data>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk</data>
                         </row>
                         <row>
                             <data></data>
@@ -615,7 +615,7 @@
                             <data/>
                             <data/>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/I (GTP_INBUF)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/I (GTP_INBUF)</data>
                         </row>
                         <row>
                             <data></data>
@@ -623,7 +623,7 @@
                             <data>1.211</data>
                             <data>1.211</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/O (GTP_INBUF)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/O (GTP_INBUF)</data>
                         </row>
                         <row>
                             <data/>
@@ -631,7 +631,7 @@
                             <data>2.811</data>
                             <data>4.022</data>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">nt_clk</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">nt_clk</data>
                         </row>
                         <row>
                             <data></data>
@@ -639,7 +639,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/CLK (GTP_DFF_R)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/CLK (GTP_DFF_R)</data>
                         </row>
                         <row>
                             <data> </data>
@@ -647,7 +647,7 @@
                             <data>0.325</data>
                             <data>4.347</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/Q (GTP_DFF_R)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/Q (GTP_DFF_R)</data>
                         </row>
                         <row>
                             <data/>
@@ -655,7 +655,7 @@
                             <data>0.563</data>
                             <data>4.910</data>
                             <data> </data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="5">cnt[0]</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="11">cnt[0]</data>
                         </row>
                         <row>
                             <data> </data>
@@ -663,7 +663,7 @@
                             <data/>
                             <data/>
                             <data/>
-                            <data object_valid="true">N28_21/I0 (GTP_LUT5)</data>
+                            <data object_valid="true">N26_21/I0 (GTP_LUT5)</data>
                         </row>
                         <row>
                             <data> </data>
@@ -671,7 +671,7 @@
                             <data>0.270</data>
                             <data>5.180</data>
                             <data>r</data>
-                            <data object_valid="true">N28_21/Z (GTP_LUT5)</data>
+                            <data object_valid="true">N26_21/Z (GTP_LUT5)</data>
                         </row>
                         <row>
                             <data/>
@@ -679,7 +679,7 @@
                             <data>0.407</data>
                             <data>5.587</data>
                             <data> </data>
-                            <data object_valid="true">_N81</data>
+                            <data object_valid="true">_N79</data>
                         </row>
                         <row>
                             <data> </data>
@@ -687,7 +687,7 @@
                             <data/>
                             <data/>
                             <data/>
-                            <data object_valid="true">N28_25/I4 (GTP_LUT5)</data>
+                            <data object_valid="true">N26_25/I4 (GTP_LUT5)</data>
                         </row>
                         <row>
                             <data> </data>
@@ -695,7 +695,7 @@
                             <data>0.275</data>
                             <data>5.862</data>
                             <data>r</data>
-                            <data object_valid="true">N28_25/Z (GTP_LUT5)</data>
+                            <data object_valid="true">N26_25/Z (GTP_LUT5)</data>
                         </row>
                         <row>
                             <data/>
@@ -703,7 +703,7 @@
                             <data>0.625</data>
                             <data>6.487</data>
                             <data> </data>
-                            <data object_valid="true">N28</data>
+                            <data object_valid="true">N26</data>
                         </row>
                         <row>
                             <data> </data>
@@ -711,7 +711,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/R (GTP_DFF_R)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/R (GTP_DFF_R)</data>
                         </row>
                     </table>
                 </table_container>
@@ -739,7 +739,7 @@
                             <data>0.000</data>
                             <data>20.000</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk (port)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk (port)</data>
                         </row>
                         <row>
                             <data/>
@@ -747,7 +747,7 @@
                             <data>0.000</data>
                             <data>20.000</data>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk</data>
                         </row>
                         <row>
                             <data></data>
@@ -755,7 +755,7 @@
                             <data/>
                             <data/>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/I (GTP_INBUF)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/I (GTP_INBUF)</data>
                         </row>
                         <row>
                             <data></data>
@@ -763,7 +763,7 @@
                             <data>1.211</data>
                             <data>21.211</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/O (GTP_INBUF)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/O (GTP_INBUF)</data>
                         </row>
                         <row>
                             <data/>
@@ -771,7 +771,7 @@
                             <data>2.811</data>
                             <data>24.022</data>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">nt_clk</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">nt_clk</data>
                         </row>
                         <row>
                             <data></data>
@@ -779,7 +779,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/CLK (GTP_DFF_R)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/CLK (GTP_DFF_R)</data>
                         </row>
                         <row>
                             <data>clock pessimism</data>
@@ -813,8 +813,8 @@
             <data>17.194</data>
             <data>2</data>
             <data>26</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/CLK</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[1]/R</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[1]/R</data>
             <data/>
             <data>clk</data>
             <data>clk</data>
@@ -853,7 +853,7 @@
                             <data>0.000</data>
                             <data>0.000</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk (port)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk (port)</data>
                         </row>
                         <row>
                             <data/>
@@ -861,7 +861,7 @@
                             <data>0.000</data>
                             <data>0.000</data>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk</data>
                         </row>
                         <row>
                             <data></data>
@@ -869,7 +869,7 @@
                             <data/>
                             <data/>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/I (GTP_INBUF)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/I (GTP_INBUF)</data>
                         </row>
                         <row>
                             <data></data>
@@ -877,7 +877,7 @@
                             <data>1.211</data>
                             <data>1.211</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/O (GTP_INBUF)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/O (GTP_INBUF)</data>
                         </row>
                         <row>
                             <data/>
@@ -885,7 +885,7 @@
                             <data>2.811</data>
                             <data>4.022</data>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">nt_clk</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">nt_clk</data>
                         </row>
                         <row>
                             <data></data>
@@ -893,7 +893,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/CLK (GTP_DFF_R)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/CLK (GTP_DFF_R)</data>
                         </row>
                         <row>
                             <data> </data>
@@ -901,7 +901,7 @@
                             <data>0.325</data>
                             <data>4.347</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/Q (GTP_DFF_R)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/Q (GTP_DFF_R)</data>
                         </row>
                         <row>
                             <data/>
@@ -909,7 +909,7 @@
                             <data>0.563</data>
                             <data>4.910</data>
                             <data> </data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="5">cnt[0]</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="11">cnt[0]</data>
                         </row>
                         <row>
                             <data> </data>
@@ -917,7 +917,7 @@
                             <data/>
                             <data/>
                             <data/>
-                            <data object_valid="true">N28_21/I0 (GTP_LUT5)</data>
+                            <data object_valid="true">N26_21/I0 (GTP_LUT5)</data>
                         </row>
                         <row>
                             <data> </data>
@@ -925,7 +925,7 @@
                             <data>0.270</data>
                             <data>5.180</data>
                             <data>r</data>
-                            <data object_valid="true">N28_21/Z (GTP_LUT5)</data>
+                            <data object_valid="true">N26_21/Z (GTP_LUT5)</data>
                         </row>
                         <row>
                             <data/>
@@ -933,7 +933,7 @@
                             <data>0.407</data>
                             <data>5.587</data>
                             <data> </data>
-                            <data object_valid="true">_N81</data>
+                            <data object_valid="true">_N79</data>
                         </row>
                         <row>
                             <data> </data>
@@ -941,7 +941,7 @@
                             <data/>
                             <data/>
                             <data/>
-                            <data object_valid="true">N28_25/I4 (GTP_LUT5)</data>
+                            <data object_valid="true">N26_25/I4 (GTP_LUT5)</data>
                         </row>
                         <row>
                             <data> </data>
@@ -949,7 +949,7 @@
                             <data>0.275</data>
                             <data>5.862</data>
                             <data>r</data>
-                            <data object_valid="true">N28_25/Z (GTP_LUT5)</data>
+                            <data object_valid="true">N26_25/Z (GTP_LUT5)</data>
                         </row>
                         <row>
                             <data/>
@@ -957,7 +957,7 @@
                             <data>0.625</data>
                             <data>6.487</data>
                             <data> </data>
-                            <data object_valid="true">N28</data>
+                            <data object_valid="true">N26</data>
                         </row>
                         <row>
                             <data> </data>
@@ -965,7 +965,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[1]/R (GTP_DFF_R)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[1]/R (GTP_DFF_R)</data>
                         </row>
                     </table>
                 </table_container>
@@ -993,7 +993,7 @@
                             <data>0.000</data>
                             <data>20.000</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk (port)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk (port)</data>
                         </row>
                         <row>
                             <data/>
@@ -1001,7 +1001,7 @@
                             <data>0.000</data>
                             <data>20.000</data>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk</data>
                         </row>
                         <row>
                             <data></data>
@@ -1009,7 +1009,7 @@
                             <data/>
                             <data/>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/I (GTP_INBUF)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/I (GTP_INBUF)</data>
                         </row>
                         <row>
                             <data></data>
@@ -1017,7 +1017,7 @@
                             <data>1.211</data>
                             <data>21.211</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/O (GTP_INBUF)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/O (GTP_INBUF)</data>
                         </row>
                         <row>
                             <data/>
@@ -1025,7 +1025,7 @@
                             <data>2.811</data>
                             <data>24.022</data>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">nt_clk</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">nt_clk</data>
                         </row>
                         <row>
                             <data></data>
@@ -1033,7 +1033,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[1]/CLK (GTP_DFF_R)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[1]/CLK (GTP_DFF_R)</data>
                         </row>
                         <row>
                             <data>clock pessimism</data>
@@ -1067,8 +1067,8 @@
             <data>17.194</data>
             <data>2</data>
             <data>26</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/CLK</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[2]/R</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[2]/R</data>
             <data/>
             <data>clk</data>
             <data>clk</data>
@@ -1107,7 +1107,7 @@
                             <data>0.000</data>
                             <data>0.000</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk (port)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk (port)</data>
                         </row>
                         <row>
                             <data/>
@@ -1115,7 +1115,7 @@
                             <data>0.000</data>
                             <data>0.000</data>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk</data>
                         </row>
                         <row>
                             <data></data>
@@ -1123,7 +1123,7 @@
                             <data/>
                             <data/>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/I (GTP_INBUF)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/I (GTP_INBUF)</data>
                         </row>
                         <row>
                             <data></data>
@@ -1131,7 +1131,7 @@
                             <data>1.211</data>
                             <data>1.211</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/O (GTP_INBUF)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/O (GTP_INBUF)</data>
                         </row>
                         <row>
                             <data/>
@@ -1139,7 +1139,7 @@
                             <data>2.811</data>
                             <data>4.022</data>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">nt_clk</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">nt_clk</data>
                         </row>
                         <row>
                             <data></data>
@@ -1147,7 +1147,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/CLK (GTP_DFF_R)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/CLK (GTP_DFF_R)</data>
                         </row>
                         <row>
                             <data> </data>
@@ -1155,7 +1155,7 @@
                             <data>0.325</data>
                             <data>4.347</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/Q (GTP_DFF_R)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/Q (GTP_DFF_R)</data>
                         </row>
                         <row>
                             <data/>
@@ -1163,7 +1163,7 @@
                             <data>0.563</data>
                             <data>4.910</data>
                             <data> </data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="5">cnt[0]</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="11">cnt[0]</data>
                         </row>
                         <row>
                             <data> </data>
@@ -1171,7 +1171,7 @@
                             <data/>
                             <data/>
                             <data/>
-                            <data object_valid="true">N28_21/I0 (GTP_LUT5)</data>
+                            <data object_valid="true">N26_21/I0 (GTP_LUT5)</data>
                         </row>
                         <row>
                             <data> </data>
@@ -1179,7 +1179,7 @@
                             <data>0.270</data>
                             <data>5.180</data>
                             <data>r</data>
-                            <data object_valid="true">N28_21/Z (GTP_LUT5)</data>
+                            <data object_valid="true">N26_21/Z (GTP_LUT5)</data>
                         </row>
                         <row>
                             <data/>
@@ -1187,7 +1187,7 @@
                             <data>0.407</data>
                             <data>5.587</data>
                             <data> </data>
-                            <data object_valid="true">_N81</data>
+                            <data object_valid="true">_N79</data>
                         </row>
                         <row>
                             <data> </data>
@@ -1195,7 +1195,7 @@
                             <data/>
                             <data/>
                             <data/>
-                            <data object_valid="true">N28_25/I4 (GTP_LUT5)</data>
+                            <data object_valid="true">N26_25/I4 (GTP_LUT5)</data>
                         </row>
                         <row>
                             <data> </data>
@@ -1203,7 +1203,7 @@
                             <data>0.275</data>
                             <data>5.862</data>
                             <data>r</data>
-                            <data object_valid="true">N28_25/Z (GTP_LUT5)</data>
+                            <data object_valid="true">N26_25/Z (GTP_LUT5)</data>
                         </row>
                         <row>
                             <data/>
@@ -1211,7 +1211,7 @@
                             <data>0.625</data>
                             <data>6.487</data>
                             <data> </data>
-                            <data object_valid="true">N28</data>
+                            <data object_valid="true">N26</data>
                         </row>
                         <row>
                             <data> </data>
@@ -1219,7 +1219,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[2]/R (GTP_DFF_R)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[2]/R (GTP_DFF_R)</data>
                         </row>
                     </table>
                 </table_container>
@@ -1247,7 +1247,7 @@
                             <data>0.000</data>
                             <data>20.000</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk (port)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk (port)</data>
                         </row>
                         <row>
                             <data/>
@@ -1255,7 +1255,7 @@
                             <data>0.000</data>
                             <data>20.000</data>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk</data>
                         </row>
                         <row>
                             <data></data>
@@ -1263,7 +1263,7 @@
                             <data/>
                             <data/>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/I (GTP_INBUF)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/I (GTP_INBUF)</data>
                         </row>
                         <row>
                             <data></data>
@@ -1271,7 +1271,7 @@
                             <data>1.211</data>
                             <data>21.211</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/O (GTP_INBUF)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/O (GTP_INBUF)</data>
                         </row>
                         <row>
                             <data/>
@@ -1279,7 +1279,7 @@
                             <data>2.811</data>
                             <data>24.022</data>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">nt_clk</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">nt_clk</data>
                         </row>
                         <row>
                             <data></data>
@@ -1287,7 +1287,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[2]/CLK (GTP_DFF_R)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[2]/CLK (GTP_DFF_R)</data>
                         </row>
                         <row>
                             <data>clock pessimism</data>
@@ -1342,8 +1342,8 @@
             <data>0.943</data>
             <data>1</data>
             <data>5</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="14">cp/CLK</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="14">cp/D</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="19">cp/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="19">cp/D</data>
             <data/>
             <data>clk</data>
             <data>clk</data>
@@ -1382,7 +1382,7 @@
                             <data>0.000</data>
                             <data>0.000</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk (port)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk (port)</data>
                         </row>
                         <row>
                             <data/>
@@ -1390,7 +1390,7 @@
                             <data>0.000</data>
                             <data>0.000</data>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk</data>
                         </row>
                         <row>
                             <data></data>
@@ -1398,7 +1398,7 @@
                             <data/>
                             <data/>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/I (GTP_INBUF)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/I (GTP_INBUF)</data>
                         </row>
                         <row>
                             <data></data>
@@ -1406,7 +1406,7 @@
                             <data>1.211</data>
                             <data>1.211</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/O (GTP_INBUF)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/O (GTP_INBUF)</data>
                         </row>
                         <row>
                             <data/>
@@ -1414,7 +1414,7 @@
                             <data>2.811</data>
                             <data>4.022</data>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">nt_clk</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">nt_clk</data>
                         </row>
                         <row>
                             <data></data>
@@ -1422,7 +1422,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="14">cp/CLK (GTP_DFF_E)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="19">cp/CLK (GTP_DFF_E)</data>
                         </row>
                         <row>
                             <data> </data>
@@ -1430,7 +1430,7 @@
                             <data>0.317</data>
                             <data>4.339</data>
                             <data>f</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="14">cp/Q (GTP_DFF_E)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="19">cp/Q (GTP_DFF_E)</data>
                         </row>
                         <row>
                             <data/>
@@ -1438,7 +1438,7 @@
                             <data>0.485</data>
                             <data>4.824</data>
                             <data> </data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="6">cp</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="12">cp</data>
                         </row>
                         <row>
                             <data> </data>
@@ -1470,7 +1470,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="14">cp/D (GTP_DFF_E)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="19">cp/D (GTP_DFF_E)</data>
                         </row>
                     </table>
                 </table_container>
@@ -1498,7 +1498,7 @@
                             <data>0.000</data>
                             <data>0.000</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk (port)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk (port)</data>
                         </row>
                         <row>
                             <data/>
@@ -1506,7 +1506,7 @@
                             <data>0.000</data>
                             <data>0.000</data>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk</data>
                         </row>
                         <row>
                             <data></data>
@@ -1514,7 +1514,7 @@
                             <data/>
                             <data/>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/I (GTP_INBUF)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/I (GTP_INBUF)</data>
                         </row>
                         <row>
                             <data></data>
@@ -1522,7 +1522,7 @@
                             <data>1.211</data>
                             <data>1.211</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/O (GTP_INBUF)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/O (GTP_INBUF)</data>
                         </row>
                         <row>
                             <data/>
@@ -1530,7 +1530,7 @@
                             <data>2.811</data>
                             <data>4.022</data>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">nt_clk</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">nt_clk</data>
                         </row>
                         <row>
                             <data></data>
@@ -1538,7 +1538,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="14">cp/CLK (GTP_DFF_E)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="19">cp/CLK (GTP_DFF_E)</data>
                         </row>
                         <row>
                             <data>clock pessimism</data>
@@ -1572,8 +1572,8 @@
             <data>1.021</data>
             <data>1</data>
             <data>4</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/CLK</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/D</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/D</data>
             <data/>
             <data>clk</data>
             <data>clk</data>
@@ -1612,7 +1612,7 @@
                             <data>0.000</data>
                             <data>0.000</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk (port)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk (port)</data>
                         </row>
                         <row>
                             <data/>
@@ -1620,7 +1620,7 @@
                             <data>0.000</data>
                             <data>0.000</data>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk</data>
                         </row>
                         <row>
                             <data></data>
@@ -1628,7 +1628,7 @@
                             <data/>
                             <data/>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/I (GTP_INBUF)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/I (GTP_INBUF)</data>
                         </row>
                         <row>
                             <data></data>
@@ -1636,7 +1636,7 @@
                             <data>1.211</data>
                             <data>1.211</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/O (GTP_INBUF)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/O (GTP_INBUF)</data>
                         </row>
                         <row>
                             <data/>
@@ -1644,7 +1644,7 @@
                             <data>2.811</data>
                             <data>4.022</data>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">nt_clk</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">nt_clk</data>
                         </row>
                         <row>
                             <data></data>
@@ -1652,7 +1652,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/CLK (GTP_DFF_R)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/CLK (GTP_DFF_R)</data>
                         </row>
                         <row>
                             <data> </data>
@@ -1660,7 +1660,7 @@
                             <data>0.317</data>
                             <data>4.339</data>
                             <data>f</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/Q (GTP_DFF_R)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/Q (GTP_DFF_R)</data>
                         </row>
                         <row>
                             <data/>
@@ -1668,7 +1668,7 @@
                             <data>0.563</data>
                             <data>4.902</data>
                             <data> </data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="5">cnt[0]</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="11">cnt[0]</data>
                         </row>
                         <row>
                             <data> </data>
@@ -1700,7 +1700,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/D (GTP_DFF_R)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/D (GTP_DFF_R)</data>
                         </row>
                     </table>
                 </table_container>
@@ -1728,7 +1728,7 @@
                             <data>0.000</data>
                             <data>0.000</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk (port)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk (port)</data>
                         </row>
                         <row>
                             <data/>
@@ -1736,7 +1736,7 @@
                             <data>0.000</data>
                             <data>0.000</data>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk</data>
                         </row>
                         <row>
                             <data></data>
@@ -1744,7 +1744,7 @@
                             <data/>
                             <data/>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/I (GTP_INBUF)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/I (GTP_INBUF)</data>
                         </row>
                         <row>
                             <data></data>
@@ -1752,7 +1752,7 @@
                             <data>1.211</data>
                             <data>1.211</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/O (GTP_INBUF)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/O (GTP_INBUF)</data>
                         </row>
                         <row>
                             <data/>
@@ -1760,7 +1760,7 @@
                             <data>2.811</data>
                             <data>4.022</data>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">nt_clk</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">nt_clk</data>
                         </row>
                         <row>
                             <data></data>
@@ -1768,7 +1768,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/CLK (GTP_DFF_R)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/CLK (GTP_DFF_R)</data>
                         </row>
                         <row>
                             <data>clock pessimism</data>
@@ -1802,8 +1802,8 @@
             <data>1.050</data>
             <data>1</data>
             <data>2</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[3]/CLK</data>
-            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[3]/D</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[3]/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[3]/D</data>
             <data/>
             <data>clk</data>
             <data>clk</data>
@@ -1842,7 +1842,7 @@
                             <data>0.000</data>
                             <data>0.000</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk (port)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk (port)</data>
                         </row>
                         <row>
                             <data/>
@@ -1850,7 +1850,7 @@
                             <data>0.000</data>
                             <data>0.000</data>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk</data>
                         </row>
                         <row>
                             <data></data>
@@ -1858,7 +1858,7 @@
                             <data/>
                             <data/>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/I (GTP_INBUF)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/I (GTP_INBUF)</data>
                         </row>
                         <row>
                             <data></data>
@@ -1866,7 +1866,7 @@
                             <data>1.211</data>
                             <data>1.211</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/O (GTP_INBUF)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/O (GTP_INBUF)</data>
                         </row>
                         <row>
                             <data/>
@@ -1874,7 +1874,7 @@
                             <data>2.811</data>
                             <data>4.022</data>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">nt_clk</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">nt_clk</data>
                         </row>
                         <row>
                             <data></data>
@@ -1882,7 +1882,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[3]/CLK (GTP_DFF_R)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[3]/CLK (GTP_DFF_R)</data>
                         </row>
                         <row>
                             <data> </data>
@@ -1890,7 +1890,7 @@
                             <data>0.317</data>
                             <data>4.339</data>
                             <data>f</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[3]/Q (GTP_DFF_R)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[3]/Q (GTP_DFF_R)</data>
                         </row>
                         <row>
                             <data/>
@@ -1898,7 +1898,7 @@
                             <data>0.485</data>
                             <data>4.824</data>
                             <data> </data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="5">cnt[3]</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="11">cnt[3]</data>
                         </row>
                         <row>
                             <data> </data>
@@ -1906,7 +1906,7 @@
                             <data/>
                             <data/>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="22">N6_0_3/I1 (GTP_LUT5CARRY)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="27">N6_0_3/I1 (GTP_LUT5CARRY)</data>
                         </row>
                         <row>
                             <data> </data>
@@ -1914,7 +1914,7 @@
                             <data>0.281</data>
                             <data>5.105</data>
                             <data>f</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="22">N6_0_3/Z (GTP_LUT5CARRY)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="27">N6_0_3/Z (GTP_LUT5CARRY)</data>
                         </row>
                         <row>
                             <data/>
@@ -1922,7 +1922,7 @@
                             <data>0.000</data>
                             <data>5.105</data>
                             <data> </data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="22">N6[3]</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="27">N6[3]</data>
                         </row>
                         <row>
                             <data> </data>
@@ -1930,7 +1930,7 @@
                             <data/>
                             <data/>
                             <data>f</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[3]/D (GTP_DFF_R)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[3]/D (GTP_DFF_R)</data>
                         </row>
                     </table>
                 </table_container>
@@ -1958,7 +1958,7 @@
                             <data>0.000</data>
                             <data>0.000</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk (port)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk (port)</data>
                         </row>
                         <row>
                             <data/>
@@ -1966,7 +1966,7 @@
                             <data>0.000</data>
                             <data>0.000</data>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk</data>
                         </row>
                         <row>
                             <data></data>
@@ -1974,7 +1974,7 @@
                             <data/>
                             <data/>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/I (GTP_INBUF)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/I (GTP_INBUF)</data>
                         </row>
                         <row>
                             <data></data>
@@ -1982,7 +1982,7 @@
                             <data>1.211</data>
                             <data>1.211</data>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">clk_ibuf/O (GTP_INBUF)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">clk_ibuf/O (GTP_INBUF)</data>
                         </row>
                         <row>
                             <data/>
@@ -1990,7 +1990,7 @@
                             <data>2.811</data>
                             <data>4.022</data>
                             <data/>
-                            <data file_id="../rtl/counter_mod8.v" line_number="2">nt_clk</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="7">nt_clk</data>
                         </row>
                         <row>
                             <data></data>
@@ -1998,7 +1998,7 @@
                             <data/>
                             <data/>
                             <data>r</data>
-                            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[3]/CLK (GTP_DFF_R)</data>
+                            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[3]/CLK (GTP_DFF_R)</data>
                         </row>
                         <row>
                             <data>clock pessimism</data>
@@ -2046,7 +2046,7 @@
             <data>clk</data>
             <data>High Pulse Width</data>
             <data></data>
-            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/CLK</data>
         </row>
         <row>
             <data>9.380</data>
@@ -2055,7 +2055,7 @@
             <data>clk</data>
             <data>Low Pulse Width</data>
             <data></data>
-            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[0]/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[0]/CLK</data>
         </row>
         <row>
             <data>9.380</data>
@@ -2064,7 +2064,7 @@
             <data>clk</data>
             <data>High Pulse Width</data>
             <data></data>
-            <data file_id="../rtl/counter_mod8.v" line_number="14">cnt[1]/CLK</data>
+            <data file_id="../rtl/counter_mod8.v" line_number="19">cnt[1]/CLK</data>
         </row>
     </table>
     <table id="synthesize_resource_usage" title="GTP Usage" column_number="2">
@@ -2110,20 +2110,12 @@ Total I/O ports = 6 of 240 (2.50%)
             <data>2</data>
         </row>
         <row>
-            <data>GTP_LUT2                     </data>
-            <data>1</data>
-        </row>
-        <row>
-            <data>GTP_LUT3                     </data>
-            <data>1</data>
-        </row>
-        <row>
             <data>GTP_LUT4                     </data>
             <data>1</data>
         </row>
         <row>
             <data>GTP_LUT5                     </data>
-            <data>7</data>
+            <data>9</data>
         </row>
         <row>
             <data>GTP_LUT5CARRY               </data>
@@ -2144,7 +2136,7 @@ Total I/O ports = 6 of 240 (2.50%)
             <data>File Type</data>
         </column_headers>
         <row>
-            <data>C:/Users/Plutodls/Desktop/pds_work/lab4_counter_mod8_74LS161/constr/lab4_counter_mod8_74LS161.fdc</data>
+            <data>C:/Users/Plutodls/Desktop/pds_work/lab4/lab4_counter_mod8/lab4_counter_mod8_74LS161/constr/lab4_counter_mod8_74LS161.fdc</data>
             <data>fdc</data>
         </row>
     </table>
@@ -2159,10 +2151,10 @@ Total I/O ports = 6 of 240 (2.50%)
             <data>RAM(GB)</data>
         </column_headers>
         <row>
-            <data>0h:0m:7s</data>
-            <data>0h:0m:7s</data>
-            <data>0h:0m:7s</data>
-            <data>292</data>
+            <data>0h:0m:8s</data>
+            <data>0h:0m:8s</data>
+            <data>0h:0m:9s</data>
+            <data>293</data>
             <data>WINDOWS 10 x86_64</data>
             <data>Unknown</data>
             <data>39</data>
@@ -2172,9 +2164,6 @@ Total I/O ports = 6 of 240 (2.50%)
         <column_headers/>
         <row>
             <data message="6">SDC-2025: Clock source 'n:cp' need a clock constraint, please use 'create_clock' or 'create_generate_clock' to generate.</data>
-        </row>
-        <row>
-            <data message="4">Constant propagation done on U_NAND/N6 (bmsREDAND).</data>
         </row>
         <row>
             <data message="4">Constant propagation done on U_CNT/N0 (bmsWIDEINV).</data>
@@ -2202,6 +2191,9 @@ Total I/O ports = 6 of 240 (2.50%)
         </row>
         <row>
             <data message="4">Constant propagation done on U_CNT/N6_ab0 (bmsREDAND).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on U_CNT/N6_bc0 (bmsREDAND).</data>
         </row>
         <row>
             <data message="5">STA-3011: Clock pin 'U_CNT/Q[0]/CLK' (GTP_DFF.CLK) has no clock, timing propagation is disabled at the pin.</data>

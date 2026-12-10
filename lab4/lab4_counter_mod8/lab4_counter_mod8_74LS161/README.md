@@ -132,6 +132,25 @@ lab4_counter_mod8_74LS161/
   constr/lab4_counter_mod8_74LS161.fdc  引脚约束（含 50MHz 时钟约束）
 ```
 
+## 逻辑框图（Mermaid）
+
+```mermaid
+graph LR
+    CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
+    DIV -->|cp| CNT["74LS161"]
+    SET["直流电平：D C B A = 0101"] --> CNT
+    RST(["rst"]) --> G1["与非 74LS00·1"]
+    G1 -->|rst_n| G3["与非 74LS00·3"]
+    CNT -->|q2| G2["与非 74LS00·2"]
+    CNT -->|q3| G2
+    G2 -->|detn| G3
+    G3 -->|and_n| G4["与非 74LS00·4"]
+    G4 -->|load_n| CNT
+    CNT -->|q3 q2 q1 q0| LED(["LED5~LED8"])
+```
+
+> 信号流框图：带箭头的线就是网络。引脚级接线见文末接线表。
+
 <!-- CHIPS-AUTO-START -->
 ## 芯片与引脚（本工程直接可查）
 
@@ -196,8 +215,8 @@ lab4_counter_mod8_74LS161/
 | `load_n` | 74LS00 U_G.Y4 | 74LS161 U_CNT.Load |  |
 | `q0` | 74LS161 U_CNT.QA | — | **顶层输出** |
 | `q1` | 74LS161 U_CNT.QB | — | **顶层输出** |
-| `q2` | 74LS161 U_CNT.QC | 74LS00 U_G.B2 | **顶层输出** |
-| `q3` | 74LS161 U_CNT.QD | 74LS00 U_G.A2 | **顶层输出** |
+| `q2` | 74LS161 U_CNT.QC | 74LS00 U_G.A2 | **顶层输出** |
+| `q3` | 74LS161 U_CNT.QD | 74LS00 U_G.B2 | **顶层输出** |
 | `rst` | — | 74LS00 U_G.A1、74LS00 U_G.B1 | **顶层输入** |
 | `rst_n` | 74LS00 U_G.Y1 | 74LS00 U_G.A3 |  |
 

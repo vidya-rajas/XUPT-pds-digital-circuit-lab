@@ -23,19 +23,19 @@
                     (_format verilog)
                     (_timespec "2026-11-24T17:40:10")
                 )
-                (_file "rtl/gate74LS00.v"
-                    (_format verilog)
-                    (_timespec "2026-11-10T18:33:12")
-                )
-                (_file "rtl/gate74LS161.v"
+                                (_file "rtl/gate74LS20.v"
                     (_format verilog)
                     (_timespec "2026-11-24T00:27:20")
                 )
-                (_file "rtl/gate74LS20.v"
+(_file "rtl/gate74LS04.v"
                     (_format verilog)
-                    (_timespec "2026-11-10T18:33:29")
+                    (_timespec "2026-11-24T00:27:20")
                 )
-            )
+(_file "rtl/gate74LS161.v"
+                    (_format verilog)
+                    (_timespec "2026-11-24T00:27:20")
+                )
+                            )
         )
         (_widget wgt_my_ips_src
         )

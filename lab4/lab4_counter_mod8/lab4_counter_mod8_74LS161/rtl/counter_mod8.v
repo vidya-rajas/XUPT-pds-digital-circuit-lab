@@ -10,35 +10,21 @@ module counter_mod8(clk,rst,q3,q2,q1,q0);
   // 时钟分频：27MHz -> 1Hz（行为级）
   reg [24:0] cnt;
   reg        cp;
-  initial
-    begin
-      cnt = 25'd0;
-      cp  = 1'b0;
-    end
-
+  initial begin cnt = 25'd0; cp = 1'b0; end
   always @(posedge clk)
     begin
-      if (cnt == 25'd24999999)
-        begin
-          cnt <= 25'd0;
-          cp  <= ~cp;
-        end
-      else
-        cnt <= cnt + 1'b1;
+      if (cnt == 25'd24999999) begin cnt <= 25'd0; cp <= ~cp; end
+      else cnt <= cnt + 1'b1;
     end
 
-  // 初值 0101（5），检测末态 1100（12）
-  // 只用一片 74LS00 的四只门：
-  //   门1  ~rst          → rst_n
-  //   门2  ~(q3·q2)      → detn    （5~12 循环里只有 12 满足 q3·q2=1）
-  //   门3  ~(rst_n·detn) → and_n
-  //   门4  ~(and_n²)     → load_n = rst_n·detn（复位或到 12 都置数）
-  wire rst_n,detn,and_n,load_n,co,u_unused;
+  // 初值 5（DCBA=0101），检测末态 12，芯片：74LS161 + 74LS00
+  wire and_n,detn,load_n,q2,q3,rst,rst_n;
+  wire co;
 
   gate74LS00 U_G (
-    .A1(rst),   .B1(rst),   .Y1(rst_n),
-    .A2(q3),    .B2(q2),    .Y2(detn),
-    .A3(rst_n), .B3(detn),  .Y3(and_n),
+    .A1(rst), .B1(rst), .Y1(rst_n),
+    .A2(q2), .B2(q3), .Y2(detn),
+    .A3(rst_n), .B3(detn), .Y3(and_n),
     .A4(and_n), .B4(and_n), .Y4(load_n)
   );
 

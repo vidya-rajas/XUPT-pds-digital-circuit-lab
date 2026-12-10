@@ -17,7 +17,7 @@ Pin
 GRS_N;1
 
 Inst
-N28_9/gateop_perm;gopLUT5
+N26_9/gateop_perm;gopLUT5
 Pin
 Z;2
 L0;1
@@ -27,7 +27,7 @@ L3;1
 L4;1
 
 Inst
-N28_13/gateop_perm;gopLUT5
+N26_13/gateop_perm;gopLUT5
 Pin
 Z;2
 L0;1
@@ -37,7 +37,7 @@ L3;1
 L4;1
 
 Inst
-N28_21/gateop_perm;gopLUT5
+N26_25/gateop_perm;gopLUT5
 Pin
 Z;2
 L0;1
@@ -47,7 +47,17 @@ L3;1
 L4;1
 
 Inst
-U_CNT/Q[2]/opit_0_L5Q_perm;gopL5Q
+N26_21/gateop_perm;gopLUT5
+Pin
+Z;2
+L0;1
+L1;1
+L2;1
+L3;1
+L4;1
+
+Inst
+cnt[0]/opit_0_L5Q_perm;gopL5Q
 Pin
 CEOUT;2
 Q;2
@@ -63,7 +73,7 @@ L4;1
 RS;1
 
 Inst
-N28_25/gateop_perm;gopLUT5
+N26_17/gateop_perm;gopLUT5
 Pin
 Z;2
 L0;1
@@ -71,22 +81,6 @@ L1;1
 L2;1
 L3;1
 L4;1
-
-Inst
-cp/opit_0_L5Q_perm;gopL5Q
-Pin
-CEOUT;2
-Q;2
-RSOUT;2
-Z;2
-CE;1
-CLK;1
-L0;1
-L1;1
-L2;1
-L3;1
-L4;1
-RS;1
 
 Inst
 U_CNT/Q[1]/opit_0_L5Q_perm;gopL5Q
@@ -105,7 +99,7 @@ L4;1
 RS;1
 
 Inst
-cnt[0]/opit_0_L5Q_perm;gopL5Q
+U_CNT/Q[2]/opit_0_L5Q_perm;gopL5Q
 Pin
 CEOUT;2
 Q;2
@@ -137,7 +131,7 @@ L4;1
 RS;1
 
 Inst
-U_CNT/Q[0]/opit_0_L5Q_perm;gopL5Q
+cp/opit_0_L5Q_perm;gopL5Q
 Pin
 CEOUT;2
 Q;2
@@ -178,14 +172,20 @@ CLKOUT;2
 CLK;1
 
 Inst
-N28_5/gateop_perm;gopLUT5
+U_CNT/Q[0]/opit_0_L5Q_perm;gopL5Q
 Pin
+CEOUT;2
+Q;2
+RSOUT;2
 Z;2
+CE;1
+CLK;1
 L0;1
 L1;1
 L2;1
 L3;1
 L4;1
+RS;1
 
 Inst
 cnt[2]/opit_0_A2Q21;gopA2Q2
@@ -512,7 +512,7 @@ I14;1
 RS;1
 
 Inst
-N28_17/gateop_perm;gopLUT5
+N26_5/gateop_perm;gopLUT5
 Pin
 Z;2
 L0;1
@@ -623,7 +623,7 @@ Pin
 Z;2
 
 Net
-N28;
+N26;
 _N0;
 _N14;
 _N16;
@@ -636,11 +636,11 @@ _N28;
 _N30;
 _N32;
 _N34;
-_N65;
-_N69;
-_N73;
-_N77;
-_N81;
+_N63;
+_N67;
+_N71;
+_N75;
+_N79;
 clk;
 clk_ibuf/ntD;
 cp;

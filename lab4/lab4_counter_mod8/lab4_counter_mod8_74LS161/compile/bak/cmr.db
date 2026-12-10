@@ -6,19 +6,15 @@
             <data>File Type</data>
         </column_headers>
         <row>
-            <data>C:/Users/Plutodls/Desktop/pds_work/lab4_counter_mod8_74LS161/rtl/counter_mod8.v</data>
+            <data>C:/Users/Plutodls/Desktop/pds_work/lab4/lab4_counter_mod8/lab4_counter_mod8_74LS161/rtl/counter_mod8.v</data>
             <data>Verilog</data>
         </row>
         <row>
-            <data>C:/Users/Plutodls/Desktop/pds_work/lab4_counter_mod8_74LS161/rtl/gate74LS00.v</data>
+            <data>C:/Users/Plutodls/Desktop/pds_work/lab4/lab4_counter_mod8/lab4_counter_mod8_74LS161/rtl/gate74LS00.v</data>
             <data>Verilog</data>
         </row>
         <row>
-            <data>C:/Users/Plutodls/Desktop/pds_work/lab4_counter_mod8_74LS161/rtl/gate74LS161.v</data>
-            <data>Verilog</data>
-        </row>
-        <row>
-            <data>C:/Users/Plutodls/Desktop/pds_work/lab4_counter_mod8_74LS161/rtl/gate74LS20.v</data>
+            <data>C:/Users/Plutodls/Desktop/pds_work/lab4/lab4_counter_mod8/lab4_counter_mod8_74LS161/rtl/gate74LS161.v</data>
             <data>Verilog</data>
         </row>
     </table>
@@ -33,9 +29,9 @@
             <data>RAM(GB)</data>
         </column_headers>
         <row>
-            <data>0h:0m:4s</data>
-            <data>0h:0m:4s</data>
-            <data>0h:0m:12s</data>
+            <data>0h:0m:5s</data>
+            <data>0h:0m:5s</data>
+            <data>0h:0m:13s</data>
             <data>191</data>
             <data>WINDOWS 10 x86_64</data>
             <data>Unknown</data>
@@ -48,61 +44,49 @@
             <data message="4">Enable Verilog2k features and keywords</data>
         </row>
         <row>
-            <data message="4">Verilog-0001: Analyzing file C:/Users/Plutodls/Desktop/pds_work/lab4_counter_mod8_74LS161/rtl/counter_mod8.v</data>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/Plutodls/Desktop/pds_work/lab4/lab4_counter_mod8/lab4_counter_mod8_74LS161/rtl/counter_mod8.v</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/Plutodls/Desktop/pds_work/lab4_counter_mod8_74LS161/rtl/counter_mod8.v(line number: 1)] Analyzing module counter_mod8 (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/Plutodls/Desktop/pds_work/lab4/lab4_counter_mod8/lab4_counter_mod8_74LS161/rtl/counter_mod8.v(line number: 6)] Analyzing module counter_mod8 (library work)</data>
         </row>
         <row>
-            <data message="4">Verilog-0001: Analyzing file C:/Users/Plutodls/Desktop/pds_work/lab4_counter_mod8_74LS161/rtl/gate74LS00.v</data>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/Plutodls/Desktop/pds_work/lab4/lab4_counter_mod8/lab4_counter_mod8_74LS161/rtl/gate74LS00.v</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/Plutodls/Desktop/pds_work/lab4_counter_mod8_74LS161/rtl/gate74LS00.v(line number: 1)] Analyzing module gate74LS00 (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/Plutodls/Desktop/pds_work/lab4/lab4_counter_mod8/lab4_counter_mod8_74LS161/rtl/gate74LS00.v(line number: 6)] Analyzing module gate74LS00 (library work)</data>
         </row>
         <row>
-            <data message="4">Verilog-0001: Analyzing file C:/Users/Plutodls/Desktop/pds_work/lab4_counter_mod8_74LS161/rtl/gate74LS161.v</data>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/Plutodls/Desktop/pds_work/lab4/lab4_counter_mod8/lab4_counter_mod8_74LS161/rtl/gate74LS161.v</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/Plutodls/Desktop/pds_work/lab4_counter_mod8_74LS161/rtl/gate74LS161.v(line number: 1)] Analyzing module gate74LS161 (library work)</data>
-        </row>
-        <row>
-            <data message="4">Verilog-0001: Analyzing file C:/Users/Plutodls/Desktop/pds_work/lab4_counter_mod8_74LS161/rtl/gate74LS20.v</data>
-        </row>
-        <row>
-            <data message="4">Verilog-0002: [C:/Users/Plutodls/Desktop/pds_work/lab4_counter_mod8_74LS161/rtl/gate74LS20.v(line number: 1)] Analyzing module gate74LS20 (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/Plutodls/Desktop/pds_work/lab4/lab4_counter_mod8/lab4_counter_mod8_74LS161/rtl/gate74LS161.v(line number: 6)] Analyzing module gate74LS161 (library work)</data>
         </row>
         <row>
             <data message="4">Module &quot;counter_mod8&quot; is set as top module.</data>
         </row>
         <row>
-            <data message="4">Verilog-0003: [C:/Users/Plutodls/Desktop/pds_work/lab4_counter_mod8_74LS161/rtl/counter_mod8.v(line number: 1)] Elaborating module counter_mod8</data>
+            <data message="4">Verilog-0003: [C:/Users/Plutodls/Desktop/pds_work/lab4/lab4_counter_mod8/lab4_counter_mod8_74LS161/rtl/counter_mod8.v(line number: 6)] Elaborating module counter_mod8</data>
         </row>
         <row>
-            <data message="5">Verilog-2010: [C:/Users/Plutodls/Desktop/pds_work/lab4_counter_mod8_74LS161/rtl/counter_mod8.v(line number: 8)] Ignore initial statements except memory $readmemh/$readmemb initialization statements</data>
+            <data message="5">Verilog-2010: [C:/Users/Plutodls/Desktop/pds_work/lab4/lab4_counter_mod8/lab4_counter_mod8_74LS161/rtl/counter_mod8.v(line number: 13)] Ignore initial statements except memory $readmemh/$readmemb initialization statements</data>
         </row>
         <row>
-            <data message="5">[C:/Users/Plutodls/Desktop/pds_work/lab4_counter_mod8_74LS161/rtl/counter_mod8.v(line number: 10)] Lvalue in procedural assign is not memory, ignore it.</data>
+            <data message="5">[C:/Users/Plutodls/Desktop/pds_work/lab4/lab4_counter_mod8/lab4_counter_mod8_74LS161/rtl/counter_mod8.v(line number: 15)] Lvalue in procedural assign is not memory, ignore it.</data>
         </row>
         <row>
-            <data message="5">[C:/Users/Plutodls/Desktop/pds_work/lab4_counter_mod8_74LS161/rtl/counter_mod8.v(line number: 11)] Lvalue in procedural assign is not memory, ignore it.</data>
+            <data message="5">[C:/Users/Plutodls/Desktop/pds_work/lab4/lab4_counter_mod8/lab4_counter_mod8_74LS161/rtl/counter_mod8.v(line number: 16)] Lvalue in procedural assign is not memory, ignore it.</data>
         </row>
         <row>
-            <data message="4">Verilog-0004: [C:/Users/Plutodls/Desktop/pds_work/lab4_counter_mod8_74LS161/rtl/counter_mod8.v(line number: 29)] Elaborating instance U_INV</data>
+            <data message="4">Verilog-0004: [C:/Users/Plutodls/Desktop/pds_work/lab4/lab4_counter_mod8/lab4_counter_mod8_74LS161/rtl/counter_mod8.v(line number: 38)] Elaborating instance U_G</data>
         </row>
         <row>
-            <data message="4">Verilog-0003: [C:/Users/Plutodls/Desktop/pds_work/lab4_counter_mod8_74LS161/rtl/gate74LS00.v(line number: 1)] Elaborating module gate74LS00</data>
+            <data message="4">Verilog-0003: [C:/Users/Plutodls/Desktop/pds_work/lab4/lab4_counter_mod8/lab4_counter_mod8_74LS161/rtl/gate74LS00.v(line number: 6)] Elaborating module gate74LS00</data>
         </row>
         <row>
-            <data message="4">Verilog-0004: [C:/Users/Plutodls/Desktop/pds_work/lab4_counter_mod8_74LS161/rtl/counter_mod8.v(line number: 36)] Elaborating instance U_NAND</data>
+            <data message="4">Verilog-0004: [C:/Users/Plutodls/Desktop/pds_work/lab4/lab4_counter_mod8/lab4_counter_mod8_74LS161/rtl/counter_mod8.v(line number: 45)] Elaborating instance U_CNT</data>
         </row>
         <row>
-            <data message="4">Verilog-0003: [C:/Users/Plutodls/Desktop/pds_work/lab4_counter_mod8_74LS161/rtl/gate74LS20.v(line number: 1)] Elaborating module gate74LS20</data>
-        </row>
-        <row>
-            <data message="4">Verilog-0004: [C:/Users/Plutodls/Desktop/pds_work/lab4_counter_mod8_74LS161/rtl/counter_mod8.v(line number: 41)] Elaborating instance U_CNT</data>
-        </row>
-        <row>
-            <data message="4">Verilog-0003: [C:/Users/Plutodls/Desktop/pds_work/lab4_counter_mod8_74LS161/rtl/gate74LS161.v(line number: 1)] Elaborating module gate74LS161</data>
+            <data message="4">Verilog-0003: [C:/Users/Plutodls/Desktop/pds_work/lab4/lab4_counter_mod8/lab4_counter_mod8_74LS161/rtl/gate74LS161.v(line number: 6)] Elaborating module gate74LS161</data>
         </row>
         <row>
             <data message="5">Loop was found during constant probe.</data>
@@ -151,7 +135,7 @@
                     <row>
                         <data>Include Path Order: 
  (Relative to Verilog File)</data>
-                        <data>C:/Users/Plutodls/Desktop/pds_work/lab4_counter_mod8_74LS161	</data>
+                        <data>C:/Users/Plutodls/Desktop/pds_work/lab4/lab4_counter_mod8/lab4_counter_mod8_74LS161	</data>
                     </row>
                     <row>
                         <data>Parameters/Generics</data>

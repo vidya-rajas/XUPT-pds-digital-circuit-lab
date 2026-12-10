@@ -1204,8 +1204,8 @@ graph LR
 | `load_n` | 74LS00 U_G.Y4 | 74LS161 U_CNT.Load |  |
 | `q0` | 74LS161 U_CNT.QA | — | **顶层输出** |
 | `q1` | 74LS161 U_CNT.QB | — | **顶层输出** |
-| `q2` | 74LS161 U_CNT.QC | 74LS00 U_G.B2 | **顶层输出** |
-| `q3` | 74LS161 U_CNT.QD | 74LS00 U_G.A2 | **顶层输出** |
+| `q2` | 74LS161 U_CNT.QC | 74LS00 U_G.A2 | **顶层输出** |
+| `q3` | 74LS161 U_CNT.QD | 74LS00 U_G.B2 | **顶层输出** |
 | `rst` | — | 74LS00 U_G.A1、74LS00 U_G.B1 | **顶层输入** |
 | `rst_n` | 74LS00 U_G.Y1 | 74LS00 U_G.A3 |  |
 
@@ -1229,14 +1229,14 @@ graph LR
 graph LR
     CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
     DIV -->|cp| CNT["74LS161"]
+    SET["直流电平：D C B A = 0101"] --> CNT
     RST(["rst"]) --> G1["与非 74LS00·1"]
     G1 -->|rst_n| G3["与非 74LS00·3"]
-    CNT -->|q3| G2["与非 74LS00·2"]
-    CNT -->|q2| G2
+    CNT -->|q2| G2["与非 74LS00·2"]
+    CNT -->|q3| G2
     G2 -->|detn| G3
     G3 -->|and_n| G4["与非 74LS00·4"]
     G4 -->|load_n| CNT
-    SET["直流电平：D C B A = 0101"] --> CNT
     CNT -->|q3 q2 q1 q0| LED(["LED5~LED8"])
 ```
 
@@ -1258,25 +1258,23 @@ graph LR
 
 **功能**：（见工程 README）
 
-**芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
+**芯片**：74LS04 × 1、74LS161 × 1、74LS20 × 1
 
 **端口**：输入 `clk` `rst`；输出 `q3` `q2` `q1` `q0`
 
 ## 芯片引脚图
 
-### 74LS00 —— 四 2 输入与非门（14 脚）
+### 74LS04 —— 六反相器（14 脚）
 
-![74LS00 引脚图](docs/chips/74LS00.png)
+![74LS04 引脚图](docs/chips/74LS04.png)
 
-| 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
-|:--:|---|---|:--:|---|---|
-| 1 | 1A | 入 | 14 | VCC | 电源 |
-| 2 | 1B | 入 | 13 | 4B | 入 |
-| 3 | 1Y | 出 | 12 | 4A | 入 |
-| 4 | 2A | 入 | 11 | 4Y | 出 |
-| 5 | 2B | 入 | 10 | 3B | 入 |
-| 6 | 2Y | 出 | 9 | 3A | 入 |
-| 7 | GND | 地 | 8 | 3Y | 出 |
+| 脚号 | 名称 | 脚号 | 名称 | 脚号 | 名称 |
+|:--:|---|:--:|---|:--:|---|
+| 1 | 1A（入） | 3 | 2A | 5 | 3A |
+| 2 | 1Y（出） | 4 | 2Y | 6 | 3Y |
+| 7 | GND | 14 | VCC | | |
+| 9 | 4A | 11 | 5A | 13 | 6A |
+| 8 | 4Y | 10 | 5Y | 12 | 6Y |
 
 ### 74LS161 —— 4 位同步计数器（16 脚）
 
@@ -1321,19 +1319,18 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 | 网络 | 驱动（输出脚） | 负载（输入脚） | 类型 |
 |---|---|---|---|
-| `and_n` | 74LS20 U_NAND.Y2 | 74LS00 U_INV1.A3、74LS00 U_INV1.B3 |  |
+| `` | 74LS04 U_INV.Y3＋74LS04 U_INV.Y4＋74LS04 U_INV.Y5＋74LS04 U_INV.Y6 | — |  |
 | `co` | 74LS161 U_CNT.CO | — |  |
 | `cp` | — | 74LS161 U_CNT.CLK |  |
-| `det` | 74LS20 U_NAND.Y1 | 74LS20 U_NAND.B2 |  |
-| `load_n` | 74LS00 U_INV1.Y3 | 74LS161 U_CNT.Load |  |
-| `nq0` | 74LS00 U_INV1.Y1 | 74LS20 U_NAND.A1 |  |
-| `q0` | 74LS161 U_CNT.QA | 74LS00 U_INV1.A1、74LS00 U_INV1.B1 | **顶层输出** |
-| `q1` | 74LS161 U_CNT.QB | 74LS20 U_NAND.B1 | **顶层输出** |
-| `q2` | 74LS161 U_CNT.QC | 74LS20 U_NAND.C1 | **顶层输出** |
-| `q3` | 74LS161 U_CNT.QD | 74LS20 U_NAND.D1 | **顶层输出** |
-| `rst` | — | 74LS00 U_INV1.A2、74LS00 U_INV1.B2 | **顶层输入** |
-| `rst_n` | 74LS00 U_INV1.Y2 | 74LS20 U_NAND.A2 |  |
-| `y4u0` | 74LS00 U_INV1.Y4 | — |  |
+| `detn` | 74LS20 U_DET.Y1 | 74LS20 U_DET.B2 |  |
+| `load_n` | 74LS04 U_INV.Y2 | 74LS161 U_CNT.Load |  |
+| `nrst` | 74LS04 U_INV.Y1 | 74LS20 U_DET.A2 |  |
+| `q0` | 74LS161 U_CNT.QA | 74LS20 U_DET.A1 | **顶层输出** |
+| `q1` | 74LS161 U_CNT.QB | 74LS20 U_DET.B1 | **顶层输出** |
+| `q2` | 74LS161 U_CNT.QC | 74LS20 U_DET.C1 | **顶层输出** |
+| `q3` | 74LS161 U_CNT.QD | — | **顶层输出** |
+| `rst` | — | 74LS04 U_INV.A1 | **顶层输入** |
+| `u` | 74LS20 U_DET.Y2 | 74LS04 U_INV.A2 |  |
 
 ## 真值表 / 状态表
 
@@ -1345,22 +1342,17 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 graph LR
     CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
     DIV -->|cp| CNT["74LS161"]
-    RST(["rst"]) --> I3["反相 74LS00·3"]
-    I3 -->|rst_n| N2["与非 74LS20·2"]
     SET["直流电平：D C B A = 0000"] --> CNT
-    CNT -->|q3| N1["与非 74LS20·1（检测 0111）"]
-    CNT -->|q2| N1
-    CNT -->|q1| I1["反相 74LS00·1"]
-    CNT -->|q0| I2["反相 74LS00·2"]
-    I1 -->|nq1| N1
-    I2 -->|nq0| N1
-    N1 -->|det| N2
-    N2 -->|and_n| I4["反相 74LS00·4"]
-    I4 -->|load_n| CNT
-    CNT -->|q3| O3(["q3"])
-    CNT -->|q2| O2(["q2"])
-    CNT -->|q1| O1(["q1"])
-    CNT -->|q0| O0(["q0"])
+    RST(["rst"]) --> I1["反相 74LS04·1"]
+    I1 -->|nrst| D1["与非 74LS20·1"]
+    CNT -->|q0| D1
+    CNT -->|q1| D1
+    CNT -->|q2| D1
+    D1 -->|detn| D2["与非 74LS20·2"]
+    I1 -->|nrst| D2
+    D2 -->|u| I2["反相 74LS04·2"]
+    I2 -->|load_n| CNT
+    CNT -->|q3 q2 q1 q0| LED(["LED5~LED8"])
 ```
 
 ## 引脚表
@@ -1381,25 +1373,23 @@ graph LR
 
 **功能**：（见工程 README）
 
-**芯片**：74LS00 × 2、74LS161 × 1、74LS20 × 1
+**芯片**：74LS04 × 1、74LS161 × 1、74LS20 × 1
 
 **端口**：输入 `clk` `rst`；输出 `q3` `q2` `q1` `q0`
 
 ## 芯片引脚图
 
-### 74LS00 —— 四 2 输入与非门（14 脚）
+### 74LS04 —— 六反相器（14 脚）
 
-![74LS00 引脚图](docs/chips/74LS00.png)
+![74LS04 引脚图](docs/chips/74LS04.png)
 
-| 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
-|:--:|---|---|:--:|---|---|
-| 1 | 1A | 入 | 14 | VCC | 电源 |
-| 2 | 1B | 入 | 13 | 4B | 入 |
-| 3 | 1Y | 出 | 12 | 4A | 入 |
-| 4 | 2A | 入 | 11 | 4Y | 出 |
-| 5 | 2B | 入 | 10 | 3B | 入 |
-| 6 | 2Y | 出 | 9 | 3A | 入 |
-| 7 | GND | 地 | 8 | 3Y | 出 |
+| 脚号 | 名称 | 脚号 | 名称 | 脚号 | 名称 |
+|:--:|---|:--:|---|:--:|---|
+| 1 | 1A（入） | 3 | 2A | 5 | 3A |
+| 2 | 1Y（出） | 4 | 2Y | 6 | 3Y |
+| 7 | GND | 14 | VCC | | |
+| 9 | 4A | 11 | 5A | 13 | 6A |
+| 8 | 4Y | 10 | 5Y | 12 | 6Y |
 
 ### 74LS161 —— 4 位同步计数器（16 脚）
 
@@ -1444,23 +1434,19 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 | 网络 | 驱动（输出脚） | 负载（输入脚） | 类型 |
 |---|---|---|---|
-| `and_n` | 74LS20 U_NAND.Y2 | 74LS00 U_INV2.A1、74LS00 U_INV2.B1 |  |
+| `` | 74LS04 U_INV.Y4＋74LS04 U_INV.Y5＋74LS04 U_INV.Y6 | — |  |
 | `co` | 74LS161 U_CNT.CO | — |  |
 | `cp` | — | 74LS161 U_CNT.CLK |  |
-| `det` | 74LS20 U_NAND.Y1 | 74LS20 U_NAND.B2 |  |
-| `load_n` | 74LS00 U_INV2.Y1 | 74LS161 U_CNT.Load |  |
-| `nq1` | 74LS00 U_INV1.Y1 | 74LS20 U_NAND.B1 |  |
-| `nq2` | 74LS00 U_INV1.Y2 | 74LS20 U_NAND.C1 |  |
-| `nq3` | 74LS00 U_INV1.Y3 | 74LS20 U_NAND.D1 |  |
-| `q0` | 74LS161 U_CNT.QA | 74LS20 U_NAND.A1 | **顶层输出** |
-| `q1` | 74LS161 U_CNT.QB | 74LS00 U_INV1.A1、74LS00 U_INV1.B1 | **顶层输出** |
-| `q2` | 74LS161 U_CNT.QC | 74LS00 U_INV1.A2、74LS00 U_INV1.B2 | **顶层输出** |
-| `q3` | 74LS161 U_CNT.QD | 74LS00 U_INV1.A3、74LS00 U_INV1.B3 | **顶层输出** |
-| `rst` | — | 74LS00 U_INV1.A4、74LS00 U_INV1.B4 | **顶层输入** |
-| `rst_n` | 74LS00 U_INV1.Y4 | 74LS20 U_NAND.A2 |  |
-| `y2u1` | 74LS00 U_INV2.Y2 | — |  |
-| `y3u1` | 74LS00 U_INV2.Y3 | — |  |
-| `y4u1` | 74LS00 U_INV2.Y4 | — |  |
+| `detn` | 74LS20 U_DET.Y1 | 74LS20 U_DET.B2 |  |
+| `load_n` | 74LS04 U_INV.Y3 | 74LS161 U_CNT.Load |  |
+| `nq0` | 74LS04 U_INV.Y2 | 74LS20 U_DET.A1 |  |
+| `nrst` | 74LS04 U_INV.Y1 | 74LS20 U_DET.A2 |  |
+| `q0` | 74LS161 U_CNT.QA | 74LS04 U_INV.A2 | **顶层输出** |
+| `q1` | 74LS161 U_CNT.QB | — | **顶层输出** |
+| `q2` | 74LS161 U_CNT.QC | — | **顶层输出** |
+| `q3` | 74LS161 U_CNT.QD | 74LS20 U_DET.B1 | **顶层输出** |
+| `rst` | — | 74LS04 U_INV.A1 | **顶层输入** |
+| `u` | 74LS20 U_DET.Y2 | 74LS04 U_INV.A3 |  |
 
 ## 真值表 / 状态表
 
@@ -1472,22 +1458,17 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 graph LR
     CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
     DIV -->|cp| CNT["74LS161"]
-    RST(["rst"]) --> I3["反相 74LS00·3"]
-    I3 -->|rst_n| N2["与非 74LS20·2"]
     SET["直流电平：D C B A = 0001"] --> CNT
-    CNT -->|q3| N1["与非 74LS20·1（检测 1000）"]
-    CNT -->|q2| N1
-    CNT -->|q1| I1["反相 74LS00·1"]
-    CNT -->|q0| I2["反相 74LS00·2"]
-    I1 -->|nq1| N1
-    I2 -->|nq0| N1
-    N1 -->|det| N2
-    N2 -->|and_n| I4["反相 74LS00·4"]
-    I4 -->|load_n| CNT
-    CNT -->|q3| O3(["q3"])
-    CNT -->|q2| O2(["q2"])
-    CNT -->|q1| O1(["q1"])
-    CNT -->|q0| O0(["q0"])
+    RST(["rst"]) --> I1["反相 74LS04·1"]
+    I1 -->|nrst| D1["与非 74LS20·1"]
+    CNT -->|q0| I2["反相 74LS04·2"]
+    I2 -->|nq0| D1
+    CNT -->|q3| D1
+    D1 -->|detn| D2["与非 74LS20·2"]
+    I1 -->|nrst| D2
+    D2 -->|u| I3["反相 74LS04·3"]
+    I3 -->|load_n| CNT
+    CNT -->|q3 q2 q1 q0| LED(["LED5~LED8"])
 ```
 
 ## 引脚表
@@ -1508,25 +1489,23 @@ graph LR
 
 **功能**：（见工程 README）
 
-**芯片**：74LS00 × 2、74LS161 × 1、74LS20 × 1
+**芯片**：74LS04 × 1、74LS161 × 1、74LS20 × 1
 
 **端口**：输入 `clk` `rst`；输出 `q3` `q2` `q1` `q0`
 
 ## 芯片引脚图
 
-### 74LS00 —— 四 2 输入与非门（14 脚）
+### 74LS04 —— 六反相器（14 脚）
 
-![74LS00 引脚图](docs/chips/74LS00.png)
+![74LS04 引脚图](docs/chips/74LS04.png)
 
-| 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
-|:--:|---|---|:--:|---|---|
-| 1 | 1A | 入 | 14 | VCC | 电源 |
-| 2 | 1B | 入 | 13 | 4B | 入 |
-| 3 | 1Y | 出 | 12 | 4A | 入 |
-| 4 | 2A | 入 | 11 | 4Y | 出 |
-| 5 | 2B | 入 | 10 | 3B | 入 |
-| 6 | 2Y | 出 | 9 | 3A | 入 |
-| 7 | GND | 地 | 8 | 3Y | 出 |
+| 脚号 | 名称 | 脚号 | 名称 | 脚号 | 名称 |
+|:--:|---|:--:|---|:--:|---|
+| 1 | 1A（入） | 3 | 2A | 5 | 3A |
+| 2 | 1Y（出） | 4 | 2Y | 6 | 3Y |
+| 7 | GND | 14 | VCC | | |
+| 9 | 4A | 11 | 5A | 13 | 6A |
+| 8 | 4Y | 10 | 5Y | 12 | 6Y |
 
 ### 74LS161 —— 4 位同步计数器（16 脚）
 
@@ -1571,23 +1550,19 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 | 网络 | 驱动（输出脚） | 负载（输入脚） | 类型 |
 |---|---|---|---|
-| `and_n` | 74LS20 U_NAND.Y2 | 74LS00 U_INV2.A1、74LS00 U_INV2.B1 |  |
+| `` | 74LS04 U_INV.Y4＋74LS04 U_INV.Y5＋74LS04 U_INV.Y6 | — |  |
 | `co` | 74LS161 U_CNT.CO | — |  |
 | `cp` | — | 74LS161 U_CNT.CLK |  |
-| `det` | 74LS20 U_NAND.Y1 | 74LS20 U_NAND.B2 |  |
-| `load_n` | 74LS00 U_INV2.Y1 | 74LS161 U_CNT.Load |  |
-| `nq0` | 74LS00 U_INV1.Y1 | 74LS20 U_NAND.A1 |  |
-| `nq1` | 74LS00 U_INV1.Y2 | 74LS20 U_NAND.B1 |  |
-| `nq2` | 74LS00 U_INV1.Y3 | 74LS20 U_NAND.C1 |  |
-| `q0` | 74LS161 U_CNT.QA | 74LS00 U_INV1.A1、74LS00 U_INV1.B1 | **顶层输出** |
-| `q1` | 74LS161 U_CNT.QB | 74LS00 U_INV1.A2、74LS00 U_INV1.B2 | **顶层输出** |
-| `q2` | 74LS161 U_CNT.QC | 74LS00 U_INV1.A3、74LS00 U_INV1.B3 | **顶层输出** |
-| `q3` | 74LS161 U_CNT.QD | 74LS20 U_NAND.D1 | **顶层输出** |
-| `rst` | — | 74LS00 U_INV1.A4、74LS00 U_INV1.B4 | **顶层输入** |
-| `rst_n` | 74LS00 U_INV1.Y4 | 74LS20 U_NAND.A2 |  |
-| `y2u1` | 74LS00 U_INV2.Y2 | — |  |
-| `y3u1` | 74LS00 U_INV2.Y3 | — |  |
-| `y4u1` | 74LS00 U_INV2.Y4 | — |  |
+| `detn` | 74LS20 U_DET.Y1 | 74LS20 U_DET.B2 |  |
+| `load_n` | 74LS04 U_INV.Y3 | 74LS161 U_CNT.Load |  |
+| `nq3` | 74LS04 U_INV.Y2 | 74LS20 U_DET.B1 |  |
+| `nrst` | 74LS04 U_INV.Y1 | 74LS20 U_DET.A2 |  |
+| `q0` | 74LS161 U_CNT.QA | 74LS20 U_DET.A1 | **顶层输出** |
+| `q1` | 74LS161 U_CNT.QB | — | **顶层输出** |
+| `q2` | 74LS161 U_CNT.QC | — | **顶层输出** |
+| `q3` | 74LS161 U_CNT.QD | 74LS04 U_INV.A2 | **顶层输出** |
+| `rst` | — | 74LS04 U_INV.A1 | **顶层输入** |
+| `u` | 74LS20 U_DET.Y2 | 74LS04 U_INV.A3 |  |
 
 ## 真值表 / 状态表
 
@@ -1599,22 +1574,17 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 graph LR
     CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
     DIV -->|cp| CNT["74LS161"]
-    RST(["rst"]) --> I3["反相 74LS00·3"]
-    I3 -->|rst_n| N2["与非 74LS20·2"]
     SET["直流电平：D C B A = 1010"] --> CNT
-    CNT -->|q3| N1["与非 74LS20·1（检测 0001）"]
-    CNT -->|q2| N1
-    CNT -->|q1| I1["反相 74LS00·1"]
-    CNT -->|q0| I2["反相 74LS00·2"]
-    I1 -->|nq1| N1
-    I2 -->|nq0| N1
-    N1 -->|det| N2
-    N2 -->|and_n| I4["反相 74LS00·4"]
-    I4 -->|load_n| CNT
-    CNT -->|q3| O3(["q3"])
-    CNT -->|q2| O2(["q2"])
-    CNT -->|q1| O1(["q1"])
-    CNT -->|q0| O0(["q0"])
+    RST(["rst"]) --> I1["反相 74LS04·1"]
+    I1 -->|nrst| D1["与非 74LS20·1"]
+    CNT -->|q3| I2["反相 74LS04·2"]
+    I2 -->|nq3| D1
+    CNT -->|q0| D1
+    D1 -->|detn| D2["与非 74LS20·2"]
+    I1 -->|nrst| D2
+    D2 -->|u| I3["反相 74LS04·3"]
+    I3 -->|load_n| CNT
+    CNT -->|q3 q2 q1 q0| LED(["LED5~LED8"])
 ```
 
 ## 引脚表
@@ -1635,25 +1605,23 @@ graph LR
 
 **功能**：（见工程 README）
 
-**芯片**：74LS00 × 2、74LS161 × 1、74LS20 × 1
+**芯片**：74LS04 × 1、74LS161 × 1、74LS20 × 1
 
 **端口**：输入 `clk` `rst`；输出 `q3` `q2` `q1` `q0`
 
 ## 芯片引脚图
 
-### 74LS00 —— 四 2 输入与非门（14 脚）
+### 74LS04 —— 六反相器（14 脚）
 
-![74LS00 引脚图](docs/chips/74LS00.png)
+![74LS04 引脚图](docs/chips/74LS04.png)
 
-| 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
-|:--:|---|---|:--:|---|---|
-| 1 | 1A | 入 | 14 | VCC | 电源 |
-| 2 | 1B | 入 | 13 | 4B | 入 |
-| 3 | 1Y | 出 | 12 | 4A | 入 |
-| 4 | 2A | 入 | 11 | 4Y | 出 |
-| 5 | 2B | 入 | 10 | 3B | 入 |
-| 6 | 2Y | 出 | 9 | 3A | 入 |
-| 7 | GND | 地 | 8 | 3Y | 出 |
+| 脚号 | 名称 | 脚号 | 名称 | 脚号 | 名称 |
+|:--:|---|:--:|---|:--:|---|
+| 1 | 1A（入） | 3 | 2A | 5 | 3A |
+| 2 | 1Y（出） | 4 | 2Y | 6 | 3Y |
+| 7 | GND | 14 | VCC | | |
+| 9 | 4A | 11 | 5A | 13 | 6A |
+| 8 | 4Y | 10 | 5Y | 12 | 6Y |
 
 ### 74LS161 —— 4 位同步计数器（16 脚）
 
@@ -1698,23 +1666,19 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 | 网络 | 驱动（输出脚） | 负载（输入脚） | 类型 |
 |---|---|---|---|
-| `and_n` | 74LS20 U_NAND.Y2 | 74LS00 U_INV2.A1、74LS00 U_INV2.B1 |  |
+| `` | 74LS04 U_INV.Y4＋74LS04 U_INV.Y5＋74LS04 U_INV.Y6 | — |  |
 | `co` | 74LS161 U_CNT.CO | — |  |
 | `cp` | — | 74LS161 U_CNT.CLK |  |
-| `det` | 74LS20 U_NAND.Y1 | 74LS20 U_NAND.B2 |  |
-| `load_n` | 74LS00 U_INV2.Y1 | 74LS161 U_CNT.Load |  |
-| `nq0` | 74LS00 U_INV1.Y1 | 74LS20 U_NAND.A1 |  |
-| `nq1` | 74LS00 U_INV1.Y2 | 74LS20 U_NAND.B1 |  |
-| `nq3` | 74LS00 U_INV1.Y3 | 74LS20 U_NAND.D1 |  |
-| `q0` | 74LS161 U_CNT.QA | 74LS00 U_INV1.A1、74LS00 U_INV1.B1 | **顶层输出** |
-| `q1` | 74LS161 U_CNT.QB | 74LS00 U_INV1.A2、74LS00 U_INV1.B2 | **顶层输出** |
-| `q2` | 74LS161 U_CNT.QC | 74LS20 U_NAND.C1 | **顶层输出** |
-| `q3` | 74LS161 U_CNT.QD | 74LS00 U_INV1.A3、74LS00 U_INV1.B3 | **顶层输出** |
-| `rst` | — | 74LS00 U_INV1.A4、74LS00 U_INV1.B4 | **顶层输入** |
-| `rst_n` | 74LS00 U_INV1.Y4 | 74LS20 U_NAND.A2 |  |
-| `y2u1` | 74LS00 U_INV2.Y2 | — |  |
-| `y3u1` | 74LS00 U_INV2.Y3 | — |  |
-| `y4u1` | 74LS00 U_INV2.Y4 | — |  |
+| `detn` | 74LS20 U_DET.Y1 | 74LS20 U_DET.B2 |  |
+| `load_n` | 74LS04 U_INV.Y3 | 74LS161 U_CNT.Load |  |
+| `nq3` | 74LS04 U_INV.Y2 | 74LS20 U_DET.B1 |  |
+| `nrst` | 74LS04 U_INV.Y1 | 74LS20 U_DET.A2 |  |
+| `q0` | 74LS161 U_CNT.QA | — | **顶层输出** |
+| `q1` | 74LS161 U_CNT.QB | 74LS20 U_DET.A1 | **顶层输出** |
+| `q2` | 74LS161 U_CNT.QC | — | **顶层输出** |
+| `q3` | 74LS161 U_CNT.QD | 74LS04 U_INV.A2 | **顶层输出** |
+| `rst` | — | 74LS04 U_INV.A1 | **顶层输入** |
+| `u` | 74LS20 U_DET.Y2 | 74LS04 U_INV.A3 |  |
 
 ## 真值表 / 状态表
 
@@ -1726,22 +1690,17 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 graph LR
     CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
     DIV -->|cp| CNT["74LS161"]
-    RST(["rst"]) --> I3["反相 74LS00·3"]
-    I3 -->|rst_n| N2["与非 74LS20·2"]
     SET["直流电平：D C B A = 1011"] --> CNT
-    CNT -->|q3| N1["与非 74LS20·1（检测 0010）"]
-    CNT -->|q2| N1
-    CNT -->|q1| I1["反相 74LS00·1"]
-    CNT -->|q0| I2["反相 74LS00·2"]
-    I1 -->|nq1| N1
-    I2 -->|nq0| N1
-    N1 -->|det| N2
-    N2 -->|and_n| I4["反相 74LS00·4"]
-    I4 -->|load_n| CNT
-    CNT -->|q3| O3(["q3"])
-    CNT -->|q2| O2(["q2"])
-    CNT -->|q1| O1(["q1"])
-    CNT -->|q0| O0(["q0"])
+    RST(["rst"]) --> I1["反相 74LS04·1"]
+    I1 -->|nrst| D1["与非 74LS20·1"]
+    CNT -->|q3| I2["反相 74LS04·2"]
+    I2 -->|nq3| D1
+    CNT -->|q1| D1
+    D1 -->|detn| D2["与非 74LS20·2"]
+    I1 -->|nrst| D2
+    D2 -->|u| I3["反相 74LS04·3"]
+    I3 -->|load_n| CNT
+    CNT -->|q3 q2 q1 q0| LED(["LED5~LED8"])
 ```
 
 ## 引脚表
@@ -1762,25 +1721,23 @@ graph LR
 
 **功能**：（见工程 README）
 
-**芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
+**芯片**：74LS04 × 1、74LS161 × 1、74LS20 × 1
 
 **端口**：输入 `clk` `rst`；输出 `q3` `q2` `q1` `q0`
 
 ## 芯片引脚图
 
-### 74LS00 —— 四 2 输入与非门（14 脚）
+### 74LS04 —— 六反相器（14 脚）
 
-![74LS00 引脚图](docs/chips/74LS00.png)
+![74LS04 引脚图](docs/chips/74LS04.png)
 
-| 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
-|:--:|---|---|:--:|---|---|
-| 1 | 1A | 入 | 14 | VCC | 电源 |
-| 2 | 1B | 入 | 13 | 4B | 入 |
-| 3 | 1Y | 出 | 12 | 4A | 入 |
-| 4 | 2A | 入 | 11 | 4Y | 出 |
-| 5 | 2B | 入 | 10 | 3B | 入 |
-| 6 | 2Y | 出 | 9 | 3A | 入 |
-| 7 | GND | 地 | 8 | 3Y | 出 |
+| 脚号 | 名称 | 脚号 | 名称 | 脚号 | 名称 |
+|:--:|---|:--:|---|:--:|---|
+| 1 | 1A（入） | 3 | 2A | 5 | 3A |
+| 2 | 1Y（出） | 4 | 2Y | 6 | 3Y |
+| 7 | GND | 14 | VCC | | |
+| 9 | 4A | 11 | 5A | 13 | 6A |
+| 8 | 4Y | 10 | 5Y | 12 | 6Y |
 
 ### 74LS161 —— 4 位同步计数器（16 脚）
 
@@ -1825,19 +1782,19 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 | 网络 | 驱动（输出脚） | 负载（输入脚） | 类型 |
 |---|---|---|---|
-| `and_n` | 74LS20 U_NAND.Y2 | 74LS00 U_INV1.A4、74LS00 U_INV1.B4 |  |
+| `` | 74LS04 U_INV.Y4＋74LS04 U_INV.Y5＋74LS04 U_INV.Y6 | — |  |
 | `co` | 74LS161 U_CNT.CO | — |  |
 | `cp` | — | 74LS161 U_CNT.CLK |  |
-| `det` | 74LS20 U_NAND.Y1 | 74LS20 U_NAND.B2 |  |
-| `load_n` | 74LS00 U_INV1.Y4 | 74LS161 U_CNT.Load |  |
-| `nq0` | 74LS00 U_INV1.Y1 | 74LS20 U_NAND.A1 |  |
-| `nq1` | 74LS00 U_INV1.Y2 | 74LS20 U_NAND.B1 |  |
-| `q0` | 74LS161 U_CNT.QA | 74LS00 U_INV1.A1、74LS00 U_INV1.B1 | **顶层输出** |
-| `q1` | 74LS161 U_CNT.QB | 74LS00 U_INV1.A2、74LS00 U_INV1.B2 | **顶层输出** |
-| `q2` | 74LS161 U_CNT.QC | 74LS20 U_NAND.C1 | **顶层输出** |
-| `q3` | 74LS161 U_CNT.QD | 74LS20 U_NAND.D1 | **顶层输出** |
-| `rst` | — | 74LS00 U_INV1.A3、74LS00 U_INV1.B3 | **顶层输入** |
-| `rst_n` | 74LS00 U_INV1.Y3 | 74LS20 U_NAND.A2 |  |
+| `detn` | 74LS20 U_DET.Y1 | 74LS20 U_DET.B2 |  |
+| `load_n` | 74LS04 U_INV.Y3 | 74LS161 U_CNT.Load |  |
+| `nq2` | 74LS04 U_INV.Y2 | 74LS20 U_DET.C1 |  |
+| `nrst` | 74LS04 U_INV.Y1 | 74LS20 U_DET.A2 |  |
+| `q0` | 74LS161 U_CNT.QA | 74LS20 U_DET.A1 | **顶层输出** |
+| `q1` | 74LS161 U_CNT.QB | 74LS20 U_DET.B1 | **顶层输出** |
+| `q2` | 74LS161 U_CNT.QC | 74LS04 U_INV.A2 | **顶层输出** |
+| `q3` | 74LS161 U_CNT.QD | — | **顶层输出** |
+| `rst` | — | 74LS04 U_INV.A1 | **顶层输入** |
+| `u` | 74LS20 U_DET.Y2 | 74LS04 U_INV.A3 |  |
 
 ## 真值表 / 状态表
 
@@ -1849,22 +1806,18 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 graph LR
     CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
     DIV -->|cp| CNT["74LS161"]
-    RST(["rst"]) --> I3["反相 74LS00·3"]
-    I3 -->|rst_n| N2["与非 74LS20·2"]
     SET["直流电平：D C B A = 1100"] --> CNT
-    CNT -->|q3| N1["与非 74LS20·1（检测 0011）"]
-    CNT -->|q2| N1
-    CNT -->|q1| I1["反相 74LS00·1"]
-    CNT -->|q0| I2["反相 74LS00·2"]
-    I1 -->|nq1| N1
-    I2 -->|nq0| N1
-    N1 -->|det| N2
-    N2 -->|and_n| I4["反相 74LS00·4"]
-    I4 -->|load_n| CNT
-    CNT -->|q3| O3(["q3"])
-    CNT -->|q2| O2(["q2"])
-    CNT -->|q1| O1(["q1"])
-    CNT -->|q0| O0(["q0"])
+    RST(["rst"]) --> I1["反相 74LS04·1"]
+    I1 -->|nrst| D1["与非 74LS20·1"]
+    CNT -->|q2| I2["反相 74LS04·2"]
+    I2 -->|nq2| D1
+    CNT -->|q0| D1
+    CNT -->|q1| D1
+    D1 -->|detn| D2["与非 74LS20·2"]
+    I1 -->|nrst| D2
+    D2 -->|u| I3["反相 74LS04·3"]
+    I3 -->|load_n| CNT
+    CNT -->|q3 q2 q1 q0| LED(["LED5~LED8"])
 ```
 
 ## 引脚表
@@ -1885,25 +1838,23 @@ graph LR
 
 **功能**：（见工程 README）
 
-**芯片**：74LS00 × 2、74LS161 × 1、74LS20 × 1
+**芯片**：74LS04 × 1、74LS161 × 1、74LS20 × 1
 
 **端口**：输入 `clk` `rst`；输出 `q3` `q2` `q1` `q0`
 
 ## 芯片引脚图
 
-### 74LS00 —— 四 2 输入与非门（14 脚）
+### 74LS04 —— 六反相器（14 脚）
 
-![74LS00 引脚图](docs/chips/74LS00.png)
+![74LS04 引脚图](docs/chips/74LS04.png)
 
-| 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
-|:--:|---|---|:--:|---|---|
-| 1 | 1A | 入 | 14 | VCC | 电源 |
-| 2 | 1B | 入 | 13 | 4B | 入 |
-| 3 | 1Y | 出 | 12 | 4A | 入 |
-| 4 | 2A | 入 | 11 | 4Y | 出 |
-| 5 | 2B | 入 | 10 | 3B | 入 |
-| 6 | 2Y | 出 | 9 | 3A | 入 |
-| 7 | GND | 地 | 8 | 3Y | 出 |
+| 脚号 | 名称 | 脚号 | 名称 | 脚号 | 名称 |
+|:--:|---|:--:|---|:--:|---|
+| 1 | 1A（入） | 3 | 2A | 5 | 3A |
+| 2 | 1Y（出） | 4 | 2Y | 6 | 3Y |
+| 7 | GND | 14 | VCC | | |
+| 9 | 4A | 11 | 5A | 13 | 6A |
+| 8 | 4Y | 10 | 5Y | 12 | 6Y |
 
 ### 74LS161 —— 4 位同步计数器（16 脚）
 
@@ -1948,23 +1899,19 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 | 网络 | 驱动（输出脚） | 负载（输入脚） | 类型 |
 |---|---|---|---|
-| `and_n` | 74LS20 U_NAND.Y2 | 74LS00 U_INV2.A1、74LS00 U_INV2.B1 |  |
+| `` | 74LS04 U_INV.Y4＋74LS04 U_INV.Y5＋74LS04 U_INV.Y6 | — |  |
 | `co` | 74LS161 U_CNT.CO | — |  |
 | `cp` | — | 74LS161 U_CNT.CLK |  |
-| `det` | 74LS20 U_NAND.Y1 | 74LS20 U_NAND.B2 |  |
-| `load_n` | 74LS00 U_INV2.Y1 | 74LS161 U_CNT.Load |  |
-| `nq0` | 74LS00 U_INV1.Y1 | 74LS20 U_NAND.A1 |  |
-| `nq2` | 74LS00 U_INV1.Y2 | 74LS20 U_NAND.C1 |  |
-| `nq3` | 74LS00 U_INV1.Y3 | 74LS20 U_NAND.D1 |  |
-| `q0` | 74LS161 U_CNT.QA | 74LS00 U_INV1.A1、74LS00 U_INV1.B1 | **顶层输出** |
-| `q1` | 74LS161 U_CNT.QB | 74LS20 U_NAND.B1 | **顶层输出** |
-| `q2` | 74LS161 U_CNT.QC | 74LS00 U_INV1.A2、74LS00 U_INV1.B2 | **顶层输出** |
-| `q3` | 74LS161 U_CNT.QD | 74LS00 U_INV1.A3、74LS00 U_INV1.B3 | **顶层输出** |
-| `rst` | — | 74LS00 U_INV1.A4、74LS00 U_INV1.B4 | **顶层输入** |
-| `rst_n` | 74LS00 U_INV1.Y4 | 74LS20 U_NAND.A2 |  |
-| `y2u1` | 74LS00 U_INV2.Y2 | — |  |
-| `y3u1` | 74LS00 U_INV2.Y3 | — |  |
-| `y4u1` | 74LS00 U_INV2.Y4 | — |  |
+| `detn` | 74LS20 U_DET.Y1 | 74LS20 U_DET.B2 |  |
+| `load_n` | 74LS04 U_INV.Y3 | 74LS161 U_CNT.Load |  |
+| `nq3` | 74LS04 U_INV.Y2 | 74LS20 U_DET.B1 |  |
+| `nrst` | 74LS04 U_INV.Y1 | 74LS20 U_DET.A2 |  |
+| `q0` | 74LS161 U_CNT.QA | — | **顶层输出** |
+| `q1` | 74LS161 U_CNT.QB | — | **顶层输出** |
+| `q2` | 74LS161 U_CNT.QC | 74LS20 U_DET.A1 | **顶层输出** |
+| `q3` | 74LS161 U_CNT.QD | 74LS04 U_INV.A2 | **顶层输出** |
+| `rst` | — | 74LS04 U_INV.A1 | **顶层输入** |
+| `u` | 74LS20 U_DET.Y2 | 74LS04 U_INV.A3 |  |
 
 ## 真值表 / 状态表
 
@@ -1976,22 +1923,17 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 graph LR
     CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
     DIV -->|cp| CNT["74LS161"]
-    RST(["rst"]) --> I3["反相 74LS00·3"]
-    I3 -->|rst_n| N2["与非 74LS20·2"]
     SET["直流电平：D C B A = 1101"] --> CNT
-    CNT -->|q3| N1["与非 74LS20·1（检测 0100）"]
-    CNT -->|q2| N1
-    CNT -->|q1| I1["反相 74LS00·1"]
-    CNT -->|q0| I2["反相 74LS00·2"]
-    I1 -->|nq1| N1
-    I2 -->|nq0| N1
-    N1 -->|det| N2
-    N2 -->|and_n| I4["反相 74LS00·4"]
-    I4 -->|load_n| CNT
-    CNT -->|q3| O3(["q3"])
-    CNT -->|q2| O2(["q2"])
-    CNT -->|q1| O1(["q1"])
-    CNT -->|q0| O0(["q0"])
+    RST(["rst"]) --> I1["反相 74LS04·1"]
+    I1 -->|nrst| D1["与非 74LS20·1"]
+    CNT -->|q3| I2["反相 74LS04·2"]
+    I2 -->|nq3| D1
+    CNT -->|q2| D1
+    D1 -->|detn| D2["与非 74LS20·2"]
+    I1 -->|nrst| D2
+    D2 -->|u| I3["反相 74LS04·3"]
+    I3 -->|load_n| CNT
+    CNT -->|q3 q2 q1 q0| LED(["LED5~LED8"])
 ```
 
 ## 引脚表
@@ -2012,25 +1954,23 @@ graph LR
 
 **功能**：（见工程 README）
 
-**芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
+**芯片**：74LS04 × 1、74LS161 × 1、74LS20 × 1
 
 **端口**：输入 `clk` `rst`；输出 `q3` `q2` `q1` `q0`
 
 ## 芯片引脚图
 
-### 74LS00 —— 四 2 输入与非门（14 脚）
+### 74LS04 —— 六反相器（14 脚）
 
-![74LS00 引脚图](docs/chips/74LS00.png)
+![74LS04 引脚图](docs/chips/74LS04.png)
 
-| 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
-|:--:|---|---|:--:|---|---|
-| 1 | 1A | 入 | 14 | VCC | 电源 |
-| 2 | 1B | 入 | 13 | 4B | 入 |
-| 3 | 1Y | 出 | 12 | 4A | 入 |
-| 4 | 2A | 入 | 11 | 4Y | 出 |
-| 5 | 2B | 入 | 10 | 3B | 入 |
-| 6 | 2Y | 出 | 9 | 3A | 入 |
-| 7 | GND | 地 | 8 | 3Y | 出 |
+| 脚号 | 名称 | 脚号 | 名称 | 脚号 | 名称 |
+|:--:|---|:--:|---|:--:|---|
+| 1 | 1A（入） | 3 | 2A | 5 | 3A |
+| 2 | 1Y（出） | 4 | 2Y | 6 | 3Y |
+| 7 | GND | 14 | VCC | | |
+| 9 | 4A | 11 | 5A | 13 | 6A |
+| 8 | 4Y | 10 | 5Y | 12 | 6Y |
 
 ### 74LS161 —— 4 位同步计数器（16 脚）
 
@@ -2075,19 +2015,19 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 | 网络 | 驱动（输出脚） | 负载（输入脚） | 类型 |
 |---|---|---|---|
-| `and_n` | 74LS20 U_NAND.Y2 | 74LS00 U_INV1.A4、74LS00 U_INV1.B4 |  |
+| `` | 74LS04 U_INV.Y4＋74LS04 U_INV.Y5＋74LS04 U_INV.Y6 | — |  |
 | `co` | 74LS161 U_CNT.CO | — |  |
 | `cp` | — | 74LS161 U_CNT.CLK |  |
-| `det` | 74LS20 U_NAND.Y1 | 74LS20 U_NAND.B2 |  |
-| `load_n` | 74LS00 U_INV1.Y4 | 74LS161 U_CNT.Load |  |
-| `nq0` | 74LS00 U_INV1.Y1 | 74LS20 U_NAND.A1 |  |
-| `nq2` | 74LS00 U_INV1.Y2 | 74LS20 U_NAND.C1 |  |
-| `q0` | 74LS161 U_CNT.QA | 74LS00 U_INV1.A1、74LS00 U_INV1.B1 | **顶层输出** |
-| `q1` | 74LS161 U_CNT.QB | 74LS20 U_NAND.B1 | **顶层输出** |
-| `q2` | 74LS161 U_CNT.QC | 74LS00 U_INV1.A2、74LS00 U_INV1.B2 | **顶层输出** |
-| `q3` | 74LS161 U_CNT.QD | 74LS20 U_NAND.D1 | **顶层输出** |
-| `rst` | — | 74LS00 U_INV1.A3、74LS00 U_INV1.B3 | **顶层输入** |
-| `rst_n` | 74LS00 U_INV1.Y3 | 74LS20 U_NAND.A2 |  |
+| `detn` | 74LS20 U_DET.Y1 | 74LS20 U_DET.B2 |  |
+| `load_n` | 74LS04 U_INV.Y3 | 74LS161 U_CNT.Load |  |
+| `nq1` | 74LS04 U_INV.Y2 | 74LS20 U_DET.B1 |  |
+| `nrst` | 74LS04 U_INV.Y1 | 74LS20 U_DET.A2 |  |
+| `q0` | 74LS161 U_CNT.QA | 74LS20 U_DET.A1 | **顶层输出** |
+| `q1` | 74LS161 U_CNT.QB | 74LS04 U_INV.A2 | **顶层输出** |
+| `q2` | 74LS161 U_CNT.QC | 74LS20 U_DET.C1 | **顶层输出** |
+| `q3` | 74LS161 U_CNT.QD | — | **顶层输出** |
+| `rst` | — | 74LS04 U_INV.A1 | **顶层输入** |
+| `u` | 74LS20 U_DET.Y2 | 74LS04 U_INV.A3 |  |
 
 ## 真值表 / 状态表
 
@@ -2099,22 +2039,18 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 graph LR
     CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
     DIV -->|cp| CNT["74LS161"]
-    RST(["rst"]) --> I3["反相 74LS00·3"]
-    I3 -->|rst_n| N2["与非 74LS20·2"]
     SET["直流电平：D C B A = 1110"] --> CNT
-    CNT -->|q3| N1["与非 74LS20·1（检测 0101）"]
-    CNT -->|q2| N1
-    CNT -->|q1| I1["反相 74LS00·1"]
-    CNT -->|q0| I2["反相 74LS00·2"]
-    I1 -->|nq1| N1
-    I2 -->|nq0| N1
-    N1 -->|det| N2
-    N2 -->|and_n| I4["反相 74LS00·4"]
-    I4 -->|load_n| CNT
-    CNT -->|q3| O3(["q3"])
-    CNT -->|q2| O2(["q2"])
-    CNT -->|q1| O1(["q1"])
-    CNT -->|q0| O0(["q0"])
+    RST(["rst"]) --> I1["反相 74LS04·1"]
+    I1 -->|nrst| D1["与非 74LS20·1"]
+    CNT -->|q1| I2["反相 74LS04·2"]
+    I2 -->|nq1| D1
+    CNT -->|q0| D1
+    CNT -->|q2| D1
+    D1 -->|detn| D2["与非 74LS20·2"]
+    I1 -->|nrst| D2
+    D2 -->|u| I3["反相 74LS04·3"]
+    I3 -->|load_n| CNT
+    CNT -->|q3 q2 q1 q0| LED(["LED5~LED8"])
 ```
 
 ## 引脚表
@@ -2135,25 +2071,23 @@ graph LR
 
 **功能**：（见工程 README）
 
-**芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
+**芯片**：74LS04 × 1、74LS161 × 1、74LS20 × 1
 
 **端口**：输入 `clk` `rst`；输出 `q3` `q2` `q1` `q0`
 
 ## 芯片引脚图
 
-### 74LS00 —— 四 2 输入与非门（14 脚）
+### 74LS04 —— 六反相器（14 脚）
 
-![74LS00 引脚图](docs/chips/74LS00.png)
+![74LS04 引脚图](docs/chips/74LS04.png)
 
-| 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
-|:--:|---|---|:--:|---|---|
-| 1 | 1A | 入 | 14 | VCC | 电源 |
-| 2 | 1B | 入 | 13 | 4B | 入 |
-| 3 | 1Y | 出 | 12 | 4A | 入 |
-| 4 | 2A | 入 | 11 | 4Y | 出 |
-| 5 | 2B | 入 | 10 | 3B | 入 |
-| 6 | 2Y | 出 | 9 | 3A | 入 |
-| 7 | GND | 地 | 8 | 3Y | 出 |
+| 脚号 | 名称 | 脚号 | 名称 | 脚号 | 名称 |
+|:--:|---|:--:|---|:--:|---|
+| 1 | 1A（入） | 3 | 2A | 5 | 3A |
+| 2 | 1Y（出） | 4 | 2Y | 6 | 3Y |
+| 7 | GND | 14 | VCC | | |
+| 9 | 4A | 11 | 5A | 13 | 6A |
+| 8 | 4Y | 10 | 5Y | 12 | 6Y |
 
 ### 74LS161 —— 4 位同步计数器（16 脚）
 
@@ -2198,19 +2132,19 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 | 网络 | 驱动（输出脚） | 负载（输入脚） | 类型 |
 |---|---|---|---|
-| `and_n` | 74LS20 U_NAND.Y2 | 74LS00 U_INV1.A4、74LS00 U_INV1.B4 |  |
+| `` | 74LS04 U_INV.Y4＋74LS04 U_INV.Y5＋74LS04 U_INV.Y6 | — |  |
 | `co` | 74LS161 U_CNT.CO | — |  |
 | `cp` | — | 74LS161 U_CNT.CLK |  |
-| `det` | 74LS20 U_NAND.Y1 | 74LS20 U_NAND.B2 |  |
-| `load_n` | 74LS00 U_INV1.Y4 | 74LS161 U_CNT.Load |  |
-| `nq0` | 74LS00 U_INV1.Y1 | 74LS20 U_NAND.A1 |  |
-| `nq3` | 74LS00 U_INV1.Y2 | 74LS20 U_NAND.D1 |  |
-| `q0` | 74LS161 U_CNT.QA | 74LS00 U_INV1.A1、74LS00 U_INV1.B1 | **顶层输出** |
-| `q1` | 74LS161 U_CNT.QB | 74LS20 U_NAND.B1 | **顶层输出** |
-| `q2` | 74LS161 U_CNT.QC | 74LS20 U_NAND.C1 | **顶层输出** |
-| `q3` | 74LS161 U_CNT.QD | 74LS00 U_INV1.A2、74LS00 U_INV1.B2 | **顶层输出** |
-| `rst` | — | 74LS00 U_INV1.A3、74LS00 U_INV1.B3 | **顶层输入** |
-| `rst_n` | 74LS00 U_INV1.Y3 | 74LS20 U_NAND.A2 |  |
+| `detn` | 74LS20 U_DET.Y1 | 74LS20 U_DET.B2 |  |
+| `load_n` | 74LS04 U_INV.Y3 | 74LS161 U_CNT.Load |  |
+| `nq0` | 74LS04 U_INV.Y2 | 74LS20 U_DET.A1 |  |
+| `nrst` | 74LS04 U_INV.Y1 | 74LS20 U_DET.A2 |  |
+| `q0` | 74LS161 U_CNT.QA | 74LS04 U_INV.A2 | **顶层输出** |
+| `q1` | 74LS161 U_CNT.QB | 74LS20 U_DET.B1 | **顶层输出** |
+| `q2` | 74LS161 U_CNT.QC | 74LS20 U_DET.C1 | **顶层输出** |
+| `q3` | 74LS161 U_CNT.QD | — | **顶层输出** |
+| `rst` | — | 74LS04 U_INV.A1 | **顶层输入** |
+| `u` | 74LS20 U_DET.Y2 | 74LS04 U_INV.A3 |  |
 
 ## 真值表 / 状态表
 
@@ -2232,22 +2166,18 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 graph LR
     CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
     DIV -->|cp| CNT["74LS161"]
-    RST(["rst"]) --> I3["反相 74LS00·3"]
-    I3 -->|rst_n| N2["与非 74LS20·2"]
     SET["直流电平：D C B A = 1111"] --> CNT
-    CNT -->|q3| N1["与非 74LS20·1（检测 0110）"]
-    CNT -->|q2| N1
-    CNT -->|q1| I1["反相 74LS00·1"]
-    CNT -->|q0| I2["反相 74LS00·2"]
-    I1 -->|nq1| N1
-    I2 -->|nq0| N1
-    N1 -->|det| N2
-    N2 -->|and_n| I4["反相 74LS00·4"]
-    I4 -->|load_n| CNT
-    CNT -->|q3| O3(["q3"])
-    CNT -->|q2| O2(["q2"])
-    CNT -->|q1| O1(["q1"])
-    CNT -->|q0| O0(["q0"])
+    RST(["rst"]) --> I1["反相 74LS04·1"]
+    I1 -->|nrst| D1["与非 74LS20·1"]
+    CNT -->|q0| I2["反相 74LS04·2"]
+    I2 -->|nq0| D1
+    CNT -->|q1| D1
+    CNT -->|q2| D1
+    D1 -->|detn| D2["与非 74LS20·2"]
+    I1 -->|nrst| D2
+    D2 -->|u| I3["反相 74LS04·3"]
+    I3 -->|load_n| CNT
+    CNT -->|q3 q2 q1 q0| LED(["LED5~LED8"])
 ```
 
 ## 引脚表
@@ -2268,7 +2198,7 @@ graph LR
 
 **功能**：（见工程 README）
 
-**芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
+**芯片**：74LS00 × 1、74LS161 × 1
 
 **端口**：输入 `clk` `rst`；输出 `q3` `q2` `q1` `q0`
 
@@ -2305,22 +2235,6 @@ graph LR
 | 7 | ENP（计数使能） | 入 | 10 | ENT（计数使能） | 入 |
 | 8 | GND | 地 | 9 | LOAD（低有效置数） | 入 |
 
-### 74LS20 —— 双 4 输入与非门（14 脚）
-
-![74LS20 引脚图](docs/chips/74LS20.png)
-
-Y = ¬(A·B·C·D)，两个门互相独立。
-
-| 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
-|:--:|---|---|:--:|---|---|
-| 1 | 1A | 入 | 14 | VCC | 电源 |
-| 2 | 1B | 入 | 13 | 2D | 入 |
-| 3 | NC | — | 12 | 2C | 入 |
-| 4 | 1C | 入 | 11 | NC | — |
-| 5 | 1D | 入 | 10 | 2B | 入 |
-| 6 | 1Y | 出 | 9 | 2A | 入 |
-| 7 | GND | 地 | 8 | 2Y | 出 |
-
 ## 连线示意图
 
 ![lab4_counter_mod8_74LS161_start2 连线图](docs/wiring/lab4_counter_mod8_74LS161_start2.png)
@@ -2331,19 +2245,17 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 | 网络 | 驱动（输出脚） | 负载（输入脚） | 类型 |
 |---|---|---|---|
-| `and_n` | 74LS20 U_NAND.Y2 | 74LS00 U_INV1.A4、74LS00 U_INV1.B4 |  |
+| `and_n` | 74LS00 U_G.Y3 | 74LS00 U_G.A4、74LS00 U_G.B4 |  |
 | `co` | 74LS161 U_CNT.CO | — |  |
 | `cp` | — | 74LS161 U_CNT.CLK |  |
-| `det` | 74LS20 U_NAND.Y1 | 74LS20 U_NAND.B2 |  |
-| `load_n` | 74LS00 U_INV1.Y4 | 74LS161 U_CNT.Load |  |
-| `nq1` | 74LS00 U_INV1.Y1 | 74LS20 U_NAND.B1 |  |
-| `nq2` | 74LS00 U_INV1.Y2 | 74LS20 U_NAND.C1 |  |
-| `q0` | 74LS161 U_CNT.QA | 74LS20 U_NAND.A1 | **顶层输出** |
-| `q1` | 74LS161 U_CNT.QB | 74LS00 U_INV1.A1、74LS00 U_INV1.B1 | **顶层输出** |
-| `q2` | 74LS161 U_CNT.QC | 74LS00 U_INV1.A2、74LS00 U_INV1.B2 | **顶层输出** |
-| `q3` | 74LS161 U_CNT.QD | 74LS20 U_NAND.D1 | **顶层输出** |
-| `rst` | — | 74LS00 U_INV1.A3、74LS00 U_INV1.B3 | **顶层输入** |
-| `rst_n` | 74LS00 U_INV1.Y3 | 74LS20 U_NAND.A2 |  |
+| `detn` | 74LS00 U_G.Y2 | 74LS00 U_G.B3 |  |
+| `load_n` | 74LS00 U_G.Y4 | 74LS161 U_CNT.Load |  |
+| `q0` | 74LS161 U_CNT.QA | 74LS00 U_G.A2 | **顶层输出** |
+| `q1` | 74LS161 U_CNT.QB | — | **顶层输出** |
+| `q2` | 74LS161 U_CNT.QC | — | **顶层输出** |
+| `q3` | 74LS161 U_CNT.QD | 74LS00 U_G.B2 | **顶层输出** |
+| `rst` | — | 74LS00 U_G.A1、74LS00 U_G.B1 | **顶层输入** |
+| `rst_n` | 74LS00 U_G.Y1 | 74LS00 U_G.A3 |  |
 
 ## 真值表 / 状态表
 
@@ -2355,22 +2267,15 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 graph LR
     CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
     DIV -->|cp| CNT["74LS161"]
-    RST(["rst"]) --> I3["反相 74LS00·3"]
-    I3 -->|rst_n| N2["与非 74LS20·2"]
     SET["直流电平：D C B A = 0010"] --> CNT
-    CNT -->|q3| N1["与非 74LS20·1（检测 1001）"]
-    CNT -->|q2| N1
-    CNT -->|q1| I1["反相 74LS00·1"]
-    CNT -->|q0| I2["反相 74LS00·2"]
-    I1 -->|nq1| N1
-    I2 -->|nq0| N1
-    N1 -->|det| N2
-    N2 -->|and_n| I4["反相 74LS00·4"]
-    I4 -->|load_n| CNT
-    CNT -->|q3| O3(["q3"])
-    CNT -->|q2| O2(["q2"])
-    CNT -->|q1| O1(["q1"])
-    CNT -->|q0| O0(["q0"])
+    RST(["rst"]) --> G1["与非 74LS00·1"]
+    G1 -->|rst_n| G3["与非 74LS00·3"]
+    CNT -->|q0| G2["与非 74LS00·2"]
+    CNT -->|q3| G2
+    G2 -->|detn| G3
+    G3 -->|and_n| G4["与非 74LS00·4"]
+    G4 -->|load_n| CNT
+    CNT -->|q3 q2 q1 q0| LED(["LED5~LED8"])
 ```
 
 ## 引脚表
@@ -2391,7 +2296,7 @@ graph LR
 
 **功能**：（见工程 README）
 
-**芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
+**芯片**：74LS00 × 1、74LS161 × 1
 
 **端口**：输入 `clk` `rst`；输出 `q3` `q2` `q1` `q0`
 
@@ -2428,22 +2333,6 @@ graph LR
 | 7 | ENP（计数使能） | 入 | 10 | ENT（计数使能） | 入 |
 | 8 | GND | 地 | 9 | LOAD（低有效置数） | 入 |
 
-### 74LS20 —— 双 4 输入与非门（14 脚）
-
-![74LS20 引脚图](docs/chips/74LS20.png)
-
-Y = ¬(A·B·C·D)，两个门互相独立。
-
-| 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
-|:--:|---|---|:--:|---|---|
-| 1 | 1A | 入 | 14 | VCC | 电源 |
-| 2 | 1B | 入 | 13 | 2D | 入 |
-| 3 | NC | — | 12 | 2C | 入 |
-| 4 | 1C | 入 | 11 | NC | — |
-| 5 | 1D | 入 | 10 | 2B | 入 |
-| 6 | 1Y | 出 | 9 | 2A | 入 |
-| 7 | GND | 地 | 8 | 2Y | 出 |
-
 ## 连线示意图
 
 ![lab4_counter_mod8_74LS161_start3 连线图](docs/wiring/lab4_counter_mod8_74LS161_start3.png)
@@ -2454,19 +2343,17 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 | 网络 | 驱动（输出脚） | 负载（输入脚） | 类型 |
 |---|---|---|---|
-| `and_n` | 74LS20 U_NAND.Y2 | 74LS00 U_INV1.A4、74LS00 U_INV1.B4 |  |
+| `and_n` | 74LS00 U_G.Y3 | 74LS00 U_G.A4、74LS00 U_G.B4 |  |
 | `co` | 74LS161 U_CNT.CO | — |  |
 | `cp` | — | 74LS161 U_CNT.CLK |  |
-| `det` | 74LS20 U_NAND.Y1 | 74LS20 U_NAND.B2 |  |
-| `load_n` | 74LS00 U_INV1.Y4 | 74LS161 U_CNT.Load |  |
-| `nq1` | 74LS00 U_INV1.Y1 | 74LS20 U_NAND.B1 |  |
-| `nq3` | 74LS00 U_INV1.Y2 | 74LS20 U_NAND.D1 |  |
-| `q0` | 74LS161 U_CNT.QA | 74LS20 U_NAND.A1 | **顶层输出** |
-| `q1` | 74LS161 U_CNT.QB | 74LS00 U_INV1.A1、74LS00 U_INV1.B1 | **顶层输出** |
-| `q2` | 74LS161 U_CNT.QC | 74LS20 U_NAND.C1 | **顶层输出** |
-| `q3` | 74LS161 U_CNT.QD | 74LS00 U_INV1.A2、74LS00 U_INV1.B2 | **顶层输出** |
-| `rst` | — | 74LS00 U_INV1.A3、74LS00 U_INV1.B3 | **顶层输入** |
-| `rst_n` | 74LS00 U_INV1.Y3 | 74LS20 U_NAND.A2 |  |
+| `detn` | 74LS00 U_G.Y2 | 74LS00 U_G.B3 |  |
+| `load_n` | 74LS00 U_G.Y4 | 74LS161 U_CNT.Load |  |
+| `q0` | 74LS161 U_CNT.QA | — | **顶层输出** |
+| `q1` | 74LS161 U_CNT.QB | 74LS00 U_G.A2 | **顶层输出** |
+| `q2` | 74LS161 U_CNT.QC | — | **顶层输出** |
+| `q3` | 74LS161 U_CNT.QD | 74LS00 U_G.B2 | **顶层输出** |
+| `rst` | — | 74LS00 U_G.A1、74LS00 U_G.B1 | **顶层输入** |
+| `rst_n` | 74LS00 U_G.Y1 | 74LS00 U_G.A3 |  |
 
 ## 真值表 / 状态表
 
@@ -2478,22 +2365,15 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 graph LR
     CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
     DIV -->|cp| CNT["74LS161"]
-    RST(["rst"]) --> I3["反相 74LS00·3"]
-    I3 -->|rst_n| N2["与非 74LS20·2"]
     SET["直流电平：D C B A = 0011"] --> CNT
-    CNT -->|q3| N1["与非 74LS20·1（检测 1010）"]
-    CNT -->|q2| N1
-    CNT -->|q1| I1["反相 74LS00·1"]
-    CNT -->|q0| I2["反相 74LS00·2"]
-    I1 -->|nq1| N1
-    I2 -->|nq0| N1
-    N1 -->|det| N2
-    N2 -->|and_n| I4["反相 74LS00·4"]
-    I4 -->|load_n| CNT
-    CNT -->|q3| O3(["q3"])
-    CNT -->|q2| O2(["q2"])
-    CNT -->|q1| O1(["q1"])
-    CNT -->|q0| O0(["q0"])
+    RST(["rst"]) --> G1["与非 74LS00·1"]
+    G1 -->|rst_n| G3["与非 74LS00·3"]
+    CNT -->|q1| G2["与非 74LS00·2"]
+    CNT -->|q3| G2
+    G2 -->|detn| G3
+    G3 -->|and_n| G4["与非 74LS00·4"]
+    G4 -->|load_n| CNT
+    CNT -->|q3 q2 q1 q0| LED(["LED5~LED8"])
 ```
 
 ## 引脚表
@@ -2514,25 +2394,23 @@ graph LR
 
 **功能**：（见工程 README）
 
-**芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
+**芯片**：74LS04 × 1、74LS161 × 1、74LS20 × 1
 
 **端口**：输入 `clk` `rst`；输出 `q3` `q2` `q1` `q0`
 
 ## 芯片引脚图
 
-### 74LS00 —— 四 2 输入与非门（14 脚）
+### 74LS04 —— 六反相器（14 脚）
 
-![74LS00 引脚图](docs/chips/74LS00.png)
+![74LS04 引脚图](docs/chips/74LS04.png)
 
-| 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
-|:--:|---|---|:--:|---|---|
-| 1 | 1A | 入 | 14 | VCC | 电源 |
-| 2 | 1B | 入 | 13 | 4B | 入 |
-| 3 | 1Y | 出 | 12 | 4A | 入 |
-| 4 | 2A | 入 | 11 | 4Y | 出 |
-| 5 | 2B | 入 | 10 | 3B | 入 |
-| 6 | 2Y | 出 | 9 | 3A | 入 |
-| 7 | GND | 地 | 8 | 3Y | 出 |
+| 脚号 | 名称 | 脚号 | 名称 | 脚号 | 名称 |
+|:--:|---|:--:|---|:--:|---|
+| 1 | 1A（入） | 3 | 2A | 5 | 3A |
+| 2 | 1Y（出） | 4 | 2Y | 6 | 3Y |
+| 7 | GND | 14 | VCC | | |
+| 9 | 4A | 11 | 5A | 13 | 6A |
+| 8 | 4Y | 10 | 5Y | 12 | 6Y |
 
 ### 74LS161 —— 4 位同步计数器（16 脚）
 
@@ -2577,19 +2455,19 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 | 网络 | 驱动（输出脚） | 负载（输入脚） | 类型 |
 |---|---|---|---|
-| `and_n` | 74LS20 U_NAND.Y2 | 74LS00 U_INV1.A3、74LS00 U_INV1.B3 |  |
+| `` | 74LS04 U_INV.Y4＋74LS04 U_INV.Y5＋74LS04 U_INV.Y6 | — |  |
 | `co` | 74LS161 U_CNT.CO | — |  |
 | `cp` | — | 74LS161 U_CNT.CLK |  |
-| `det` | 74LS20 U_NAND.Y1 | 74LS20 U_NAND.B2 |  |
-| `load_n` | 74LS00 U_INV1.Y3 | 74LS161 U_CNT.Load |  |
-| `nq1` | 74LS00 U_INV1.Y1 | 74LS20 U_NAND.B1 |  |
-| `q0` | 74LS161 U_CNT.QA | 74LS20 U_NAND.A1 | **顶层输出** |
-| `q1` | 74LS161 U_CNT.QB | 74LS00 U_INV1.A1、74LS00 U_INV1.B1 | **顶层输出** |
-| `q2` | 74LS161 U_CNT.QC | 74LS20 U_NAND.C1 | **顶层输出** |
-| `q3` | 74LS161 U_CNT.QD | 74LS20 U_NAND.D1 | **顶层输出** |
-| `rst` | — | 74LS00 U_INV1.A2、74LS00 U_INV1.B2 | **顶层输入** |
-| `rst_n` | 74LS00 U_INV1.Y2 | 74LS20 U_NAND.A2 |  |
-| `y4u0` | 74LS00 U_INV1.Y4 | — |  |
+| `detn` | 74LS20 U_DET.Y1 | 74LS20 U_DET.B2 |  |
+| `load_n` | 74LS04 U_INV.Y3 | 74LS161 U_CNT.Load |  |
+| `nq2` | 74LS04 U_INV.Y2 | 74LS20 U_DET.C1 |  |
+| `nrst` | 74LS04 U_INV.Y1 | 74LS20 U_DET.A2 |  |
+| `q0` | 74LS161 U_CNT.QA | 74LS20 U_DET.A1 | **顶层输出** |
+| `q1` | 74LS161 U_CNT.QB | 74LS20 U_DET.B1 | **顶层输出** |
+| `q2` | 74LS161 U_CNT.QC | 74LS04 U_INV.A2 | **顶层输出** |
+| `q3` | 74LS161 U_CNT.QD | — | **顶层输出** |
+| `rst` | — | 74LS04 U_INV.A1 | **顶层输入** |
+| `u` | 74LS20 U_DET.Y2 | 74LS04 U_INV.A3 |  |
 
 ## 真值表 / 状态表
 
@@ -2601,22 +2479,18 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 graph LR
     CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
     DIV -->|cp| CNT["74LS161"]
-    RST(["rst"]) --> I3["反相 74LS00·3"]
-    I3 -->|rst_n| N2["与非 74LS20·2"]
     SET["直流电平：D C B A = 0100"] --> CNT
-    CNT -->|q3| N1["与非 74LS20·1（检测 1011）"]
-    CNT -->|q2| N1
-    CNT -->|q1| I1["反相 74LS00·1"]
-    CNT -->|q0| I2["反相 74LS00·2"]
-    I1 -->|nq1| N1
-    I2 -->|nq0| N1
-    N1 -->|det| N2
-    N2 -->|and_n| I4["反相 74LS00·4"]
-    I4 -->|load_n| CNT
-    CNT -->|q3| O3(["q3"])
-    CNT -->|q2| O2(["q2"])
-    CNT -->|q1| O1(["q1"])
-    CNT -->|q0| O0(["q0"])
+    RST(["rst"]) --> I1["反相 74LS04·1"]
+    I1 -->|nrst| D1["与非 74LS20·1"]
+    CNT -->|q2| I2["反相 74LS04·2"]
+    I2 -->|nq2| D1
+    CNT -->|q0| D1
+    CNT -->|q1| D1
+    D1 -->|detn| D2["与非 74LS20·2"]
+    I1 -->|nrst| D2
+    D2 -->|u| I3["反相 74LS04·3"]
+    I3 -->|load_n| CNT
+    CNT -->|q3 q2 q1 q0| LED(["LED5~LED8"])
 ```
 
 ## 引脚表
@@ -2734,22 +2608,15 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 graph LR
     CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
     DIV -->|cp| CNT["74LS161"]
-    RST(["rst"]) --> I3["反相 74LS00·3"]
-    I3 -->|rst_n| N2["与非 74LS20·2"]
     SET["直流电平：D C B A = 0101"] --> CNT
-    CNT -->|q3| N1["与非 74LS20·1（检测 1100）"]
-    CNT -->|q2| N1
-    CNT -->|q1| I1["反相 74LS00·1"]
-    CNT -->|q0| I2["反相 74LS00·2"]
-    I1 -->|nq1| N1
-    I2 -->|nq0| N1
-    N1 -->|det| N2
-    N2 -->|and_n| I4["反相 74LS00·4"]
-    I4 -->|load_n| CNT
-    CNT -->|q3| O3(["q3"])
-    CNT -->|q2| O2(["q2"])
-    CNT -->|q1| O1(["q1"])
-    CNT -->|q0| O0(["q0"])
+    RST(["rst"]) --> G1["与非 74LS00·1"]
+    G1 -->|rst_n| G3["与非 74LS00·3"]
+    CNT -->|q2| G2["与非 74LS00·2"]
+    CNT -->|q3| G2
+    G2 -->|detn| G3
+    G3 -->|and_n| G4["与非 74LS00·4"]
+    G4 -->|load_n| CNT
+    CNT -->|q3 q2 q1 q0| LED(["LED5~LED8"])
 ```
 
 ## 引脚表
@@ -2770,25 +2637,23 @@ graph LR
 
 **功能**：（见工程 README）
 
-**芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
+**芯片**：74LS04 × 1、74LS161 × 1、74LS20 × 1
 
 **端口**：输入 `clk` `rst`；输出 `q3` `q2` `q1` `q0`
 
 ## 芯片引脚图
 
-### 74LS00 —— 四 2 输入与非门（14 脚）
+### 74LS04 —— 六反相器（14 脚）
 
-![74LS00 引脚图](docs/chips/74LS00.png)
+![74LS04 引脚图](docs/chips/74LS04.png)
 
-| 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
-|:--:|---|---|:--:|---|---|
-| 1 | 1A | 入 | 14 | VCC | 电源 |
-| 2 | 1B | 入 | 13 | 4B | 入 |
-| 3 | 1Y | 出 | 12 | 4A | 入 |
-| 4 | 2A | 入 | 11 | 4Y | 出 |
-| 5 | 2B | 入 | 10 | 3B | 入 |
-| 6 | 2Y | 出 | 9 | 3A | 入 |
-| 7 | GND | 地 | 8 | 3Y | 出 |
+| 脚号 | 名称 | 脚号 | 名称 | 脚号 | 名称 |
+|:--:|---|:--:|---|:--:|---|
+| 1 | 1A（入） | 3 | 2A | 5 | 3A |
+| 2 | 1Y（出） | 4 | 2Y | 6 | 3Y |
+| 7 | GND | 14 | VCC | | |
+| 9 | 4A | 11 | 5A | 13 | 6A |
+| 8 | 4Y | 10 | 5Y | 12 | 6Y |
 
 ### 74LS161 —— 4 位同步计数器（16 脚）
 
@@ -2833,19 +2698,19 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 | 网络 | 驱动（输出脚） | 负载（输入脚） | 类型 |
 |---|---|---|---|
-| `and_n` | 74LS20 U_NAND.Y2 | 74LS00 U_INV1.A3、74LS00 U_INV1.B3 |  |
+| `` | 74LS04 U_INV.Y4＋74LS04 U_INV.Y5＋74LS04 U_INV.Y6 | — |  |
 | `co` | 74LS161 U_CNT.CO | — |  |
 | `cp` | — | 74LS161 U_CNT.CLK |  |
-| `det` | 74LS20 U_NAND.Y1 | 74LS20 U_NAND.B2 |  |
-| `load_n` | 74LS00 U_INV1.Y3 | 74LS161 U_CNT.Load |  |
-| `nq2` | 74LS00 U_INV1.Y1 | 74LS20 U_NAND.C1 |  |
-| `q0` | 74LS161 U_CNT.QA | 74LS20 U_NAND.A1 | **顶层输出** |
-| `q1` | 74LS161 U_CNT.QB | 74LS20 U_NAND.B1 | **顶层输出** |
-| `q2` | 74LS161 U_CNT.QC | 74LS00 U_INV1.A1、74LS00 U_INV1.B1 | **顶层输出** |
-| `q3` | 74LS161 U_CNT.QD | 74LS20 U_NAND.D1 | **顶层输出** |
-| `rst` | — | 74LS00 U_INV1.A2、74LS00 U_INV1.B2 | **顶层输入** |
-| `rst_n` | 74LS00 U_INV1.Y2 | 74LS20 U_NAND.A2 |  |
-| `y4u0` | 74LS00 U_INV1.Y4 | — |  |
+| `detn` | 74LS20 U_DET.Y1 | 74LS20 U_DET.B2 |  |
+| `load_n` | 74LS04 U_INV.Y3 | 74LS161 U_CNT.Load |  |
+| `nq1` | 74LS04 U_INV.Y2 | 74LS20 U_DET.B1 |  |
+| `nrst` | 74LS04 U_INV.Y1 | 74LS20 U_DET.A2 |  |
+| `q0` | 74LS161 U_CNT.QA | 74LS20 U_DET.A1 | **顶层输出** |
+| `q1` | 74LS161 U_CNT.QB | 74LS04 U_INV.A2 | **顶层输出** |
+| `q2` | 74LS161 U_CNT.QC | 74LS20 U_DET.C1 | **顶层输出** |
+| `q3` | 74LS161 U_CNT.QD | — | **顶层输出** |
+| `rst` | — | 74LS04 U_INV.A1 | **顶层输入** |
+| `u` | 74LS20 U_DET.Y2 | 74LS04 U_INV.A3 |  |
 
 ## 真值表 / 状态表
 
@@ -2857,22 +2722,18 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 graph LR
     CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
     DIV -->|cp| CNT["74LS161"]
-    RST(["rst"]) --> I3["反相 74LS00·3"]
-    I3 -->|rst_n| N2["与非 74LS20·2"]
     SET["直流电平：D C B A = 0110"] --> CNT
-    CNT -->|q3| N1["与非 74LS20·1（检测 1101）"]
-    CNT -->|q2| N1
-    CNT -->|q1| I1["反相 74LS00·1"]
-    CNT -->|q0| I2["反相 74LS00·2"]
-    I1 -->|nq1| N1
-    I2 -->|nq0| N1
-    N1 -->|det| N2
-    N2 -->|and_n| I4["反相 74LS00·4"]
-    I4 -->|load_n| CNT
-    CNT -->|q3| O3(["q3"])
-    CNT -->|q2| O2(["q2"])
-    CNT -->|q1| O1(["q1"])
-    CNT -->|q0| O0(["q0"])
+    RST(["rst"]) --> I1["反相 74LS04·1"]
+    I1 -->|nrst| D1["与非 74LS20·1"]
+    CNT -->|q1| I2["反相 74LS04·2"]
+    I2 -->|nq1| D1
+    CNT -->|q0| D1
+    CNT -->|q2| D1
+    D1 -->|detn| D2["与非 74LS20·2"]
+    I1 -->|nrst| D2
+    D2 -->|u| I3["反相 74LS04·3"]
+    I3 -->|load_n| CNT
+    CNT -->|q3 q2 q1 q0| LED(["LED5~LED8"])
 ```
 
 ## 引脚表
@@ -2893,25 +2754,23 @@ graph LR
 
 **功能**：（见工程 README）
 
-**芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
+**芯片**：74LS04 × 1、74LS161 × 1、74LS20 × 1
 
 **端口**：输入 `clk` `rst`；输出 `q3` `q2` `q1` `q0`
 
 ## 芯片引脚图
 
-### 74LS00 —— 四 2 输入与非门（14 脚）
+### 74LS04 —— 六反相器（14 脚）
 
-![74LS00 引脚图](docs/chips/74LS00.png)
+![74LS04 引脚图](docs/chips/74LS04.png)
 
-| 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
-|:--:|---|---|:--:|---|---|
-| 1 | 1A | 入 | 14 | VCC | 电源 |
-| 2 | 1B | 入 | 13 | 4B | 入 |
-| 3 | 1Y | 出 | 12 | 4A | 入 |
-| 4 | 2A | 入 | 11 | 4Y | 出 |
-| 5 | 2B | 入 | 10 | 3B | 入 |
-| 6 | 2Y | 出 | 9 | 3A | 入 |
-| 7 | GND | 地 | 8 | 3Y | 出 |
+| 脚号 | 名称 | 脚号 | 名称 | 脚号 | 名称 |
+|:--:|---|:--:|---|:--:|---|
+| 1 | 1A（入） | 3 | 2A | 5 | 3A |
+| 2 | 1Y（出） | 4 | 2Y | 6 | 3Y |
+| 7 | GND | 14 | VCC | | |
+| 9 | 4A | 11 | 5A | 13 | 6A |
+| 8 | 4Y | 10 | 5Y | 12 | 6Y |
 
 ### 74LS161 —— 4 位同步计数器（16 脚）
 
@@ -2956,19 +2815,19 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 | 网络 | 驱动（输出脚） | 负载（输入脚） | 类型 |
 |---|---|---|---|
-| `and_n` | 74LS20 U_NAND.Y2 | 74LS00 U_INV1.A3、74LS00 U_INV1.B3 |  |
+| `` | 74LS04 U_INV.Y4＋74LS04 U_INV.Y5＋74LS04 U_INV.Y6 | — |  |
 | `co` | 74LS161 U_CNT.CO | — |  |
 | `cp` | — | 74LS161 U_CNT.CLK |  |
-| `det` | 74LS20 U_NAND.Y1 | 74LS20 U_NAND.B2 |  |
-| `load_n` | 74LS00 U_INV1.Y3 | 74LS161 U_CNT.Load |  |
-| `nq3` | 74LS00 U_INV1.Y1 | 74LS20 U_NAND.D1 |  |
-| `q0` | 74LS161 U_CNT.QA | 74LS20 U_NAND.A1 | **顶层输出** |
-| `q1` | 74LS161 U_CNT.QB | 74LS20 U_NAND.B1 | **顶层输出** |
-| `q2` | 74LS161 U_CNT.QC | 74LS20 U_NAND.C1 | **顶层输出** |
-| `q3` | 74LS161 U_CNT.QD | 74LS00 U_INV1.A1、74LS00 U_INV1.B1 | **顶层输出** |
-| `rst` | — | 74LS00 U_INV1.A2、74LS00 U_INV1.B2 | **顶层输入** |
-| `rst_n` | 74LS00 U_INV1.Y2 | 74LS20 U_NAND.A2 |  |
-| `y4u0` | 74LS00 U_INV1.Y4 | — |  |
+| `detn` | 74LS20 U_DET.Y1 | 74LS20 U_DET.B2 |  |
+| `load_n` | 74LS04 U_INV.Y3 | 74LS161 U_CNT.Load |  |
+| `nq0` | 74LS04 U_INV.Y2 | 74LS20 U_DET.A1 |  |
+| `nrst` | 74LS04 U_INV.Y1 | 74LS20 U_DET.A2 |  |
+| `q0` | 74LS161 U_CNT.QA | 74LS04 U_INV.A2 | **顶层输出** |
+| `q1` | 74LS161 U_CNT.QB | 74LS20 U_DET.B1 | **顶层输出** |
+| `q2` | 74LS161 U_CNT.QC | 74LS20 U_DET.C1 | **顶层输出** |
+| `q3` | 74LS161 U_CNT.QD | — | **顶层输出** |
+| `rst` | — | 74LS04 U_INV.A1 | **顶层输入** |
+| `u` | 74LS20 U_DET.Y2 | 74LS04 U_INV.A3 |  |
 
 ## 真值表 / 状态表
 
@@ -2980,22 +2839,18 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 graph LR
     CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
     DIV -->|cp| CNT["74LS161"]
-    RST(["rst"]) --> I3["反相 74LS00·3"]
-    I3 -->|rst_n| N2["与非 74LS20·2"]
     SET["直流电平：D C B A = 0111"] --> CNT
-    CNT -->|q3| N1["与非 74LS20·1（检测 1110）"]
-    CNT -->|q2| N1
-    CNT -->|q1| I1["反相 74LS00·1"]
-    CNT -->|q0| I2["反相 74LS00·2"]
-    I1 -->|nq1| N1
-    I2 -->|nq0| N1
-    N1 -->|det| N2
-    N2 -->|and_n| I4["反相 74LS00·4"]
-    I4 -->|load_n| CNT
-    CNT -->|q3| O3(["q3"])
-    CNT -->|q2| O2(["q2"])
-    CNT -->|q1| O1(["q1"])
-    CNT -->|q0| O0(["q0"])
+    RST(["rst"]) --> I1["反相 74LS04·1"]
+    I1 -->|nrst| D1["与非 74LS20·1"]
+    CNT -->|q0| I2["反相 74LS04·2"]
+    I2 -->|nq0| D1
+    CNT -->|q1| D1
+    CNT -->|q2| D1
+    D1 -->|detn| D2["与非 74LS20·2"]
+    I1 -->|nrst| D2
+    D2 -->|u| I3["反相 74LS04·3"]
+    I3 -->|load_n| CNT
+    CNT -->|q3 q2 q1 q0| LED(["LED5~LED8"])
 ```
 
 ## 引脚表
@@ -3016,25 +2871,23 @@ graph LR
 
 **功能**：（见工程 README）
 
-**芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
+**芯片**：74LS04 × 1、74LS161 × 1、74LS20 × 1
 
 **端口**：输入 `clk` `rst`；输出 `q3` `q2` `q1` `q0`
 
 ## 芯片引脚图
 
-### 74LS00 —— 四 2 输入与非门（14 脚）
+### 74LS04 —— 六反相器（14 脚）
 
-![74LS00 引脚图](docs/chips/74LS00.png)
+![74LS04 引脚图](docs/chips/74LS04.png)
 
-| 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
-|:--:|---|---|:--:|---|---|
-| 1 | 1A | 入 | 14 | VCC | 电源 |
-| 2 | 1B | 入 | 13 | 4B | 入 |
-| 3 | 1Y | 出 | 12 | 4A | 入 |
-| 4 | 2A | 入 | 11 | 4Y | 出 |
-| 5 | 2B | 入 | 10 | 3B | 入 |
-| 6 | 2Y | 出 | 9 | 3A | 入 |
-| 7 | GND | 地 | 8 | 3Y | 出 |
+| 脚号 | 名称 | 脚号 | 名称 | 脚号 | 名称 |
+|:--:|---|:--:|---|:--:|---|
+| 1 | 1A（入） | 3 | 2A | 5 | 3A |
+| 2 | 1Y（出） | 4 | 2Y | 6 | 3Y |
+| 7 | GND | 14 | VCC | | |
+| 9 | 4A | 11 | 5A | 13 | 6A |
+| 8 | 4Y | 10 | 5Y | 12 | 6Y |
 
 ### 74LS161 —— 4 位同步计数器（16 脚）
 
@@ -3079,19 +2932,18 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 | 网络 | 驱动（输出脚） | 负载（输入脚） | 类型 |
 |---|---|---|---|
-| `and_n` | 74LS20 U_NAND.Y2 | 74LS00 U_INV1.A2、74LS00 U_INV1.B2 |  |
+| `` | 74LS04 U_INV.Y3＋74LS04 U_INV.Y4＋74LS04 U_INV.Y5＋74LS04 U_INV.Y6 | — |  |
 | `co` | 74LS161 U_CNT.CO | — |  |
 | `cp` | — | 74LS161 U_CNT.CLK |  |
-| `det` | 74LS20 U_NAND.Y1 | 74LS20 U_NAND.B2 |  |
-| `load_n` | 74LS00 U_INV1.Y2 | 74LS161 U_CNT.Load |  |
-| `q0` | 74LS161 U_CNT.QA | 74LS20 U_NAND.A1 | **顶层输出** |
-| `q1` | 74LS161 U_CNT.QB | 74LS20 U_NAND.B1 | **顶层输出** |
-| `q2` | 74LS161 U_CNT.QC | 74LS20 U_NAND.C1 | **顶层输出** |
-| `q3` | 74LS161 U_CNT.QD | 74LS20 U_NAND.D1 | **顶层输出** |
-| `rst` | — | 74LS00 U_INV1.A1、74LS00 U_INV1.B1 | **顶层输入** |
-| `rst_n` | 74LS00 U_INV1.Y1 | 74LS20 U_NAND.A2 |  |
-| `y3u0` | 74LS00 U_INV1.Y3 | — |  |
-| `y4u0` | 74LS00 U_INV1.Y4 | — |  |
+| `detn` | 74LS20 U_DET.Y1 | 74LS20 U_DET.B2 |  |
+| `load_n` | 74LS04 U_INV.Y2 | 74LS161 U_CNT.Load |  |
+| `nrst` | 74LS04 U_INV.Y1 | 74LS20 U_DET.A2 |  |
+| `q0` | 74LS161 U_CNT.QA | 74LS20 U_DET.A1 | **顶层输出** |
+| `q1` | 74LS161 U_CNT.QB | 74LS20 U_DET.B1 | **顶层输出** |
+| `q2` | 74LS161 U_CNT.QC | 74LS20 U_DET.C1 | **顶层输出** |
+| `q3` | 74LS161 U_CNT.QD | — | **顶层输出** |
+| `rst` | — | 74LS04 U_INV.A1 | **顶层输入** |
+| `u` | 74LS20 U_DET.Y2 | 74LS04 U_INV.A2 |  |
 
 ## 真值表 / 状态表
 
@@ -3103,22 +2955,17 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 graph LR
     CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
     DIV -->|cp| CNT["74LS161"]
-    RST(["rst"]) --> I3["反相 74LS00·3"]
-    I3 -->|rst_n| N2["与非 74LS20·2"]
     SET["直流电平：D C B A = 1000"] --> CNT
-    CNT -->|q3| N1["与非 74LS20·1（检测 1111）"]
-    CNT -->|q2| N1
-    CNT -->|q1| I1["反相 74LS00·1"]
-    CNT -->|q0| I2["反相 74LS00·2"]
-    I1 -->|nq1| N1
-    I2 -->|nq0| N1
-    N1 -->|det| N2
-    N2 -->|and_n| I4["反相 74LS00·4"]
-    I4 -->|load_n| CNT
-    CNT -->|q3| O3(["q3"])
-    CNT -->|q2| O2(["q2"])
-    CNT -->|q1| O1(["q1"])
-    CNT -->|q0| O0(["q0"])
+    RST(["rst"]) --> I1["反相 74LS04·1"]
+    I1 -->|nrst| D1["与非 74LS20·1"]
+    CNT -->|q0| D1
+    CNT -->|q1| D1
+    CNT -->|q2| D1
+    D1 -->|detn| D2["与非 74LS20·2"]
+    I1 -->|nrst| D2
+    D2 -->|u| I2["反相 74LS04·2"]
+    I2 -->|load_n| CNT
+    CNT -->|q3 q2 q1 q0| LED(["LED5~LED8"])
 ```
 
 ## 引脚表
@@ -3139,25 +2986,23 @@ graph LR
 
 **功能**：（见工程 README）
 
-**芯片**：74LS00 × 2、74LS161 × 1、74LS20 × 1
+**芯片**：74LS04 × 1、74LS161 × 1、74LS20 × 1
 
 **端口**：输入 `clk` `rst`；输出 `q3` `q2` `q1` `q0`
 
 ## 芯片引脚图
 
-### 74LS00 —— 四 2 输入与非门（14 脚）
+### 74LS04 —— 六反相器（14 脚）
 
-![74LS00 引脚图](docs/chips/74LS00.png)
+![74LS04 引脚图](docs/chips/74LS04.png)
 
-| 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
-|:--:|---|---|:--:|---|---|
-| 1 | 1A | 入 | 14 | VCC | 电源 |
-| 2 | 1B | 入 | 13 | 4B | 入 |
-| 3 | 1Y | 出 | 12 | 4A | 入 |
-| 4 | 2A | 入 | 11 | 4Y | 出 |
-| 5 | 2B | 入 | 10 | 3B | 入 |
-| 6 | 2Y | 出 | 9 | 3A | 入 |
-| 7 | GND | 地 | 8 | 3Y | 出 |
+| 脚号 | 名称 | 脚号 | 名称 | 脚号 | 名称 |
+|:--:|---|:--:|---|:--:|---|
+| 1 | 1A（入） | 3 | 2A | 5 | 3A |
+| 2 | 1Y（出） | 4 | 2Y | 6 | 3Y |
+| 7 | GND | 14 | VCC | | |
+| 9 | 4A | 11 | 5A | 13 | 6A |
+| 8 | 4Y | 10 | 5Y | 12 | 6Y |
 
 ### 74LS161 —— 4 位同步计数器（16 脚）
 
@@ -3202,23 +3047,20 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 | 网络 | 驱动（输出脚） | 负载（输入脚） | 类型 |
 |---|---|---|---|
-| `and_n` | 74LS20 U_NAND.Y2 | 74LS00 U_INV2.A2、74LS00 U_INV2.B2 |  |
+| `` | 74LS04 U_INV.Y5＋74LS04 U_INV.Y6 | — |  |
 | `co` | 74LS161 U_CNT.CO | — |  |
 | `cp` | — | 74LS161 U_CNT.CLK |  |
-| `det` | 74LS20 U_NAND.Y1 | 74LS20 U_NAND.B2 |  |
-| `load_n` | 74LS00 U_INV2.Y2 | 74LS161 U_CNT.Load |  |
-| `nq0` | 74LS00 U_INV1.Y1 | 74LS20 U_NAND.A1 |  |
-| `nq1` | 74LS00 U_INV1.Y2 | 74LS20 U_NAND.B1 |  |
-| `nq2` | 74LS00 U_INV1.Y3 | 74LS20 U_NAND.C1 |  |
-| `nq3` | 74LS00 U_INV1.Y4 | 74LS20 U_NAND.D1 |  |
-| `q0` | 74LS161 U_CNT.QA | 74LS00 U_INV1.A1、74LS00 U_INV1.B1 | **顶层输出** |
-| `q1` | 74LS161 U_CNT.QB | 74LS00 U_INV1.A2、74LS00 U_INV1.B2 | **顶层输出** |
-| `q2` | 74LS161 U_CNT.QC | 74LS00 U_INV1.A3、74LS00 U_INV1.B3 | **顶层输出** |
-| `q3` | 74LS161 U_CNT.QD | 74LS00 U_INV1.A4、74LS00 U_INV1.B4 | **顶层输出** |
-| `rst` | — | 74LS00 U_INV2.A1、74LS00 U_INV2.B1 | **顶层输入** |
-| `rst_n` | 74LS00 U_INV2.Y1 | 74LS20 U_NAND.A2 |  |
-| `y3u1` | 74LS00 U_INV2.Y3 | — |  |
-| `y4u1` | 74LS00 U_INV2.Y4 | — |  |
+| `detn` | 74LS20 U_DET.Y1 | 74LS20 U_DET.B2 |  |
+| `load_n` | 74LS04 U_INV.Y4 | 74LS161 U_CNT.Load |  |
+| `nq0` | 74LS04 U_INV.Y2 | 74LS20 U_DET.A1 |  |
+| `nq3` | 74LS04 U_INV.Y3 | 74LS20 U_DET.B1 |  |
+| `nrst` | 74LS04 U_INV.Y1 | 74LS20 U_DET.A2 |  |
+| `q0` | 74LS161 U_CNT.QA | 74LS04 U_INV.A2 | **顶层输出** |
+| `q1` | 74LS161 U_CNT.QB | — | **顶层输出** |
+| `q2` | 74LS161 U_CNT.QC | — | **顶层输出** |
+| `q3` | 74LS161 U_CNT.QD | 74LS04 U_INV.A3 | **顶层输出** |
+| `rst` | — | 74LS04 U_INV.A1 | **顶层输入** |
+| `u` | 74LS20 U_DET.Y2 | 74LS04 U_INV.A4 |  |
 
 ## 真值表 / 状态表
 
@@ -3230,22 +3072,18 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 graph LR
     CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
     DIV -->|cp| CNT["74LS161"]
-    RST(["rst"]) --> I3["反相 74LS00·3"]
-    I3 -->|rst_n| N2["与非 74LS20·2"]
     SET["直流电平：D C B A = 1001"] --> CNT
-    CNT -->|q3| N1["与非 74LS20·1（检测 0000）"]
-    CNT -->|q2| N1
-    CNT -->|q1| I1["反相 74LS00·1"]
-    CNT -->|q0| I2["反相 74LS00·2"]
-    I1 -->|nq1| N1
-    I2 -->|nq0| N1
-    N1 -->|det| N2
-    N2 -->|and_n| I4["反相 74LS00·4"]
+    RST(["rst"]) --> I1["反相 74LS04·1"]
+    I1 -->|nrst| D1["与非 74LS20·1"]
+    CNT -->|q0| I2["反相 74LS04·2"]
+    I2 -->|nq0| D1
+    CNT -->|q3| I3["反相 74LS04·3"]
+    I3 -->|nq3| D1
+    D1 -->|detn| D2["与非 74LS20·2"]
+    I1 -->|nrst| D2
+    D2 -->|u| I4["反相 74LS04·4"]
     I4 -->|load_n| CNT
-    CNT -->|q3| O3(["q3"])
-    CNT -->|q2| O2(["q2"])
-    CNT -->|q1| O1(["q1"])
-    CNT -->|q0| O0(["q0"])
+    CNT -->|q3 q2 q1 q0| LED(["LED5~LED8"])
 ```
 
 ## 引脚表
