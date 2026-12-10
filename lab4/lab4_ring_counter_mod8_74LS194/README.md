@@ -192,21 +192,24 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ```mermaid
 graph LR
-    CLK(["clk 50MHz"]) --> DIV["分频 1Hz"]
-    DIV -->|cp| SR["74LS194 移位寄存器"]
-    RST(["rst"]) --> I0["反相 74LS00·4"]
-    I0 -->|rst_n| N1["与非 74LS20·2"]
-    SR -->|q0| N2["与非 74LS20·1"]
-    SR -->|q1| N2
-    SR -->|~q2| N2
-    SR -->|~q3| N2
-    N2 -->|illegal_n| N1
-    N1 -->|and_n| I1["反相 74LS00·3"]
-    SR -->|QD| I2["反相 74LS00·1"]
-    I2 -->|nQD| SR
-    I1 -->|s1| SR
-    N2 -->|s0| SR
-    SR -->|q3 q2 q1 q0| LED(["LED5~LED8"])
+    CLK(["clk 27MHz"]) --> DIV["分频 1Hz"]
+    DIV -->|cp| CNT["74LS161"]
+    RST(["rst"]) --> I3["反相 74LS00·3"]
+    I3 -->|rst_n| N2["与非 74LS20·2"]
+    SET["直流电平：D C B A = 0101"] --> CNT
+    CNT -->|q3| N1["与非 74LS20·1（检测 1100）"]
+    CNT -->|q2| N1
+    CNT -->|q1| I1["反相 74LS00·1"]
+    CNT -->|q0| I2["反相 74LS00·2"]
+    I1 -->|nq1| N1
+    I2 -->|nq0| N1
+    N1 -->|det| N2
+    N2 -->|and_n| I4["反相 74LS00·4"]
+    I4 -->|load_n| CNT
+    CNT -->|q3| O3(["q3"])
+    CNT -->|q2| O2(["q2"])
+    CNT -->|q1| O1(["q1"])
+    CNT -->|q0| O0(["q0"])
 ```
 
 > 信号流框图：带箭头的线就是网络，框里是芯片/功能块。引脚级接线见下面的接线表。

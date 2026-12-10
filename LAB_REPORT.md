@@ -9,7 +9,8 @@
 
 ---
 
-lab1_and_gate
+# `lab1_and_gate`
+
 **功能**：与门 f = a·b（74LS00 两级）
 
 **芯片**：74LS00 × 1
@@ -19,8 +20,6 @@ lab1_and_gate
 ## 芯片引脚图
 
 ### 74LS00 —— 四 2 输入与非门（14 脚）
-
-![74LS00 引脚图](docs/chips/74LS00.png)
 
 ![74LS00 引脚图](docs/chips/74LS00.png)
 
@@ -71,7 +70,8 @@ lab1_and_gate
 
 ---
 
-lab1_and_or_gate
+# `lab1_and_or_gate`
+
 **功能**：与或门 f = ab+cd
 
 **芯片**：74LS00 × 1
@@ -81,8 +81,6 @@ lab1_and_or_gate
 ## 芯片引脚图
 
 ### 74LS00 —— 四 2 输入与非门（14 脚）
-
-![74LS00 引脚图](docs/chips/74LS00.png)
 
 ![74LS00 引脚图](docs/chips/74LS00.png)
 
@@ -150,7 +148,8 @@ lab1_and_or_gate
 
 ---
 
-lab1_nand_74LS00
+# `lab1_nand_74LS00`
+
 **功能**：74LS00 三路与非门功能验证
 
 **芯片**：74LS00 × 1
@@ -160,8 +159,6 @@ lab1_nand_74LS00
 ## 芯片引脚图
 
 ### 74LS00 —— 四 2 输入与非门（14 脚）
-
-![74LS00 引脚图](docs/chips/74LS00.png)
 
 ![74LS00 引脚图](docs/chips/74LS00.png)
 
@@ -283,7 +280,8 @@ lab1_nand_74LS00
 
 ---
 
-lab1_or_gate
+# `lab1_or_gate`
+
 **功能**：或门 f = a+b（德摩根）
 
 **芯片**：74LS00 × 1
@@ -293,8 +291,6 @@ lab1_or_gate
 ## 芯片引脚图
 
 ### 74LS00 —— 四 2 输入与非门（14 脚）
-
-![74LS00 引脚图](docs/chips/74LS00.png)
 
 ![74LS00 引脚图](docs/chips/74LS00.png)
 
@@ -346,7 +342,8 @@ lab1_or_gate
 
 ---
 
-lab1_xor_gate
+# `lab1_xor_gate`
+
 **功能**：异或门 f = a⊕b
 
 **芯片**：74LS00 × 1
@@ -356,8 +353,6 @@ lab1_xor_gate
 ## 芯片引脚图
 
 ### 74LS00 —— 四 2 输入与非门（14 脚）
-
-![74LS00 引脚图](docs/chips/74LS00.png)
 
 ![74LS00 引脚图](docs/chips/74LS00.png)
 
@@ -410,7 +405,8 @@ lab1_xor_gate
 
 ---
 
-lab2_bcd_detector_74LS151
+# `lab2_bcd_detector_74LS151`
+
 **功能**：8421BCD 非法码检测
 
 **芯片**：74LS151 × 1
@@ -420,8 +416,6 @@ lab2_bcd_detector_74LS151
 ## 芯片引脚图
 
 ### 74LS151 —— 8 选 1 数据选择器（16 脚）
-
-![74LS151 引脚图](docs/chips/74LS151.png)
 
 ![74LS151 引脚图](docs/chips/74LS151.png)
 
@@ -487,7 +481,8 @@ lab2_bcd_detector_74LS151
 
 ---
 
-lab2_multiplier_2x2_74LS283
+# `lab2_multiplier_2x2_74LS283`
+
 **功能**：2 位二进制乘法器
 
 **芯片**：74LS00 × 2、74LS283 × 1
@@ -497,8 +492,6 @@ lab2_multiplier_2x2_74LS283
 ## 芯片引脚图
 
 ### 74LS00 —— 四 2 输入与非门（14 脚）
-
-![74LS00 引脚图](docs/chips/74LS00.png)
 
 ![74LS00 引脚图](docs/chips/74LS00.png)
 
@@ -513,8 +506,6 @@ lab2_multiplier_2x2_74LS283
 | 7 | GND | 地 | 8 | 3Y | 出 |
 
 ### 74LS283 —— 4 位超前进位全加器（16 脚）
-
-![74LS283 引脚图](docs/chips/74LS283.png)
 
 ![74LS283 引脚图](docs/chips/74LS283.png)
 
@@ -594,7 +585,8 @@ lab2_multiplier_2x2_74LS283
 
 ---
 
-lab2_parity_74LS139
+# `lab2_parity_74LS139`
+
 **功能**：三输入奇偶校验
 
 **芯片**：74LS04 × 1、74LS139 × 1、74LS20 × 1
@@ -604,8 +596,6 @@ lab2_parity_74LS139
 ## 芯片引脚图
 
 ### 74LS04 —— 六反相器（14 脚）
-
-![74LS04 引脚图](docs/chips/74LS04.png)
 
 ![74LS04 引脚图](docs/chips/74LS04.png)
 
@@ -621,8 +611,6 @@ lab2_parity_74LS139
 
 ![74LS139 引脚图](docs/chips/74LS139.png)
 
-![74LS139 引脚图](docs/chips/74LS139.png)
-
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
 |:--:|---|---|:--:|---|---|
 | 1 | 1G（低有效使能） | 入 | 16 | VCC | 电源 |
@@ -635,8 +623,6 @@ lab2_parity_74LS139
 | 8 | GND | 地 | 9 | 2Y3 | 出 |
 
 ### 74LS20 —— 双 4 输入与非门（14 脚）
-
-![74LS20 引脚图](docs/chips/74LS20.png)
 
 ![74LS20 引脚图](docs/chips/74LS20.png)
 
@@ -710,7 +696,8 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-lab2_subtractor_74LS138
+# `lab2_subtractor_74LS138`
+
 **功能**：一位全减器（A − B − C0）
 
 **芯片**：74LS138 × 1、74LS20 × 1
@@ -720,8 +707,6 @@ lab2_subtractor_74LS138
 ## 芯片引脚图
 
 ### 74LS138 —— 3 线-8 线译码器（16 脚）
-
-![74LS138 引脚图](docs/chips/74LS138.png)
 
 ![74LS138 引脚图](docs/chips/74LS138.png)
 
@@ -737,8 +722,6 @@ lab2_subtractor_74LS138
 | 8 | GND | 地 | 9 | Y6 | 出 |
 
 ### 74LS20 —— 双 4 输入与非门（14 脚）
-
-![74LS20 引脚图](docs/chips/74LS20.png)
 
 ![74LS20 引脚图](docs/chips/74LS20.png)
 
@@ -806,7 +789,8 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-lab3_johnson_counter_74LS74
+# `lab3_johnson_counter_74LS74`
+
 **功能**：4 位扭环计数器
 
 **芯片**：74LS02 × 1、74LS74 × 2
@@ -816,8 +800,6 @@ lab3_johnson_counter_74LS74
 ## 芯片引脚图
 
 ### 74LS02 —— 四 2 输入或非门（14 脚）
-
-![74LS02 引脚图](docs/chips/74LS02.png)
 
 ![74LS02 引脚图](docs/chips/74LS02.png)
 
@@ -834,8 +816,6 @@ Y = ¬(A+B)。引脚顺序和 74LS00 不同，**输出在左、输入在右**：
 | 7 | GND | 地 | 8 | 3A | 入 |
 
 ### 74LS74 —— 双 D 触发器（14 脚）
-
-![74LS74 引脚图](docs/chips/74LS74.png)
 
 ![74LS74 引脚图](docs/chips/74LS74.png)
 
@@ -901,7 +881,8 @@ Y = ¬(A+B)。引脚顺序和 74LS00 不同，**输出在左、输入在右**：
 
 ---
 
-lab3_serial_comparator_74LS112
+# `lab3_serial_comparator_74LS112`
+
 **功能**：串行数值比较器
 
 **芯片**：74LS02 × 2、74LS112 × 1、74LS20 × 1
@@ -911,8 +892,6 @@ lab3_serial_comparator_74LS112
 ## 芯片引脚图
 
 ### 74LS02 —— 四 2 输入或非门（14 脚）
-
-![74LS02 引脚图](docs/chips/74LS02.png)
 
 ![74LS02 引脚图](docs/chips/74LS02.png)
 
@@ -932,8 +911,6 @@ Y = ¬(A+B)。引脚顺序和 74LS00 不同，**输出在左、输入在右**：
 
 ![74LS112 引脚图](docs/chips/74LS112.png)
 
-![74LS112 引脚图](docs/chips/74LS112.png)
-
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
 |:--:|---|---|:--:|---|---|
 | 1 | 1CLK | 入 | 16 | VCC | 电源 |
@@ -946,8 +923,6 @@ Y = ¬(A+B)。引脚顺序和 74LS00 不同，**输出在左、输入在右**：
 | 8 | 2Q̄ | 出 | 9 | 2J | 入 |
 
 ### 74LS20 —— 双 4 输入与非门（14 脚）
-
-![74LS20 引脚图](docs/chips/74LS20.png)
 
 ![74LS20 引脚图](docs/chips/74LS20.png)
 
@@ -1016,7 +991,8 @@ Y = ¬(A·B·C·D)，两个门互相独立。
 
 ---
 
-lab4_counter_mod36_74LS161_163
+# `lab4_counter_mod36_74LS161_163`
+
 **功能**：十进制模 36 加法计数器
 
 **芯片**：74LS00 × 2、74LS161 × 1、74LS163 × 1、74LS20 × 1
@@ -1026,8 +1002,6 @@ lab4_counter_mod36_74LS161_163
 ## 芯片引脚图
 
 ### 74LS00 —— 四 2 输入与非门（14 脚）
-
-![74LS00 引脚图](docs/chips/74LS00.png)
 
 ![74LS00 引脚图](docs/chips/74LS00.png)
 
@@ -1042,12 +1016,6 @@ lab4_counter_mod36_74LS161_163
 | 7 | GND | 地 | 8 | 3Y | 出 |
 
 ### 74LS161 —— 4 位同步计数器（16 脚）
-
-![74LS161 引脚图](docs/chips/74LS161.png)
-
-![74LS161 引脚图](docs/chips/74LS161.png)
-
-![74LS163 引脚图](docs/chips/74LS163.png)
 
 ![74LS161 引脚图](docs/chips/74LS161.png)
 
@@ -1068,12 +1036,6 @@ lab4_counter_mod36_74LS161_163
 
 ![74LS163 引脚图](docs/chips/74LS163.png)
 
-![74LS161 引脚图](docs/chips/74LS161.png)
-
-![74LS163 引脚图](docs/chips/74LS163.png)
-
-![74LS161 引脚图](docs/chips/74LS161.png)
-
 两片引脚完全相同，区别只在清零方式：**161 异步清零、163 同步清零**。
 
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
@@ -1088,8 +1050,6 @@ lab4_counter_mod36_74LS161_163
 | 8 | GND | 地 | 9 | LOAD（低有效置数） | 入 |
 
 ### 74LS20 —— 双 4 输入与非门（14 脚）
-
-![74LS20 引脚图](docs/chips/74LS20.png)
 
 ![74LS20 引脚图](docs/chips/74LS20.png)
 
@@ -1157,7 +1117,7 @@ graph LR
     DIV -->|cp| T["74LS161 十位"]
     RST(["rst"]) --> I1["反相 74LS00"]
     I1 -->|rst_n| N2["与非 74LS20·2"]
-    U -->|q0| I0["反相 74LS00"]
+    U -->|个位输出| I0["反相 74LS00"]
     I0 -->|nq0| N1["与非 74LS20·1"]
     U -->|CO 进位| T
     U -->|QD..QA| N3["与非 74LS20·3"]
@@ -1186,7 +1146,8 @@ graph LR
 
 ---
 
-lab4_counter_mod8_74LS161
+# `lab4_counter_mod8_74LS161`
+
 **功能**：反馈置数法模 8 计数器（起始 5）
 
 **芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
@@ -1196,8 +1157,6 @@ lab4_counter_mod8_74LS161
 ## 芯片引脚图
 
 ### 74LS00 —— 四 2 输入与非门（14 脚）
-
-![74LS00 引脚图](docs/chips/74LS00.png)
 
 ![74LS00 引脚图](docs/chips/74LS00.png)
 
@@ -1215,12 +1174,6 @@ lab4_counter_mod8_74LS161
 
 ![74LS161 引脚图](docs/chips/74LS161.png)
 
-![74LS161 引脚图](docs/chips/74LS161.png)
-
-![74LS163 引脚图](docs/chips/74LS163.png)
-
-![74LS161 引脚图](docs/chips/74LS161.png)
-
 两片引脚完全相同，区别只在清零方式：**161 异步清零、163 同步清零**。
 
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
@@ -1235,8 +1188,6 @@ lab4_counter_mod8_74LS161
 | 8 | GND | 地 | 9 | LOAD（低有效置数） | 入 |
 
 ### 74LS20 —— 双 4 输入与非门（14 脚）
-
-![74LS20 引脚图](docs/chips/74LS20.png)
 
 ![74LS20 引脚图](docs/chips/74LS20.png)
 
@@ -1298,7 +1249,8 @@ graph LR
     DIV -->|cp| CNT["74LS161"]
     RST(["rst"]) --> I3["反相 74LS00·3"]
     I3 -->|rst_n| N2["与非 74LS20·2"]
-    CNT -->|q3| N1["与非 74LS20·1"]
+    SET["直流电平：D C B A = 0101"] --> CNT
+    CNT -->|q3| N1["与非 74LS20·1（检测 1100）"]
     CNT -->|q2| N1
     CNT -->|q1| I1["反相 74LS00·1"]
     CNT -->|q0| I2["反相 74LS00·2"]
@@ -1327,7 +1279,8 @@ graph LR
 
 ---
 
-lab4_counter_mod8_74LS161_start0
+# `lab4_counter_mod8_74LS161_start0`
+
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
@@ -1337,8 +1290,6 @@ lab4_counter_mod8_74LS161_start0
 ## 芯片引脚图
 
 ### 74LS00 —— 四 2 输入与非门（14 脚）
-
-![74LS00 引脚图](docs/chips/74LS00.png)
 
 ![74LS00 引脚图](docs/chips/74LS00.png)
 
@@ -1356,12 +1307,6 @@ lab4_counter_mod8_74LS161_start0
 
 ![74LS161 引脚图](docs/chips/74LS161.png)
 
-![74LS161 引脚图](docs/chips/74LS161.png)
-
-![74LS163 引脚图](docs/chips/74LS163.png)
-
-![74LS161 引脚图](docs/chips/74LS161.png)
-
 两片引脚完全相同，区别只在清零方式：**161 异步清零、163 同步清零**。
 
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
@@ -1376,8 +1321,6 @@ lab4_counter_mod8_74LS161_start0
 | 8 | GND | 地 | 9 | LOAD（低有效置数） | 入 |
 
 ### 74LS20 —— 双 4 输入与非门（14 脚）
-
-![74LS20 引脚图](docs/chips/74LS20.png)
 
 ![74LS20 引脚图](docs/chips/74LS20.png)
 
@@ -1429,7 +1372,8 @@ graph LR
     DIV -->|cp| CNT["74LS161"]
     RST(["rst"]) --> I3["反相 74LS00·3"]
     I3 -->|rst_n| N2["与非 74LS20·2"]
-    CNT -->|q3| N1["与非 74LS20·1"]
+    SET["直流电平：D C B A = 0000"] --> CNT
+    CNT -->|q3| N1["与非 74LS20·1（检测 0111）"]
     CNT -->|q2| N1
     CNT -->|q1| I1["反相 74LS00·1"]
     CNT -->|q0| I2["反相 74LS00·2"]
@@ -1458,7 +1402,8 @@ graph LR
 
 ---
 
-lab4_counter_mod8_74LS161_start1
+# `lab4_counter_mod8_74LS161_start1`
+
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 2、74LS161 × 1、74LS20 × 1
@@ -1468,8 +1413,6 @@ lab4_counter_mod8_74LS161_start1
 ## 芯片引脚图
 
 ### 74LS00 —— 四 2 输入与非门（14 脚）
-
-![74LS00 引脚图](docs/chips/74LS00.png)
 
 ![74LS00 引脚图](docs/chips/74LS00.png)
 
@@ -1487,12 +1430,6 @@ lab4_counter_mod8_74LS161_start1
 
 ![74LS161 引脚图](docs/chips/74LS161.png)
 
-![74LS161 引脚图](docs/chips/74LS161.png)
-
-![74LS163 引脚图](docs/chips/74LS163.png)
-
-![74LS161 引脚图](docs/chips/74LS161.png)
-
 两片引脚完全相同，区别只在清零方式：**161 异步清零、163 同步清零**。
 
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
@@ -1507,8 +1444,6 @@ lab4_counter_mod8_74LS161_start1
 | 8 | GND | 地 | 9 | LOAD（低有效置数） | 入 |
 
 ### 74LS20 —— 双 4 输入与非门（14 脚）
-
-![74LS20 引脚图](docs/chips/74LS20.png)
 
 ![74LS20 引脚图](docs/chips/74LS20.png)
 
@@ -1564,7 +1499,8 @@ graph LR
     DIV -->|cp| CNT["74LS161"]
     RST(["rst"]) --> I3["反相 74LS00·3"]
     I3 -->|rst_n| N2["与非 74LS20·2"]
-    CNT -->|q3| N1["与非 74LS20·1"]
+    SET["直流电平：D C B A = 0001"] --> CNT
+    CNT -->|q3| N1["与非 74LS20·1（检测 1000）"]
     CNT -->|q2| N1
     CNT -->|q1| I1["反相 74LS00·1"]
     CNT -->|q0| I2["反相 74LS00·2"]
@@ -1593,7 +1529,8 @@ graph LR
 
 ---
 
-lab4_counter_mod8_74LS161_start10
+# `lab4_counter_mod8_74LS161_start10`
+
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 2、74LS161 × 1、74LS20 × 1
@@ -1603,8 +1540,6 @@ lab4_counter_mod8_74LS161_start10
 ## 芯片引脚图
 
 ### 74LS00 —— 四 2 输入与非门（14 脚）
-
-![74LS00 引脚图](docs/chips/74LS00.png)
 
 ![74LS00 引脚图](docs/chips/74LS00.png)
 
@@ -1622,12 +1557,6 @@ lab4_counter_mod8_74LS161_start10
 
 ![74LS161 引脚图](docs/chips/74LS161.png)
 
-![74LS161 引脚图](docs/chips/74LS161.png)
-
-![74LS163 引脚图](docs/chips/74LS163.png)
-
-![74LS161 引脚图](docs/chips/74LS161.png)
-
 两片引脚完全相同，区别只在清零方式：**161 异步清零、163 同步清零**。
 
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
@@ -1642,8 +1571,6 @@ lab4_counter_mod8_74LS161_start10
 | 8 | GND | 地 | 9 | LOAD（低有效置数） | 入 |
 
 ### 74LS20 —— 双 4 输入与非门（14 脚）
-
-![74LS20 引脚图](docs/chips/74LS20.png)
 
 ![74LS20 引脚图](docs/chips/74LS20.png)
 
@@ -1699,7 +1626,8 @@ graph LR
     DIV -->|cp| CNT["74LS161"]
     RST(["rst"]) --> I3["反相 74LS00·3"]
     I3 -->|rst_n| N2["与非 74LS20·2"]
-    CNT -->|q3| N1["与非 74LS20·1"]
+    SET["直流电平：D C B A = 1010"] --> CNT
+    CNT -->|q3| N1["与非 74LS20·1（检测 0001）"]
     CNT -->|q2| N1
     CNT -->|q1| I1["反相 74LS00·1"]
     CNT -->|q0| I2["反相 74LS00·2"]
@@ -1728,7 +1656,8 @@ graph LR
 
 ---
 
-lab4_counter_mod8_74LS161_start11
+# `lab4_counter_mod8_74LS161_start11`
+
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 2、74LS161 × 1、74LS20 × 1
@@ -1738,8 +1667,6 @@ lab4_counter_mod8_74LS161_start11
 ## 芯片引脚图
 
 ### 74LS00 —— 四 2 输入与非门（14 脚）
-
-![74LS00 引脚图](docs/chips/74LS00.png)
 
 ![74LS00 引脚图](docs/chips/74LS00.png)
 
@@ -1757,12 +1684,6 @@ lab4_counter_mod8_74LS161_start11
 
 ![74LS161 引脚图](docs/chips/74LS161.png)
 
-![74LS161 引脚图](docs/chips/74LS161.png)
-
-![74LS163 引脚图](docs/chips/74LS163.png)
-
-![74LS161 引脚图](docs/chips/74LS161.png)
-
 两片引脚完全相同，区别只在清零方式：**161 异步清零、163 同步清零**。
 
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
@@ -1777,8 +1698,6 @@ lab4_counter_mod8_74LS161_start11
 | 8 | GND | 地 | 9 | LOAD（低有效置数） | 入 |
 
 ### 74LS20 —— 双 4 输入与非门（14 脚）
-
-![74LS20 引脚图](docs/chips/74LS20.png)
 
 ![74LS20 引脚图](docs/chips/74LS20.png)
 
@@ -1834,7 +1753,8 @@ graph LR
     DIV -->|cp| CNT["74LS161"]
     RST(["rst"]) --> I3["反相 74LS00·3"]
     I3 -->|rst_n| N2["与非 74LS20·2"]
-    CNT -->|q3| N1["与非 74LS20·1"]
+    SET["直流电平：D C B A = 1011"] --> CNT
+    CNT -->|q3| N1["与非 74LS20·1（检测 0010）"]
     CNT -->|q2| N1
     CNT -->|q1| I1["反相 74LS00·1"]
     CNT -->|q0| I2["反相 74LS00·2"]
@@ -1863,7 +1783,8 @@ graph LR
 
 ---
 
-lab4_counter_mod8_74LS161_start12
+# `lab4_counter_mod8_74LS161_start12`
+
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
@@ -1873,8 +1794,6 @@ lab4_counter_mod8_74LS161_start12
 ## 芯片引脚图
 
 ### 74LS00 —— 四 2 输入与非门（14 脚）
-
-![74LS00 引脚图](docs/chips/74LS00.png)
 
 ![74LS00 引脚图](docs/chips/74LS00.png)
 
@@ -1892,12 +1811,6 @@ lab4_counter_mod8_74LS161_start12
 
 ![74LS161 引脚图](docs/chips/74LS161.png)
 
-![74LS161 引脚图](docs/chips/74LS161.png)
-
-![74LS163 引脚图](docs/chips/74LS163.png)
-
-![74LS161 引脚图](docs/chips/74LS161.png)
-
 两片引脚完全相同，区别只在清零方式：**161 异步清零、163 同步清零**。
 
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
@@ -1912,8 +1825,6 @@ lab4_counter_mod8_74LS161_start12
 | 8 | GND | 地 | 9 | LOAD（低有效置数） | 入 |
 
 ### 74LS20 —— 双 4 输入与非门（14 脚）
-
-![74LS20 引脚图](docs/chips/74LS20.png)
 
 ![74LS20 引脚图](docs/chips/74LS20.png)
 
@@ -1965,7 +1876,8 @@ graph LR
     DIV -->|cp| CNT["74LS161"]
     RST(["rst"]) --> I3["反相 74LS00·3"]
     I3 -->|rst_n| N2["与非 74LS20·2"]
-    CNT -->|q3| N1["与非 74LS20·1"]
+    SET["直流电平：D C B A = 1100"] --> CNT
+    CNT -->|q3| N1["与非 74LS20·1（检测 0011）"]
     CNT -->|q2| N1
     CNT -->|q1| I1["反相 74LS00·1"]
     CNT -->|q0| I2["反相 74LS00·2"]
@@ -1994,7 +1906,8 @@ graph LR
 
 ---
 
-lab4_counter_mod8_74LS161_start13
+# `lab4_counter_mod8_74LS161_start13`
+
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 2、74LS161 × 1、74LS20 × 1
@@ -2004,8 +1917,6 @@ lab4_counter_mod8_74LS161_start13
 ## 芯片引脚图
 
 ### 74LS00 —— 四 2 输入与非门（14 脚）
-
-![74LS00 引脚图](docs/chips/74LS00.png)
 
 ![74LS00 引脚图](docs/chips/74LS00.png)
 
@@ -2023,12 +1934,6 @@ lab4_counter_mod8_74LS161_start13
 
 ![74LS161 引脚图](docs/chips/74LS161.png)
 
-![74LS161 引脚图](docs/chips/74LS161.png)
-
-![74LS163 引脚图](docs/chips/74LS163.png)
-
-![74LS161 引脚图](docs/chips/74LS161.png)
-
 两片引脚完全相同，区别只在清零方式：**161 异步清零、163 同步清零**。
 
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
@@ -2043,8 +1948,6 @@ lab4_counter_mod8_74LS161_start13
 | 8 | GND | 地 | 9 | LOAD（低有效置数） | 入 |
 
 ### 74LS20 —— 双 4 输入与非门（14 脚）
-
-![74LS20 引脚图](docs/chips/74LS20.png)
 
 ![74LS20 引脚图](docs/chips/74LS20.png)
 
@@ -2100,7 +2003,8 @@ graph LR
     DIV -->|cp| CNT["74LS161"]
     RST(["rst"]) --> I3["反相 74LS00·3"]
     I3 -->|rst_n| N2["与非 74LS20·2"]
-    CNT -->|q3| N1["与非 74LS20·1"]
+    SET["直流电平：D C B A = 1101"] --> CNT
+    CNT -->|q3| N1["与非 74LS20·1（检测 0100）"]
     CNT -->|q2| N1
     CNT -->|q1| I1["反相 74LS00·1"]
     CNT -->|q0| I2["反相 74LS00·2"]
@@ -2129,7 +2033,8 @@ graph LR
 
 ---
 
-lab4_counter_mod8_74LS161_start14
+# `lab4_counter_mod8_74LS161_start14`
+
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
@@ -2139,8 +2044,6 @@ lab4_counter_mod8_74LS161_start14
 ## 芯片引脚图
 
 ### 74LS00 —— 四 2 输入与非门（14 脚）
-
-![74LS00 引脚图](docs/chips/74LS00.png)
 
 ![74LS00 引脚图](docs/chips/74LS00.png)
 
@@ -2158,12 +2061,6 @@ lab4_counter_mod8_74LS161_start14
 
 ![74LS161 引脚图](docs/chips/74LS161.png)
 
-![74LS161 引脚图](docs/chips/74LS161.png)
-
-![74LS163 引脚图](docs/chips/74LS163.png)
-
-![74LS161 引脚图](docs/chips/74LS161.png)
-
 两片引脚完全相同，区别只在清零方式：**161 异步清零、163 同步清零**。
 
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
@@ -2178,8 +2075,6 @@ lab4_counter_mod8_74LS161_start14
 | 8 | GND | 地 | 9 | LOAD（低有效置数） | 入 |
 
 ### 74LS20 —— 双 4 输入与非门（14 脚）
-
-![74LS20 引脚图](docs/chips/74LS20.png)
 
 ![74LS20 引脚图](docs/chips/74LS20.png)
 
@@ -2231,7 +2126,8 @@ graph LR
     DIV -->|cp| CNT["74LS161"]
     RST(["rst"]) --> I3["反相 74LS00·3"]
     I3 -->|rst_n| N2["与非 74LS20·2"]
-    CNT -->|q3| N1["与非 74LS20·1"]
+    SET["直流电平：D C B A = 1110"] --> CNT
+    CNT -->|q3| N1["与非 74LS20·1（检测 0101）"]
     CNT -->|q2| N1
     CNT -->|q1| I1["反相 74LS00·1"]
     CNT -->|q0| I2["反相 74LS00·2"]
@@ -2260,7 +2156,8 @@ graph LR
 
 ---
 
-lab4_counter_mod8_74LS161_start15
+# `lab4_counter_mod8_74LS161_start15`
+
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
@@ -2270,8 +2167,6 @@ lab4_counter_mod8_74LS161_start15
 ## 芯片引脚图
 
 ### 74LS00 —— 四 2 输入与非门（14 脚）
-
-![74LS00 引脚图](docs/chips/74LS00.png)
 
 ![74LS00 引脚图](docs/chips/74LS00.png)
 
@@ -2289,12 +2184,6 @@ lab4_counter_mod8_74LS161_start15
 
 ![74LS161 引脚图](docs/chips/74LS161.png)
 
-![74LS161 引脚图](docs/chips/74LS161.png)
-
-![74LS163 引脚图](docs/chips/74LS163.png)
-
-![74LS161 引脚图](docs/chips/74LS161.png)
-
 两片引脚完全相同，区别只在清零方式：**161 异步清零、163 同步清零**。
 
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
@@ -2309,8 +2198,6 @@ lab4_counter_mod8_74LS161_start15
 | 8 | GND | 地 | 9 | LOAD（低有效置数） | 入 |
 
 ### 74LS20 —— 双 4 输入与非门（14 脚）
-
-![74LS20 引脚图](docs/chips/74LS20.png)
 
 ![74LS20 引脚图](docs/chips/74LS20.png)
 
@@ -2372,7 +2259,8 @@ graph LR
     DIV -->|cp| CNT["74LS161"]
     RST(["rst"]) --> I3["反相 74LS00·3"]
     I3 -->|rst_n| N2["与非 74LS20·2"]
-    CNT -->|q3| N1["与非 74LS20·1"]
+    SET["直流电平：D C B A = 1111"] --> CNT
+    CNT -->|q3| N1["与非 74LS20·1（检测 0110）"]
     CNT -->|q2| N1
     CNT -->|q1| I1["反相 74LS00·1"]
     CNT -->|q0| I2["反相 74LS00·2"]
@@ -2401,7 +2289,8 @@ graph LR
 
 ---
 
-lab4_counter_mod8_74LS161_start2
+# `lab4_counter_mod8_74LS161_start2`
+
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
@@ -2411,8 +2300,6 @@ lab4_counter_mod8_74LS161_start2
 ## 芯片引脚图
 
 ### 74LS00 —— 四 2 输入与非门（14 脚）
-
-![74LS00 引脚图](docs/chips/74LS00.png)
 
 ![74LS00 引脚图](docs/chips/74LS00.png)
 
@@ -2430,12 +2317,6 @@ lab4_counter_mod8_74LS161_start2
 
 ![74LS161 引脚图](docs/chips/74LS161.png)
 
-![74LS161 引脚图](docs/chips/74LS161.png)
-
-![74LS163 引脚图](docs/chips/74LS163.png)
-
-![74LS161 引脚图](docs/chips/74LS161.png)
-
 两片引脚完全相同，区别只在清零方式：**161 异步清零、163 同步清零**。
 
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
@@ -2450,8 +2331,6 @@ lab4_counter_mod8_74LS161_start2
 | 8 | GND | 地 | 9 | LOAD（低有效置数） | 入 |
 
 ### 74LS20 —— 双 4 输入与非门（14 脚）
-
-![74LS20 引脚图](docs/chips/74LS20.png)
 
 ![74LS20 引脚图](docs/chips/74LS20.png)
 
@@ -2503,7 +2382,8 @@ graph LR
     DIV -->|cp| CNT["74LS161"]
     RST(["rst"]) --> I3["反相 74LS00·3"]
     I3 -->|rst_n| N2["与非 74LS20·2"]
-    CNT -->|q3| N1["与非 74LS20·1"]
+    SET["直流电平：D C B A = 0010"] --> CNT
+    CNT -->|q3| N1["与非 74LS20·1（检测 1001）"]
     CNT -->|q2| N1
     CNT -->|q1| I1["反相 74LS00·1"]
     CNT -->|q0| I2["反相 74LS00·2"]
@@ -2532,7 +2412,8 @@ graph LR
 
 ---
 
-lab4_counter_mod8_74LS161_start3
+# `lab4_counter_mod8_74LS161_start3`
+
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
@@ -2542,8 +2423,6 @@ lab4_counter_mod8_74LS161_start3
 ## 芯片引脚图
 
 ### 74LS00 —— 四 2 输入与非门（14 脚）
-
-![74LS00 引脚图](docs/chips/74LS00.png)
 
 ![74LS00 引脚图](docs/chips/74LS00.png)
 
@@ -2561,12 +2440,6 @@ lab4_counter_mod8_74LS161_start3
 
 ![74LS161 引脚图](docs/chips/74LS161.png)
 
-![74LS161 引脚图](docs/chips/74LS161.png)
-
-![74LS163 引脚图](docs/chips/74LS163.png)
-
-![74LS161 引脚图](docs/chips/74LS161.png)
-
 两片引脚完全相同，区别只在清零方式：**161 异步清零、163 同步清零**。
 
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
@@ -2581,8 +2454,6 @@ lab4_counter_mod8_74LS161_start3
 | 8 | GND | 地 | 9 | LOAD（低有效置数） | 入 |
 
 ### 74LS20 —— 双 4 输入与非门（14 脚）
-
-![74LS20 引脚图](docs/chips/74LS20.png)
 
 ![74LS20 引脚图](docs/chips/74LS20.png)
 
@@ -2634,7 +2505,8 @@ graph LR
     DIV -->|cp| CNT["74LS161"]
     RST(["rst"]) --> I3["反相 74LS00·3"]
     I3 -->|rst_n| N2["与非 74LS20·2"]
-    CNT -->|q3| N1["与非 74LS20·1"]
+    SET["直流电平：D C B A = 0011"] --> CNT
+    CNT -->|q3| N1["与非 74LS20·1（检测 1010）"]
     CNT -->|q2| N1
     CNT -->|q1| I1["反相 74LS00·1"]
     CNT -->|q0| I2["反相 74LS00·2"]
@@ -2663,7 +2535,8 @@ graph LR
 
 ---
 
-lab4_counter_mod8_74LS161_start4
+# `lab4_counter_mod8_74LS161_start4`
+
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
@@ -2673,8 +2546,6 @@ lab4_counter_mod8_74LS161_start4
 ## 芯片引脚图
 
 ### 74LS00 —— 四 2 输入与非门（14 脚）
-
-![74LS00 引脚图](docs/chips/74LS00.png)
 
 ![74LS00 引脚图](docs/chips/74LS00.png)
 
@@ -2692,12 +2563,6 @@ lab4_counter_mod8_74LS161_start4
 
 ![74LS161 引脚图](docs/chips/74LS161.png)
 
-![74LS161 引脚图](docs/chips/74LS161.png)
-
-![74LS163 引脚图](docs/chips/74LS163.png)
-
-![74LS161 引脚图](docs/chips/74LS161.png)
-
 两片引脚完全相同，区别只在清零方式：**161 异步清零、163 同步清零**。
 
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
@@ -2712,8 +2577,6 @@ lab4_counter_mod8_74LS161_start4
 | 8 | GND | 地 | 9 | LOAD（低有效置数） | 入 |
 
 ### 74LS20 —— 双 4 输入与非门（14 脚）
-
-![74LS20 引脚图](docs/chips/74LS20.png)
 
 ![74LS20 引脚图](docs/chips/74LS20.png)
 
@@ -2765,7 +2628,8 @@ graph LR
     DIV -->|cp| CNT["74LS161"]
     RST(["rst"]) --> I3["反相 74LS00·3"]
     I3 -->|rst_n| N2["与非 74LS20·2"]
-    CNT -->|q3| N1["与非 74LS20·1"]
+    SET["直流电平：D C B A = 0100"] --> CNT
+    CNT -->|q3| N1["与非 74LS20·1（检测 1011）"]
     CNT -->|q2| N1
     CNT -->|q1| I1["反相 74LS00·1"]
     CNT -->|q0| I2["反相 74LS00·2"]
@@ -2794,7 +2658,8 @@ graph LR
 
 ---
 
-lab4_counter_mod8_74LS161_start5
+# `lab4_counter_mod8_74LS161_start5`
+
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
@@ -2804,8 +2669,6 @@ lab4_counter_mod8_74LS161_start5
 ## 芯片引脚图
 
 ### 74LS00 —— 四 2 输入与非门（14 脚）
-
-![74LS00 引脚图](docs/chips/74LS00.png)
 
 ![74LS00 引脚图](docs/chips/74LS00.png)
 
@@ -2823,12 +2686,6 @@ lab4_counter_mod8_74LS161_start5
 
 ![74LS161 引脚图](docs/chips/74LS161.png)
 
-![74LS161 引脚图](docs/chips/74LS161.png)
-
-![74LS163 引脚图](docs/chips/74LS163.png)
-
-![74LS161 引脚图](docs/chips/74LS161.png)
-
 两片引脚完全相同，区别只在清零方式：**161 异步清零、163 同步清零**。
 
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
@@ -2843,8 +2700,6 @@ lab4_counter_mod8_74LS161_start5
 | 8 | GND | 地 | 9 | LOAD（低有效置数） | 入 |
 
 ### 74LS20 —— 双 4 输入与非门（14 脚）
-
-![74LS20 引脚图](docs/chips/74LS20.png)
 
 ![74LS20 引脚图](docs/chips/74LS20.png)
 
@@ -2906,7 +2761,8 @@ graph LR
     DIV -->|cp| CNT["74LS161"]
     RST(["rst"]) --> I3["反相 74LS00·3"]
     I3 -->|rst_n| N2["与非 74LS20·2"]
-    CNT -->|q3| N1["与非 74LS20·1"]
+    SET["直流电平：D C B A = 0101"] --> CNT
+    CNT -->|q3| N1["与非 74LS20·1（检测 1100）"]
     CNT -->|q2| N1
     CNT -->|q1| I1["反相 74LS00·1"]
     CNT -->|q0| I2["反相 74LS00·2"]
@@ -2935,7 +2791,8 @@ graph LR
 
 ---
 
-lab4_counter_mod8_74LS161_start6
+# `lab4_counter_mod8_74LS161_start6`
+
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
@@ -2945,8 +2802,6 @@ lab4_counter_mod8_74LS161_start6
 ## 芯片引脚图
 
 ### 74LS00 —— 四 2 输入与非门（14 脚）
-
-![74LS00 引脚图](docs/chips/74LS00.png)
 
 ![74LS00 引脚图](docs/chips/74LS00.png)
 
@@ -2964,12 +2819,6 @@ lab4_counter_mod8_74LS161_start6
 
 ![74LS161 引脚图](docs/chips/74LS161.png)
 
-![74LS161 引脚图](docs/chips/74LS161.png)
-
-![74LS163 引脚图](docs/chips/74LS163.png)
-
-![74LS161 引脚图](docs/chips/74LS161.png)
-
 两片引脚完全相同，区别只在清零方式：**161 异步清零、163 同步清零**。
 
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
@@ -2984,8 +2833,6 @@ lab4_counter_mod8_74LS161_start6
 | 8 | GND | 地 | 9 | LOAD（低有效置数） | 入 |
 
 ### 74LS20 —— 双 4 输入与非门（14 脚）
-
-![74LS20 引脚图](docs/chips/74LS20.png)
 
 ![74LS20 引脚图](docs/chips/74LS20.png)
 
@@ -3037,7 +2884,8 @@ graph LR
     DIV -->|cp| CNT["74LS161"]
     RST(["rst"]) --> I3["反相 74LS00·3"]
     I3 -->|rst_n| N2["与非 74LS20·2"]
-    CNT -->|q3| N1["与非 74LS20·1"]
+    SET["直流电平：D C B A = 0110"] --> CNT
+    CNT -->|q3| N1["与非 74LS20·1（检测 1101）"]
     CNT -->|q2| N1
     CNT -->|q1| I1["反相 74LS00·1"]
     CNT -->|q0| I2["反相 74LS00·2"]
@@ -3066,7 +2914,8 @@ graph LR
 
 ---
 
-lab4_counter_mod8_74LS161_start7
+# `lab4_counter_mod8_74LS161_start7`
+
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
@@ -3076,8 +2925,6 @@ lab4_counter_mod8_74LS161_start7
 ## 芯片引脚图
 
 ### 74LS00 —— 四 2 输入与非门（14 脚）
-
-![74LS00 引脚图](docs/chips/74LS00.png)
 
 ![74LS00 引脚图](docs/chips/74LS00.png)
 
@@ -3095,12 +2942,6 @@ lab4_counter_mod8_74LS161_start7
 
 ![74LS161 引脚图](docs/chips/74LS161.png)
 
-![74LS161 引脚图](docs/chips/74LS161.png)
-
-![74LS163 引脚图](docs/chips/74LS163.png)
-
-![74LS161 引脚图](docs/chips/74LS161.png)
-
 两片引脚完全相同，区别只在清零方式：**161 异步清零、163 同步清零**。
 
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
@@ -3115,8 +2956,6 @@ lab4_counter_mod8_74LS161_start7
 | 8 | GND | 地 | 9 | LOAD（低有效置数） | 入 |
 
 ### 74LS20 —— 双 4 输入与非门（14 脚）
-
-![74LS20 引脚图](docs/chips/74LS20.png)
 
 ![74LS20 引脚图](docs/chips/74LS20.png)
 
@@ -3168,7 +3007,8 @@ graph LR
     DIV -->|cp| CNT["74LS161"]
     RST(["rst"]) --> I3["反相 74LS00·3"]
     I3 -->|rst_n| N2["与非 74LS20·2"]
-    CNT -->|q3| N1["与非 74LS20·1"]
+    SET["直流电平：D C B A = 0111"] --> CNT
+    CNT -->|q3| N1["与非 74LS20·1（检测 1110）"]
     CNT -->|q2| N1
     CNT -->|q1| I1["反相 74LS00·1"]
     CNT -->|q0| I2["反相 74LS00·2"]
@@ -3197,7 +3037,8 @@ graph LR
 
 ---
 
-lab4_counter_mod8_74LS161_start8
+# `lab4_counter_mod8_74LS161_start8`
+
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 1、74LS161 × 1、74LS20 × 1
@@ -3207,8 +3048,6 @@ lab4_counter_mod8_74LS161_start8
 ## 芯片引脚图
 
 ### 74LS00 —— 四 2 输入与非门（14 脚）
-
-![74LS00 引脚图](docs/chips/74LS00.png)
 
 ![74LS00 引脚图](docs/chips/74LS00.png)
 
@@ -3226,12 +3065,6 @@ lab4_counter_mod8_74LS161_start8
 
 ![74LS161 引脚图](docs/chips/74LS161.png)
 
-![74LS161 引脚图](docs/chips/74LS161.png)
-
-![74LS163 引脚图](docs/chips/74LS163.png)
-
-![74LS161 引脚图](docs/chips/74LS161.png)
-
 两片引脚完全相同，区别只在清零方式：**161 异步清零、163 同步清零**。
 
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
@@ -3246,8 +3079,6 @@ lab4_counter_mod8_74LS161_start8
 | 8 | GND | 地 | 9 | LOAD（低有效置数） | 入 |
 
 ### 74LS20 —— 双 4 输入与非门（14 脚）
-
-![74LS20 引脚图](docs/chips/74LS20.png)
 
 ![74LS20 引脚图](docs/chips/74LS20.png)
 
@@ -3299,7 +3130,8 @@ graph LR
     DIV -->|cp| CNT["74LS161"]
     RST(["rst"]) --> I3["反相 74LS00·3"]
     I3 -->|rst_n| N2["与非 74LS20·2"]
-    CNT -->|q3| N1["与非 74LS20·1"]
+    SET["直流电平：D C B A = 1000"] --> CNT
+    CNT -->|q3| N1["与非 74LS20·1（检测 1111）"]
     CNT -->|q2| N1
     CNT -->|q1| I1["反相 74LS00·1"]
     CNT -->|q0| I2["反相 74LS00·2"]
@@ -3328,7 +3160,8 @@ graph LR
 
 ---
 
-lab4_counter_mod8_74LS161_start9
+# `lab4_counter_mod8_74LS161_start9`
+
 **功能**：（见工程 README）
 
 **芯片**：74LS00 × 2、74LS161 × 1、74LS20 × 1
@@ -3338,8 +3171,6 @@ lab4_counter_mod8_74LS161_start9
 ## 芯片引脚图
 
 ### 74LS00 —— 四 2 输入与非门（14 脚）
-
-![74LS00 引脚图](docs/chips/74LS00.png)
 
 ![74LS00 引脚图](docs/chips/74LS00.png)
 
@@ -3357,12 +3188,6 @@ lab4_counter_mod8_74LS161_start9
 
 ![74LS161 引脚图](docs/chips/74LS161.png)
 
-![74LS161 引脚图](docs/chips/74LS161.png)
-
-![74LS163 引脚图](docs/chips/74LS163.png)
-
-![74LS161 引脚图](docs/chips/74LS161.png)
-
 两片引脚完全相同，区别只在清零方式：**161 异步清零、163 同步清零**。
 
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
@@ -3377,8 +3202,6 @@ lab4_counter_mod8_74LS161_start9
 | 8 | GND | 地 | 9 | LOAD（低有效置数） | 入 |
 
 ### 74LS20 —— 双 4 输入与非门（14 脚）
-
-![74LS20 引脚图](docs/chips/74LS20.png)
 
 ![74LS20 引脚图](docs/chips/74LS20.png)
 
@@ -3434,7 +3257,8 @@ graph LR
     DIV -->|cp| CNT["74LS161"]
     RST(["rst"]) --> I3["反相 74LS00·3"]
     I3 -->|rst_n| N2["与非 74LS20·2"]
-    CNT -->|q3| N1["与非 74LS20·1"]
+    SET["直流电平：D C B A = 1001"] --> CNT
+    CNT -->|q3| N1["与非 74LS20·1（检测 0000）"]
     CNT -->|q2| N1
     CNT -->|q1| I1["反相 74LS00·1"]
     CNT -->|q0| I2["反相 74LS00·2"]
@@ -3463,7 +3287,8 @@ graph LR
 
 ---
 
-lab4_ring_counter_mod8_74LS194
+# `lab4_ring_counter_mod8_74LS194`
+
 **功能**：自启动扭环模 8 计数器
 
 **芯片**：74LS00 × 1、74LS194 × 1、74LS20 × 1
@@ -3473,8 +3298,6 @@ lab4_ring_counter_mod8_74LS194
 ## 芯片引脚图
 
 ### 74LS00 —— 四 2 输入与非门（14 脚）
-
-![74LS00 引脚图](docs/chips/74LS00.png)
 
 ![74LS00 引脚图](docs/chips/74LS00.png)
 
@@ -3492,8 +3315,6 @@ lab4_ring_counter_mod8_74LS194
 
 ![74LS194 引脚图](docs/chips/74LS194.png)
 
-![74LS194 引脚图](docs/chips/74LS194.png)
-
 | 脚号 | 名称 | 方向 | 脚号 | 名称 | 方向 |
 |:--:|---|---|:--:|---|---|
 | 1 | CLR（低有效清零） | 入 | 16 | VCC | 电源 |
@@ -3508,8 +3329,6 @@ lab4_ring_counter_mod8_74LS194
 S1S0 = `11` 并行置数、`01` 右移、`10` 左移、`00` 保持。
 
 ### 74LS20 —— 双 4 输入与非门（14 脚）
-
-![74LS20 引脚图](docs/chips/74LS20.png)
 
 ![74LS20 引脚图](docs/chips/74LS20.png)
 
@@ -3596,7 +3415,8 @@ graph LR
 
 ---
 
-lab5_5.12.1_multifunc_alu
+# `lab5_5.12.1_multifunc_alu`
+
 **功能**：多功能运算电路（A/B 选加/减/乘）
 
 **芯片**：74LS283 × 5
@@ -3606,8 +3426,6 @@ lab5_5.12.1_multifunc_alu
 ## 芯片引脚图
 
 ### 74LS283 —— 4 位超前进位全加器（16 脚）
-
-![74LS283 引脚图](docs/chips/74LS283.png)
 
 ![74LS283 引脚图](docs/chips/74LS283.png)
 
@@ -3766,7 +3584,8 @@ lab5_5.12.1_multifunc_alu
 
 ---
 
-lab5_5.12.2_tug_of_war
+# `lab5_5.12.2_tug_of_war`
+
 **功能**：拔河游戏机
 
 **芯片**：无（行为级实现）
@@ -3832,7 +3651,8 @@ lab5_5.12.2_tug_of_war
 
 ---
 
-lab5_5.12.3_cyclic_light
+# `lab5_5.12.3_cyclic_light`
+
 **功能**：8 路循环彩灯
 
 **芯片**：无（行为级实现）
@@ -3903,7 +3723,8 @@ lab5_5.12.3_cyclic_light
 
 ---
 
-lab5_5.12.4_freq_meter
+# `lab5_5.12.4_freq_meter`
+
 **功能**：4 位数字频率计
 
 **芯片**：无（行为级实现）
@@ -3955,7 +3776,8 @@ lab5_5.12.4_freq_meter
 
 ---
 
-lab5_5.12.5_digital_clock
+# `lab5_5.12.5_digital_clock`
+
 **功能**：24 小时数字钟
 
 **芯片**：无（行为级实现）
@@ -4007,7 +3829,8 @@ lab5_5.12.5_digital_clock
 
 ---
 
-lab5_5.12.6_call_6way
+# `lab5_5.12.6_call_6way`
+
 **功能**：6 路呼叫器
 
 **芯片**：无（行为级实现）
@@ -4070,7 +3893,8 @@ lab5_5.12.6_call_6way
 
 ---
 
-lab5_5.12.7_traffic_light
+# `lab5_5.12.7_traffic_light`
+
 **功能**：交通灯控制器
 
 **芯片**：无（行为级实现）
@@ -4127,7 +3951,8 @@ lab5_5.12.7_traffic_light
 
 ---
 
-lab5_5.12.8_quiz_buzzer
+# `lab5_5.12.8_quiz_buzzer`
+
 **功能**：6 路抢答器
 
 **芯片**：无（行为级实现）
